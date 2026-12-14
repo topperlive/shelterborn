@@ -1,0 +1,4322 @@
+{
+  "schemaVersion": 1,
+  "game": "SCUM",
+  "sourceFile": "ServerSettings_default.ini",
+  "defaultLocale": "en-US",
+  "settings": [
+    {
+      "key": "ServerName",
+      "section": "General",
+      "valueType": "string",
+      "defaultValue": "SCUM Server",
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ServerDescription",
+      "section": "General",
+      "valueType": "string",
+      "defaultValue": "Server Description",
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ServerPassword",
+      "section": "General",
+      "valueType": "string",
+      "defaultValue": "",
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaxPlayers",
+      "section": "General",
+      "valueType": "integer",
+      "defaultValue": 3,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ServerBannerUrl",
+      "section": "General",
+      "valueType": "string",
+      "defaultValue": "",
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ServerPlaystyle",
+      "section": "General",
+      "valueType": "string",
+      "defaultValue": "PVE",
+      "allowedValues": [
+        "PVP",
+        "PVE",
+        "PVPVE",
+        "RPPVP",
+        "RPPVE"
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "WelcomeMessage",
+      "section": "General",
+      "valueType": "string",
+      "defaultValue": "Welcome to our SCUM Server",
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MessageOfTheDay",
+      "section": "General",
+      "valueType": "string",
+      "defaultValue": "This is the Message of the Day.",
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MessageOfTheDayCooldown",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 10.0,
+      "allowedValues": {
+        "min": 10,
+        "max": 720
+      },
+      "obsolete": false
+    },
+    {
+      "key": "MinServerTickRate",
+      "section": "General",
+      "valueType": "integer",
+      "defaultValue": 5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaxServerTickRate",
+      "section": "General",
+      "valueType": "integer",
+      "defaultValue": 30,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaxPing",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 200.0,
+      "allowedValues": {
+        "min": 10,
+        "max": 999
+      },
+      "obsolete": false
+    },
+    {
+      "key": "LogoutTimer",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 60.0,
+      "allowedValues": {
+        "min": 1,
+        "max": 600
+      },
+      "obsolete": false
+    },
+    {
+      "key": "LogoutTimerWhileCaptured",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 120.0,
+      "allowedValues": {
+        "min": 1,
+        "max": 600
+      },
+      "obsolete": false
+    },
+    {
+      "key": "LogoutTimerInBunker",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 30000.0,
+      "allowedValues": {
+        "min": 1,
+        "max": 36000
+      },
+      "obsolete": false
+    },
+    {
+      "key": "AllowFirstPerson",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowThirdPerson",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowCrosshair",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowVoting",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowMapScreen",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowKillClaiming",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowComa",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowMinesAndTraps",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowSkillGainInSafeZones",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowEvents",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "LimitGlobalChat",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowGlobalChat",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowLocalChat",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowSquadChat",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowAdminChat",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "RustyLocksLogging",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "HideKillNotification",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "DisableTimedGifts",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "UseMapBaseBuildingRestriction",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "DisableBaseBuilding",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "VotingDuration",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 60.0,
+      "allowedValues": {
+        "min": 30,
+        "max": 600
+      },
+      "obsolete": false
+    },
+    {
+      "key": "PlayerMinimalVotingInterest",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 0.5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "PlayerPositiveVotePercentage",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 0.5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MasterServerUpdateSendInterval",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 60.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MasterServerIsLocalTest",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "PartialWipe",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "GoldWipe",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "FullWipe",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "ItemVirtualizationRelevancyUpdatePeriod",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ItemVirtualizationEventProcessingTimeBudget",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 5.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ItemVirtualizationVisitorDistanceTravelledForUpdate",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 100.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ItemVirtualizationVisitorBounds",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 10000.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "VirtualizedItemBounds",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 100.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "FameGainMultiplier",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "FamePointPenaltyOnDeath",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 0.1,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "FamePointPenaltyOnKilled",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 0.5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "FamePointRewardOnKill",
+      "section": "General",
+      "valueType": "decimal",
+      "defaultValue": 0.25,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "LogSuicides",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "EnableSpawnOnGround",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "DeleteInactiveUsers",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "DaysSinceLastLoginToBecomeInactive",
+      "section": "General",
+      "valueType": "integer",
+      "defaultValue": 180,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "DeleteBannedUsers",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "MaximumTimeForChestsInForbiddenZones",
+      "section": "General",
+      "valueType": "duration",
+      "defaultValue": "02:00:00",
+      "allowedValues": {
+        "min": "00:00:00",
+        "max": "2400:00:00"
+      },
+      "obsolete": false
+    },
+    {
+      "key": "LogChestOwnership",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "ServerSettingsVersion",
+      "section": "General",
+      "valueType": "integer",
+      "defaultValue": 7,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaxPingCheckEnabled",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "DisableExamineGhost",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "PlaySafeIdProtection",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "DeleteDuplicateChestsOnServerStartup",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "UseBuildingProximityRestrictions",
+      "section": "General",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "MaxNumberOfConsecutiveHighPingReadings",
+      "section": "General",
+      "valueType": "integer",
+      "defaultValue": 5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaxAllowedBirds",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": 15,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaxAllowedCharacters",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 1024
+      },
+      "documentedDefault": 180,
+      "obsolete": false
+    },
+    {
+      "key": "MaxAllowedPuppets",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 1024
+      },
+      "documentedDefault": "Unlimited",
+      "obsolete": false
+    },
+    {
+      "key": "MaxAllowedAnimals",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "MaxAllowedNPCs",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 512
+      },
+      "documentedDefault": 64,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterBaseCharacterAmountMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterExtraCharacterPerPlayerMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterExtraCharacterPlayerCapMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterCharacterRespawnTimeMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterCharacterRespawnBatchSizeMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterCharacterAggressiveSpawnChanceOverride",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 100
+      },
+      "documentedDefault": 0,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterCharacterAINoiseResponseRadiusMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterHordeGroupBaseCharacterAmountMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterHordeGroupExtraCharacterPerPlayerMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterHordeGroupExtraCharacterPlayerCapMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterHordeBaseCharacterAmountMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterHordeExtraCharacterPerPlayerMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterHordeExtraCharacterPlayerCapMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterHordeActivationChanceMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterHordeNoiseCheckCooldownMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterHordeSpawnDistanceMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterHordeGroupRefillTimeMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterHordeShouldPlayActivationSound",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "EncounterHordePuppetHordeActivationScreamOverrideChance",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 100
+      },
+      "documentedDefault": 30,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterCanRemoveLowPriorityCharacters",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "EncounterCanClampCharacterNumWhenOutOfResources",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "EncounterGlobalZoneCooldownMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterEnableSpawnPreventionAreaSpawnOnCharacterDeath",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "EncounterNeverRespawnCharacters",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "PuppetWorldEncounterSpawnWeightMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "AnimalWorldEncounterSpawnWeightMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "NPCWorldEncounterSpawnWeightMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "DropshipWorldEncounterSpawnWeightMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EnableDropshipAbandonedBunkerEncounter",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "DropshipAbandonedBunkerEncounterTriggerChance",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 100
+      },
+      "documentedDefault": 50,
+      "obsolete": false
+    },
+    {
+      "key": "BaseBuildingEncounterTriggerChance",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 100
+      },
+      "documentedDefault": 7.5,
+      "obsolete": false
+    },
+    {
+      "key": "BaseBuildingEncounterTriggerTimeMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EnableDropshipBaseBuildingEncounter",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "SpawnEncountersInThreatZonesIgnoringBaseBuilding",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "EnableEncounterManagerLowPlayerCountMode",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "BaseBuildingEncounterMinNumElementsToStart",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BaseBuildingEncounterMinNumElementsToEnd",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BaseBuildingEncounterDamagePercentageIncreasePerSquadMember",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 0.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BaseBuildingEncounterTimeToFullMinNumToEnd",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 30
+      },
+      "documentedDefault": 3,
+      "obsolete": false
+    },
+    {
+      "key": "BaseBuildingEncounterMaximumMinToEndReduction",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 1000
+      },
+      "documentedDefault": 0,
+      "obsolete": false
+    },
+    {
+      "key": "MaxAllowedDrones",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": 0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "DisableSentrySpawning",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "EnableSentryRespawning",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "DisableSuicidePuppetSpawning",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AbandonedBunkerCommotionThreshold",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 1000
+      },
+      "documentedDefault": 4,
+      "obsolete": false
+    },
+    {
+      "key": "AbandonedBunkerCommotionThresholdPerPlayerExtra",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 1000
+      },
+      "documentedDefault": 0.75,
+      "obsolete": false
+    },
+    {
+      "key": "AbandonedBunkerEnemyActivationThreshold",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 1000
+      },
+      "documentedDefault": 5.5,
+      "obsolete": false
+    },
+    {
+      "key": "AbandonedBunkerEnemyActivationThresholdPerPlayerExtra",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 1000
+      },
+      "documentedDefault": 1,
+      "obsolete": false
+    },
+    {
+      "key": "AbandonedBunkerResetArmoryLockersOnActivationOnly",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "PuppetsCanOpenDoors",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "PuppetsCanVaultWindows",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "PuppetHealthMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "DropshipHealthMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SentryHealthMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BaseBuildingAttackerSentryHealthMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ArmedNPCDifficultyLevel",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": 2,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ProbabilityForArmedNPCToDropItemFromHandsWhenSearched",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "StartTimeOfDay",
+      "section": "World",
+      "valueType": "duration",
+      "defaultValue": "08:00:00",
+      "allowedValues": {
+        "min": "00:00:00",
+        "max": "23:59:59"
+      },
+      "obsolete": false
+    },
+    {
+      "key": "TimeOfDaySpeed",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 3.84,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "NighttimeDarkness",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 0.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SunriseTime",
+      "section": "World",
+      "valueType": "duration",
+      "defaultValue": "06:00:00",
+      "allowedValues": {
+        "min": "00:00:00",
+        "max": "23:59:59"
+      },
+      "obsolete": false
+    },
+    {
+      "key": "SunsetTime",
+      "section": "World",
+      "valueType": "duration",
+      "defaultValue": "21:00:00",
+      "allowedValues": {
+        "min": "00:00:00",
+        "max": "23:59:59"
+      },
+      "obsolete": false
+    },
+    {
+      "key": "ShouldDestroyEntitiesOutsideMapLimitsOnRestart",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "EnableLockedLootContainers",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "CustomMapEnabled",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "CustomMapCenterXCoordinate",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 0.0,
+      "allowedValues": {
+        "min": -922896,
+        "max": 637685
+      },
+      "obsolete": false
+    },
+    {
+      "key": "CustomMapCenterYCoordinate",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 0.0,
+      "allowedValues": {
+        "min": -922896,
+        "max": 619200
+      },
+      "obsolete": false
+    },
+    {
+      "key": "CustomMapWidth",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 15.24,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "CustomMapHeight",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 15.24,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "DoorLockability.Garage",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "CargoDropCooldownMinimum",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 90.0,
+      "allowedValues": {
+        "min": 1,
+        "max": 720
+      },
+      "obsolete": false
+    },
+    {
+      "key": "CargoDropCooldownMaximum",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 120.0,
+      "allowedValues": {
+        "min": 1,
+        "max": 720
+      },
+      "obsolete": false
+    },
+    {
+      "key": "CargoDropFallDelay",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 540.0,
+      "allowedValues": {
+        "min": 1,
+        "max": 600
+      },
+      "obsolete": false
+    },
+    {
+      "key": "CargoDropFallDuration",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 60.0,
+      "allowedValues": {
+        "min": 1,
+        "max": 600
+      },
+      "obsolete": false
+    },
+    {
+      "key": "CargoDropSelfdestructTime",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1200.0,
+      "allowedValues": {
+        "min": 1,
+        "max": 3600
+      },
+      "obsolete": false
+    },
+    {
+      "key": "CargoDropZombieEncounterWeightMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "CargoDropDropshipEncounterWeightMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaxAllowedHunts",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": 20,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "HuntTriggerChanceOverride_ContinentalForest",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "HuntTriggerChanceOverride_ContinentalMeadow",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "HuntTriggerChanceOverride_Mediterranean",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "HuntTriggerChanceOverride_Mountain",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "HuntTriggerChanceOverride_Urban",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "HuntTriggerChanceOverride_Village",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "HuntFailureTime",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 150.0,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "HuntFailureDistance",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 300.0,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "BearMaxHealthMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BoarMaxHealthMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ChickenMaxHealthMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "DeerMaxHealthMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "DonkeyMaxHealthMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "GoatMaxHealthMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "HorseMaxHealthMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "RabbitMaxHealthMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "WolfMaxHealthMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaxAllowedKillboxKeycards",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": 4,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaxAllowedKillboxKeycards_PoliceStation",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": 3,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaxAllowedKillboxKeycards_RadiationZone",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": 1,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "AbandonedBunkerMaxSimultaneouslyActive",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": 2,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "AbandonedBunkerActiveDurationHours",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 24.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "AbandonedBunkerKeyCardActiveDurationHours",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 3.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SecretBunkerKeyCardActiveDurationHours",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 0.5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "PuppetCullDistanceOverride",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 1000
+      },
+      "documentedDefault": 250,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterCharacterSpawnDistanceMinOverrideLTZ",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 1000
+      },
+      "documentedDefault": 50,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterCharacterSpawnDistanceMaxOverrideLTZ",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 1100
+      },
+      "documentedDefault": 70,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterCharacterSpawnDistanceMinOverrideLargePOI",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 200
+      },
+      "documentedDefault": "50 m for de nævnte store POI'er; 40 m for Large settlements.",
+      "obsolete": false
+    },
+    {
+      "key": "EncounterCharacterSpawnDistanceMaxOverrideLargePOI",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 220
+      },
+      "documentedDefault": "50 m for de nævnte store POI'er; 40 m for Large settlements.",
+      "obsolete": false
+    },
+    {
+      "key": "EncounterCharacterRespawnDistanceMinOverrideLTZ",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 1000
+      },
+      "documentedDefault": 50,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterCharacterRespawnDistanceMaxOverrideLTZ",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 1100
+      },
+      "documentedDefault": 70,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterCharacterRespawnDistanceMinOverrideLargePOI",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 200
+      },
+      "documentedDefault": "50 m for de nævnte store POI'er; 40 m for Large settlements.",
+      "obsolete": false
+    },
+    {
+      "key": "EncounterCharacterRespawnDistanceMaxOverrideLargePOI",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterLTZRadiusMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterMTZRadiusMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterVirtualizedTimeOverride",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterZoneActivationDistanceMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "PuppetRunningSpeedMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "PuppetLimpingEnabled",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "ArmedNPCHealthMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ArmedNPCDamageMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ArmedNPCSpreadMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ArmedNPCRunningSpeedMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ArmedNPCNetCullDistanceOverride",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 1000
+      },
+      "documentedDefault": 150,
+      "obsolete": false
+    },
+    {
+      "key": "MinimumDurabilityOfArmedNPCsDroppedItemFromHands",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 0.2,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaximumDurabilityOfArmedNPCsDroppedItemFromHands",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 0.3,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ArmedNPCLimpingEnabled",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "AnimalNetCullDistanceOverride",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 1000
+      },
+      "documentedDefault": 300,
+      "obsolete": false
+    },
+    {
+      "key": "EncounterHTZRadiusMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EnableFog",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "AbandonedBunkerBCUTerminalCooldown",
+      "section": "World",
+      "valueType": "duration",
+      "defaultValue": "24:00:00",
+      "allowedValues": {
+        "min": "00:00:01",
+        "max": "2400:00:00"
+      },
+      "obsolete": false
+    },
+    {
+      "key": "DisableLootPuppetSpawning",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EnableLootPuppetHorde",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "PuppetLimpingHealthThreshold",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 1
+      },
+      "documentedDefault": 0.2,
+      "obsolete": false
+    },
+    {
+      "key": "ArmedNPCLimpingHealthThreshold",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": -1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 1
+      },
+      "documentedDefault": 0.2,
+      "obsolete": false
+    },
+    {
+      "key": "RadiationEnabled",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "AreAnimalsAllowedInWorld",
+      "section": "World",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "AnimalGlobalDensityMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 0.5,
+      "allowedValues": {
+        "min": 0,
+        "max": 25
+      },
+      "documentedDefault": 0.5,
+      "obsolete": false
+    },
+    {
+      "key": "MaxNonVirtualAnimalsInWorld",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": 500,
+      "allowedValues": {
+        "min": 0,
+        "max": 2500
+      },
+      "documentedDefault": 500,
+      "obsolete": false
+    },
+    {
+      "key": "BearPrevalenceMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 100
+      },
+      "documentedDefault": 1,
+      "obsolete": false
+    },
+    {
+      "key": "BoarPrevalenceMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 100
+      },
+      "documentedDefault": 1,
+      "obsolete": false
+    },
+    {
+      "key": "ChickenPrevalenceMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 100
+      },
+      "documentedDefault": 1,
+      "obsolete": false
+    },
+    {
+      "key": "DeerPrevalenceMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 100
+      },
+      "documentedDefault": 1,
+      "obsolete": false
+    },
+    {
+      "key": "DonkeyPrevalenceMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 100
+      },
+      "documentedDefault": 1,
+      "obsolete": false
+    },
+    {
+      "key": "GoatPrevalenceMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 100
+      },
+      "documentedDefault": 1,
+      "obsolete": false
+    },
+    {
+      "key": "HorsePrevalenceMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 100
+      },
+      "obsolete": false
+    },
+    {
+      "key": "RabbitPrevalenceMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 100
+      },
+      "obsolete": false
+    },
+    {
+      "key": "WolfPrevalenceMultiplier",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 100
+      },
+      "obsolete": false
+    },
+    {
+      "key": "FishingHighActivityZoneRotationTime",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 5,
+      "allowedValues": {
+        "min": 0,
+        "max": 8760
+      },
+      "obsolete": false
+    },
+    {
+      "key": "FishingHighActivityZoneAmount",
+      "section": "World",
+      "valueType": "decimal",
+      "defaultValue": 10,
+      "allowedValues": {
+        "min": 0,
+        "max": 100
+      },
+      "obsolete": false
+    },
+    {
+      "key": "MaxAllowedApexFacilityKeycards",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": 4,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaxAllowedApexFacilityKeycards_PoliceStation",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": 3,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaxAllowedApexFacilityKeycards_RadiationZone",
+      "section": "World",
+      "valueType": "integer",
+      "defaultValue": 1,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "AllowSectorRespawn",
+      "section": "Respawn",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowShelterRespawn",
+      "section": "Respawn",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowSquadmateRespawn",
+      "section": "Respawn",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "RandomRespawnPrice",
+      "section": "Respawn",
+      "valueType": "integer",
+      "defaultValue": 250,
+      "allowedValues": {
+        "min": 0,
+        "max": 100000
+      },
+      "obsolete": false
+    },
+    {
+      "key": "SectorRespawnPrice",
+      "section": "Respawn",
+      "valueType": "integer",
+      "defaultValue": 1000,
+      "allowedValues": {
+        "min": {
+          "cash": 0,
+          "gold": 1
+        },
+        "max": {
+          "cash": 100000,
+          "gold": 100
+        }
+      },
+      "obsolete": false
+    },
+    {
+      "key": "ShelterRespawnPrice",
+      "section": "Respawn",
+      "valueType": "string",
+      "defaultValue": "1g",
+      "allowedValues": {
+        "min": {
+          "cash": 0,
+          "gold": 1
+        },
+        "max": {
+          "cash": 100000,
+          "gold": 100
+        }
+      },
+      "obsolete": false
+    },
+    {
+      "key": "SquadRespawnPrice",
+      "section": "Respawn",
+      "valueType": "string",
+      "defaultValue": "3g",
+      "allowedValues": {
+        "min": {
+          "cash": 0,
+          "gold": 1
+        },
+        "max": {
+          "cash": 100000,
+          "gold": 100
+        }
+      },
+      "obsolete": false
+    },
+    {
+      "key": "RandomRespawnInitialTime",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 0.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 18000
+      },
+      "obsolete": false
+    },
+    {
+      "key": "SectorRespawnInitialTime",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 60.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 18000
+      },
+      "obsolete": false
+    },
+    {
+      "key": "ShelterRespawnInitialTime",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 60.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 18000
+      },
+      "obsolete": false
+    },
+    {
+      "key": "SquadRespawnInitialTime",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 60.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 18000
+      },
+      "obsolete": false
+    },
+    {
+      "key": "RandomRespawnCooldown",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 0.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 18000
+      },
+      "obsolete": false
+    },
+    {
+      "key": "SectorRespawnCooldown",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 240.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 18000
+      },
+      "obsolete": false
+    },
+    {
+      "key": "ShelterRespawnCooldown",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 240.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 18000
+      },
+      "obsolete": false
+    },
+    {
+      "key": "SquadRespawnCooldown",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 60.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 18000
+      },
+      "obsolete": false
+    },
+    {
+      "key": "RandomCooldownResetMultiplier",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 0.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SectorCooldownResetMultiplier",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 3.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ShelterCooldownResetMultiplier",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 3.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SquadCooldownResetMultiplier",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 2.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "RandomPricePerSquadmateModifier",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 0.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SectorPricePerSquadmateModifier",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 0.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ShelterPricePerSquadmateModifier",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 0.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "CommitSuicideInitialTime",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 0.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 18000
+      },
+      "obsolete": false
+    },
+    {
+      "key": "CommitSuicideCooldown",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 60.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 18000
+      },
+      "obsolete": false
+    },
+    {
+      "key": "CommitSuicideCooldownResetMultiplier",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 1.25,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaximumBaseProximityWhenSpawning",
+      "section": "Respawn",
+      "valueType": "decimal",
+      "defaultValue": 10000.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "PermadeathThreshold",
+      "section": "Respawn",
+      "valueType": "integer",
+      "defaultValue": -2500,
+      "allowedValues": {
+        "min": -1000000,
+        "max": 2147483646
+      },
+      "obsolete": false
+    },
+    {
+      "key": "ShelterRespawnPriceOutsideFlagArea",
+      "section": "Respawn",
+      "valueType": "string",
+      "defaultValue": "2g",
+      "allowedValues": {
+        "min": {
+          "cash": 0,
+          "gold": 1
+        },
+        "max": {
+          "cash": 100000,
+          "gold": 100
+        }
+      },
+      "obsolete": false
+    },
+    {
+      "key": "CloningSicknessEnabled",
+      "section": "Respawn",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "FuelDrainFromEngineMultiplier",
+      "section": "Vehicles",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BatteryDrainFromEngineMultiplier",
+      "section": "Vehicles",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BatteryDrainFromDevicesMultiplier",
+      "section": "Vehicles",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BatteryDrainFromInactivityMultiplier",
+      "section": "Vehicles",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BatteryChargeWithAlternatorMultiplier",
+      "section": "Vehicles",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BatteryChargeWithDynamoMultiplier",
+      "section": "Vehicles",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "KingletDusterMaxAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 2,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "KingletDusterMaxFunctionalAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 2,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "KingletDusterMinPurchasedAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "DirtbikeMaxAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 20,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "DirtbikeMaxFunctionalAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 15,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "DirtbikeMinPurchasedAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "LaikaMaxAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 50,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "LaikaMaxFunctionalAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 20,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "LaikaMinPurchasedAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MotorboatMaxAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 11,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MotorboatMaxFunctionalAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 11,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "MotorboatMinPurchasedAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "WheelbarrowMaxAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 20,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "WheelbarrowMaxFunctionalAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 20,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "WheelbarrowMinPurchasedAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 10,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "WolfswagenMaxAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 50,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "WolfswagenMaxFunctionalAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 20,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "WolfswagenMinPurchasedAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BicycleMaxAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 20,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BicycleMaxFunctionalAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 20,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "BicycleMinPurchasedAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "RagerMaxAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 50,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "RagerMaxFunctionalAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 20,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "RagerMinPurchasedAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "CruiserMaxAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 30,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "CruiserMaxFunctionalAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 20,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "CruiserMinPurchasedAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "RisMaxAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 50,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "RisMaxFunctionalAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 20,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "RisMinPurchasedAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SUPMaxAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 20,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SUPMaxFunctionalAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 20,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "SUPMinPurchasedAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "KingletMarinerMaxAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 1,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "KingletMarinerMaxFunctionalAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 1,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "KingletMarinerMinPurchasedAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "TractorMaxAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 50,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "TractorMaxFunctionalAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 20,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "TractorMinPurchasedAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaximumTimeOfVehicleInactivity",
+      "section": "Vehicles",
+      "valueType": "duration",
+      "defaultValue": "240:00:00",
+      "allowedValues": {
+        "min": "00:00:00",
+        "max": "2400:00:00"
+      },
+      "obsolete": false
+    },
+    {
+      "key": "MaximumTimeForVehiclesInForbiddenZones",
+      "section": "Vehicles",
+      "valueType": "duration",
+      "defaultValue": "02:00:00",
+      "allowedValues": {
+        "min": "00:00:00",
+        "max": "2400:00:00"
+      },
+      "obsolete": false
+    },
+    {
+      "key": "LogVehicleDestroyed",
+      "section": "Vehicles",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "DinghyMaxAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 14,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "DinghyMaxFunctionalAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 14,
+      "allowedValues": null,
+      "obsolete": true
+    },
+    {
+      "key": "DinghyMinPurchasedAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SidecarBikeMaxAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 25,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SidecarBikeMaxFunctionalAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 15,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SidecarBikeMinPurchasedAmount",
+      "section": "Vehicles",
+      "valueType": "integer",
+      "defaultValue": 5,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "HumanToHumanDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "HumanToHumanArmedMeleeDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "HumanToHumanUnarmedMeleeDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "HumanToHumanThrowingDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SentryDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SentryRailgunDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SentryGrenadeDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BaseBuildingAttackerSentryDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BaseBuildingAttackerSentryRailgunDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BaseBuildingAttackerSentryGrenadeDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SentryBaseBuildingDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "DropshipDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "DropshipRailgunDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "DropshipBaseBuildingElementsDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ZombieDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ItemDecayDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "FoodDecayDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "WeaponDecayDamageOnFiring",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "LockProtectionDamageMultiplier",
+      "section": "Damage",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "FlagOvertakeDuration",
+      "section": "Features",
+      "valueType": "duration",
+      "defaultValue": "24:00:00",
+      "allowedValues": {
+        "min": "00:00:01",
+        "max": "2400:00:00"
+      },
+      "obsolete": false
+    },
+    {
+      "key": "MaximumAmountOfElementsPerFlag",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": 100,
+      "allowedValues": {
+        "min": 1,
+        "max": 9999
+      },
+      "obsolete": false
+    },
+    {
+      "key": "ExtraElementsPerFlagForAdditionalSquadMember",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": 25,
+      "allowedValues": {
+        "min": 1,
+        "max": 100
+      },
+      "obsolete": false
+    },
+    {
+      "key": "MaximumNumberOfExpandedElementsPerFlag",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": 75,
+      "allowedValues": {
+        "min": 1,
+        "max": 500
+      },
+      "obsolete": false
+    },
+    {
+      "key": "AllowMultipleFlagsPerPlayer",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowFlagPlacementOnBBElements",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "ChestAcquisitionDuration",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 24.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "WeaponRackMaxAmountPerFlagArea",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 10
+      },
+      "obsolete": false
+    },
+    {
+      "key": "WeaponRackStartDecayingIfFlagAreaHasMoreThan",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 10
+      },
+      "obsolete": false
+    },
+    {
+      "key": "WallWeaponRackMaxAmountPerFlagArea",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 10
+      },
+      "documentedDefault": 5,
+      "obsolete": false
+    },
+    {
+      "key": "WallWeaponRackStartDecayingIfFlagAreaHasMoreThan",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 10
+      },
+      "documentedDefault": 5,
+      "obsolete": false
+    },
+    {
+      "key": "WellMaxAmountPerFlagArea",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 10
+      },
+      "documentedDefault": 1,
+      "obsolete": false
+    },
+    {
+      "key": "WellStartDecayingIfFlagAreaHasMoreThan",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 10
+      },
+      "documentedDefault": 1,
+      "obsolete": false
+    },
+    {
+      "key": "TurretMaxAmountPerFlagArea",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 10
+      },
+      "documentedDefault": 3,
+      "obsolete": false
+    },
+    {
+      "key": "TurretStartDecayingIfFlagAreaHasMoreThan",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 10
+      },
+      "documentedDefault": 3,
+      "obsolete": false
+    },
+    {
+      "key": "GardenMaxAmountPerFlagArea",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 10
+      },
+      "documentedDefault": 1,
+      "obsolete": false
+    },
+    {
+      "key": "AllowFloorPlacementOnHalfAndLowWalls",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "AllowWallPlacementOnHalfAndLowWalls",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "RaidProtectionType",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": 0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "RaidProtectionEnableLog",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "RaidProtectionFlagSpecificChangeSettingCooldown",
+      "section": "Features",
+      "valueType": "duration",
+      "defaultValue": "120:00:00",
+      "allowedValues": {
+        "min": "00:00:00",
+        "max": "240:00:00"
+      },
+      "obsolete": false
+    },
+    {
+      "key": "RaidProtectionFlagSpecificChangeSettingPrice",
+      "section": "Features",
+      "valueType": "string",
+      "defaultValue": "10g",
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "RaidProtectionFlagSpecificMaxProtectionTime",
+      "section": "Features",
+      "valueType": "duration",
+      "defaultValue": "08:00:00",
+      "allowedValues": {
+        "min": "00:00:00",
+        "max": "08:00:00"
+      },
+      "obsolete": false
+    },
+    {
+      "key": "RaidProtectionOfflineProtectionStartDelay",
+      "section": "Features",
+      "valueType": "duration",
+      "defaultValue": "00:30:00",
+      "allowedValues": {
+        "min": "00:00:00",
+        "max": "23:59:59"
+      },
+      "obsolete": false
+    },
+    {
+      "key": "RaidProtectionOfflineMaxProtectionTime",
+      "section": "Features",
+      "valueType": "string",
+      "defaultValue": "-",
+      "allowedValues": {
+        "min": "00:00:00",
+        "max": "2400:00:00",
+        "infinite": "-"
+      },
+      "obsolete": false
+    },
+    {
+      "key": "RaidProtectionGlobalShouldShowRaidTimesMessage",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "RaidProtectionGlobalShouldShowRaidAnnouncementMessage",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "RaidProtectionGlobalShouldShowRaidStartEndMessages",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "WaterPricePerUnitMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "WaterPeriodicInitialAmountMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "WaterPeriodicMaxAmountMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "WaterPeriodicReplenishAmountMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "WaterPeriodicReplenishIntervalMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "WaterProximityReplenishAmountMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "WaterProximityReplenishChanceMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "WaterProximityReplenishTimeoutMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "GasolinePricePerUnitMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "GasolinePeriodicInitialAmountMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "GasolinePeriodicMaxAmountMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "GasolinePeriodicReplenishAmountMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "GasolinePeriodicReplenishIntervalMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "GasolineProximityReplenishAmountMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "GasolineProximityReplenishChanceMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "GasolineProximityReplenishTimeoutMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "PropanePricePerUnitMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "PropanePeriodicInitialAmountMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "PropanePeriodicMaxAmountMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "PropanePeriodicReplenishAmountMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "PropanePeriodicReplenishIntervalMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "PropaneProximityReplenishAmountMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "PropaneProximityReplenishChanceMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "PropaneProximityReplenishTimeoutMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SpawnerProbabilityMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ExamineSpawnerProbabilityMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ExamineSpawnerExpirationTimeMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SpawnerExpirationTimeMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EnableItemCooldownGroups",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "ItemCooldownGroupsDurationMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SquadMemberCountAtIntLevel1",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": 2,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SquadMemberCountAtIntLevel2",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": 4,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SquadMemberCountAtIntLevel3",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": 6,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SquadMemberCountAtIntLevel4",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": 8,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SquadMemberCountAtIntLevel5",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": 10,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SquadMemberCountLimitForPunishment",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": 2,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "RTSquadProbationDuration",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SquadMoneyPenaltyPerPrevSquadMember",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": 0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SquadFamePointsPenaltyPerPrevSquadMember",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": 0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EnableSquadMemberNameWidget",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "PlantHarvestExamineTimeMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "FirstPlantHarvestAdditionalChance",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ArcherySkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "AviationSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "AwarenessSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BrawlingSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "CamouflageSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "CookingSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "DemolitionSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "DrivingSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EnduranceSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EngineeringSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "FarmingSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "HandgunSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MedicalSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MeleeWeaponsSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MotorcycleSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "RiflesSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "RunningSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SnipingSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "StealthSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SurvivalSkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "ThieverySkillMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "QuestsEnabled",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "QuestsGlobalCycleDuration",
+      "section": "Features",
+      "valueType": "duration",
+      "defaultValue": "23:59:59",
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaxQuestsPerCyclePerTrader",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": 3,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaxSimultaneousQuestsPerTrader",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": 1,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "QuestsTraderRefillCooldown",
+      "section": "Features",
+      "valueType": "duration",
+      "defaultValue": "03:00:00",
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "QuestsPhoneRefillCooldown",
+      "section": "Features",
+      "valueType": "duration",
+      "defaultValue": "01:00:00",
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "QuestsNoticeBoardRefillCooldown",
+      "section": "Features",
+      "valueType": "duration",
+      "defaultValue": "02:00:00",
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "QuestRequirementsBlockTradeableItems",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "TurretsAttackPrisoners",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "TurretsAttackPuppets",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "TurretsAttackVehicles",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "TurretsAttackSentries",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "TurretsAttackAnimals",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "TurretsAttackArmedNPCs",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "MovementInertiaAmount",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "StaminaDrainOnJumpMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "StaminaDrainOnClimbMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "DisableExhaustion",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "BodySimulationSpeedMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 3.84,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "MaintainItemsExpirationTime",
+      "section": "Features",
+      "valueType": "duration",
+      "defaultValue": "360:00:00",
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "KillboxDefuseFailureBonus",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 0.2,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "BedrollVisibilityTimer",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": {
+        "min": 1,
+        "max": 43200
+      },
+      "obsolete": false
+    },
+    {
+      "key": "EnableBCULocking",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "NameChangeCooldown",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 168.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 720
+      },
+      "obsolete": false
+    },
+    {
+      "key": "NameChangeCost",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": 1000,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "EnableNewPlayerProtection",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "NewPlayerProtectionDuration",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 120.0,
+      "allowedValues": {
+        "min": 120,
+        "max": 1440
+      },
+      "obsolete": false
+    },
+    {
+      "key": "AllowAutomaticParachuteOpening",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "HideQuickAccessBar",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "HideLifeIndicators",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "EnableDeenaOnServer",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "EnableNetWatchdog",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "EnableDigitalDeluxeStarterPack",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "OvenMaxAmountPerFlagArea",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 10
+      },
+      "documentedDefault": 1,
+      "obsolete": false
+    },
+    {
+      "key": "OvenStartDecayingIfFlagAreaHasMoreThan",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 10
+      },
+      "documentedDefault": 2,
+      "obsolete": false
+    },
+    {
+      "key": "EnableDigitalDeluxeFreeGoldCard",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "BaseBuildingDestructionLogDamageThreshold",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 20.0,
+      "allowedValues": {
+        "min": 0,
+        "max": 999
+      },
+      "obsolete": false
+    },
+    {
+      "key": "BaseElementsDecayRateMultiplier",
+      "section": "Features",
+      "valueType": "decimal",
+      "defaultValue": 1.0,
+      "allowedValues": {
+        "min": 0
+      },
+      "obsolete": false
+    },
+    {
+      "key": "EnableNetworkObjectLogging",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": false,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    },
+    {
+      "key": "NumberOfAllowedFlagsPerPlayer",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": 10,
+      "allowedValues": null,
+      "obsolete": false
+    },
+    {
+      "key": "SmokerMaxAmountPerFlagArea",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 10
+      },
+      "documentedDefault": 5,
+      "obsolete": false
+    },
+    {
+      "key": "SmokerStartDecayingIfFlagAreaHasMoreThan",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 10
+      },
+      "documentedDefault": 5,
+      "obsolete": false
+    },
+    {
+      "key": "TombstoneMaxAmountPerSquad",
+      "section": "Features",
+      "valueType": "integer",
+      "defaultValue": -1,
+      "allowedValues": {
+        "min": 0,
+        "max": 100
+      },
+      "documentedDefault": 3,
+      "obsolete": false
+    },
+    {
+      "key": "EnableSelectedSkillsPromotion",
+      "section": "Features",
+      "valueType": "boolean",
+      "defaultValue": true,
+      "allowedValues": [
+        true,
+        false
+      ],
+      "obsolete": false
+    }
+  ]
+}

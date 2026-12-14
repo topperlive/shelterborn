@@ -1,0 +1,2636 @@
+{
+  "locale": "da-DK",
+  "ui": {
+    "pageTitle": "SCUM Server Settings sammenligner",
+    "intro": "Sammenlign SCUM-standardindstillingerne med indstillingerne fra en anden server. Filerne læses lokalt i browseren og sendes ikke til en server.",
+    "languageLabel": "Sprog",
+    "defaultLabel": "Standardindstillinger (valgfri)",
+    "embeddedDefaultHint": "Uden en valgt fil bruges de indlejrede SCUM-standardindstillinger.",
+    "customSettingsLabel": "Brugerdefinerede indstillinger",
+    "otherServerLabel": "Brugerdefineret",
+    "compareButton": "Sammenlign",
+    "saveButton": "Gem HTML-rapport",
+    "resultsTitle": "Forskelle",
+    "filterPlaceholder": "Filtrér efter navn eller værdi",
+    "showSetting": "Indstilling",
+    "showStatus": "Status",
+    "showDefault": "Standard",
+    "statusChanged": "Ændret",
+    "statusOnlyOther": "Kun i brugerdefinerede indstillinger",
+    "statusDefaultUsed": "Standard bruges",
+    "statusSame": "Ens",
+    "noResults": "Ingen indstillinger matcher de valgte filtre.",
+    "selectOtherFile": "Vælg INI-filen med de brugerdefinerede indstillinger først.",
+    "onlyIniFiles": "Vælg kun INI-filer (.ini).",
+    "invalidIni": "Fandt ingen indstillinger. Kontrollér, at filen er en gyldig INI-fil.",
+    "embeddedDefaultError": "Den indlejrede standardfil kunne ikke indlæses.",
+    "readingFiles": "Læser og sammenligner filer…",
+    "comparedSuffix": "indstillinger sammenlignet.",
+    "documented": "Dokumenteret",
+    "documentedTitle": "Dokumenteret standardværdi",
+    "multiplierTitle": "Ændring i forhold til standard",
+    "hourSingular": "time",
+    "hourPlural": "timer",
+    "minuteSingular": "minut",
+    "minutePlural": "min",
+    "durationJoiner": " og ",
+    "information": "Information",
+    "obsolete": "Forældet",
+    "obsoleteTitle": "Denne indstilling er markeret som forældet.",
+    "reportTitle": "SCUM Server Settings: forskelle",
+    "reportCompared": "Standard sammenlignet med brugerdefinerede indstillinger",
+    "defaultUsedExplanation": "“Standard bruges” betyder, at indstillingen mangler i filen med de brugerdefinerede indstillinger, så spillet falder tilbage til standardværdien."
+  },
+  "settings": {
+    "ServerName": {
+      "name": "Servernavn",
+      "description": "Navnet på serveren.",
+      "valueDescription": "Standard tekstværdi fra standard-INI-filen."
+    },
+    "ServerDescription": {
+      "name": "Serverbeskrivelse",
+      "description": "Beskrivelsen af serveren.",
+      "valueDescription": "Standard tekstværdi fra standard-INI-filen."
+    },
+    "ServerPassword": {
+      "name": "Serveradgangskode",
+      "description": "Adgangskoden, der kræves for at oprette forbindelse til serveren.",
+      "valueDescription": "Standard tekstværdi fra standard-INI-filen."
+    },
+    "MaxPlayers": {
+      "name": "Maksimalt antal spillere",
+      "description": "Det maksimale antal spillere, der kan være forbundet til serveren samtidigt.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "ServerBannerUrl": {
+      "name": "URL til serverbanner",
+      "description": "Internetadressen til serverens bannerbillede.",
+      "valueDescription": "Standard tekstværdi fra standard-INI-filen."
+    },
+    "ServerPlaystyle": {
+      "name": "Serverens spillestil",
+      "description": "Serverens foretrukne spillestil.",
+      "valueDescription": {
+        "PVP": "Player versus Player – spillere kan kæmpe mod hinanden.",
+        "PVE": "Player versus Environment – fokus på kamp mod spillets verden og NPC'er.",
+        "PVPVE": "Player versus Player og Player versus Environment – både spillerkamp og kamp mod spillets verden.",
+        "RPPVP": "Roleplay Player versus Player – rollespilsorienteret server med spiller-mod-spiller-kamp.",
+        "RPPVE": "Roleplay Player versus Environment – rollespilsorienteret server med fokus på spillets verden."
+      }
+    },
+    "WelcomeMessage": {
+      "name": "Velkomstbesked",
+      "description": "Angiver den velkomstbesked, som serveren viser.",
+      "valueDescription": "Standard tekstværdi fra standard-INI-filen."
+    },
+    "MessageOfTheDay": {
+      "name": "Dagens besked",
+      "description": "Angiver serverens besked for dagen.",
+      "valueDescription": "Standard tekstværdi fra standard-INI-filen."
+    },
+    "MessageOfTheDayCooldown": {
+      "name": "Nedkølingstid for dagens besked",
+      "description": "Angiver ventetiden mellem visninger af dagens besked, målt i minutter.",
+      "valueDescription": "Minimum: 10 minutter. Maksimum: 720 minutter."
+    },
+    "MinServerTickRate": {
+      "name": "Minimum server-tickrate",
+      "description": "Den laveste tickrate, som serveren vil køre med.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "MaxServerTickRate": {
+      "name": "Maksimum server-tickrate",
+      "description": "Den højeste tickrate, som serveren vil køre med.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "MaxPing": {
+      "name": "Maksimal ping",
+      "description": "Grænseværdi, som spillerens ping sammenlignes med som en del af kontrollen ved login.",
+      "valueDescription": "Minimum: 10. Maksimum: 999."
+    },
+    "LogoutTimer": {
+      "name": "Logudtimer",
+      "description": "Tiden i sekunder, før spillerens figur fjernes fra spillet, efter spilleren logger ud.",
+      "valueDescription": "Minimum: 1 sekund. Maksimum: 600 sekunder."
+    },
+    "LogoutTimerWhileCaptured": {
+      "name": "Logudtimer, mens spilleren er bundet",
+      "description": "Tiden i sekunder, før spillerens figur fjernes fra spillet, hvis spilleren logger ud, mens vedkommende er bundet.",
+      "valueDescription": "Minimum: 1 sekund. Maksimum: 600 sekunder."
+    },
+    "LogoutTimerInBunker": {
+      "name": "Logudtimer i bunker",
+      "description": "Tiden i sekunder, før spillerens figur fjernes fra spillet, hvis spilleren logger ud, mens vedkommende befinder sig i en bunker.",
+      "valueDescription": "Minimum: 1 sekund. Maksimum: 36000 sekunder."
+    },
+    "AllowFirstPerson": {
+      "name": "Tillad førstepersonsperspektiv",
+      "description": "Aktiverer eller deaktiverer spillernes mulighed for at bruge førstepersonsperspektiv.",
+      "valueDescription": {
+        "true": "Spillere må bruge førstepersonsperspektiv.",
+        "false": "Spillere må ikke bruge førstepersonsperspektiv."
+      }
+    },
+    "AllowThirdPerson": {
+      "name": "Tillad tredjepersonsperspektiv",
+      "description": "Aktiverer eller deaktiverer spillernes mulighed for at bruge tredjepersonsperspektiv.",
+      "valueDescription": {
+        "true": "Spillere må bruge tredjepersonsperspektiv.",
+        "false": "Spillere må ikke bruge tredjepersonsperspektiv."
+      }
+    },
+    "AllowCrosshair": {
+      "name": "Tillad sigtekorn",
+      "description": "Aktiverer eller deaktiverer sigtekornet på våben.",
+      "valueDescription": {
+        "true": "Sigtekorn er aktiveret.",
+        "false": "Sigtekorn er deaktiveret."
+      }
+    },
+    "AllowVoting": {
+      "name": "Tillad spillerafstemninger",
+      "description": "Aktiverer eller deaktiverer afstemninger blandt spillerne.",
+      "valueDescription": {
+        "true": "Spillerafstemninger er aktiveret.",
+        "false": "Spillerafstemninger er deaktiveret."
+      }
+    },
+    "AllowMapScreen": {
+      "name": "Tillad kortvisning",
+      "description": "Aktiverer eller deaktiverer kortskærmen.",
+      "valueDescription": {
+        "true": "Kortskærmen er tilgængelig.",
+        "false": "Kortskærmen er deaktiveret."
+      }
+    },
+    "AllowKillClaiming": {
+      "name": "Tillad krav på drab",
+      "description": "Aktiverer eller deaktiverer funktionen til at gøre krav på drab.",
+      "valueDescription": {
+        "true": "Funktionen til at gøre krav på drab er aktiveret.",
+        "false": "Funktionen til at gøre krav på drab er deaktiveret."
+      }
+    },
+    "AllowComa": {
+      "name": "Tillad koma",
+      "description": "Aktiverer eller deaktiverer koma-funktionen.",
+      "valueDescription": {
+        "true": "Koma-funktionen er aktiveret.",
+        "false": "Koma-funktionen er deaktiveret."
+      }
+    },
+    "AllowMinesAndTraps": {
+      "name": "Tillad miner og fælder",
+      "description": "Aktiverer eller deaktiverer brugen af miner og fælder.",
+      "valueDescription": {
+        "true": "Miner og fælder må bruges.",
+        "false": "Miner og fælder må ikke bruges."
+      }
+    },
+    "AllowSkillGainInSafeZones": {
+      "name": "Tillad færdighedsfremskridt i sikkerhedszoner",
+      "description": "Aktiverer eller deaktiverer optjening af erfaring, mens spilleren befinder sig i sikkerhedszoner.",
+      "valueDescription": {
+        "true": "Spillere kan optjene erfaring i sikkerhedszoner.",
+        "false": "Spillere kan ikke optjene erfaring i sikkerhedszoner."
+      }
+    },
+    "AllowEvents": {
+      "name": "Tillad events",
+      "description": "Aktiverer eller deaktiverer events i spillet.",
+      "valueDescription": {
+        "true": "Events i spillet er aktiveret.",
+        "false": "Events i spillet er deaktiveret."
+      }
+    },
+    "LimitGlobalChat": {
+      "name": "Begræns global chat",
+      "description": "Bestemmer, om global chat kun er tilgængelig for administratorer og udviklere, eller om alle spillere kan bruge den.",
+      "valueDescription": {
+        "true": "Global chat er begrænset til administratorer og udviklere.",
+        "false": "Global chat er tilgængelig for alle."
+      }
+    },
+    "AllowGlobalChat": {
+      "name": "Tillad global chat",
+      "description": "Aktiverer eller deaktiverer global chat.",
+      "valueDescription": {
+        "true": "Global chat er aktiveret.",
+        "false": "Global chat er deaktiveret."
+      }
+    },
+    "AllowLocalChat": {
+      "name": "Tillad lokal chat",
+      "description": "Aktiverer eller deaktiverer lokal chat.",
+      "valueDescription": {
+        "true": "Lokal chat er aktiveret.",
+        "false": "Lokal chat er deaktiveret."
+      }
+    },
+    "AllowSquadChat": {
+      "name": "Tillad squad-chat",
+      "description": "Aktiverer eller deaktiverer chat for squad-medlemmer.",
+      "valueDescription": {
+        "true": "Squad-chat er aktiveret.",
+        "false": "Squad-chat er deaktiveret."
+      }
+    },
+    "AllowAdminChat": {
+      "name": "Tillad administratorchat",
+      "description": "Aktiverer eller deaktiverer administratorchat.",
+      "valueDescription": {
+        "true": "Administratorchat er aktiveret.",
+        "false": "Administratorchat er deaktiveret."
+      }
+    },
+    "RustyLocksLogging": {
+      "name": "Logning af dirkning af rustne låse",
+      "description": "Aktiverer eller deaktiverer logning af dirkning af låse i spilverdenen.",
+      "valueDescription": {
+        "true": "Dirkning af låse i spilverdenen bliver logget.",
+        "false": "Dirkning af låse i spilverdenen bliver ikke logget."
+      }
+    },
+    "HideKillNotification": {
+      "name": "Skjul drabsnotifikationer",
+      "description": "Bestemmer, om notifikationer om drab skal skjules eller vises.",
+      "valueDescription": {
+        "true": "Drabsnotifikationer skjules.",
+        "false": "Drabsnotifikationer vises."
+      }
+    },
+    "DisableTimedGifts": {
+      "name": "Deaktiver tidsbestemte gaver",
+      "description": "Aktiverer eller deaktiverer tidsbestemte gaver.",
+      "valueDescription": {
+        "true": "Tidsbestemte gaver er deaktiveret.",
+        "false": "Tidsbestemte gaver er aktiveret."
+      }
+    },
+    "UseMapBaseBuildingRestriction": {
+      "name": "Brug kortbaserede byggebegrænsninger",
+      "description": "Aktiverer eller deaktiverer byggebegrænsninger i bestemte dele af kortet.",
+      "valueDescription": {
+        "true": "Byggebegrænsninger på bestemte dele af kortet er aktiveret.",
+        "false": "Disse kortbaserede byggebegrænsninger er deaktiveret."
+      }
+    },
+    "DisableBaseBuilding": {
+      "name": "Deaktiver basebyggeri",
+      "description": "Aktiverer eller deaktiverer muligheden for at bygge baser.",
+      "valueDescription": {
+        "true": "Basebyggeri er deaktiveret.",
+        "false": "Basebyggeri er tilladt."
+      }
+    },
+    "VotingDuration": {
+      "name": "Afstemningens varighed",
+      "description": "Den tid i sekunder, som spillerne har til at stemme.",
+      "valueDescription": "Minimum: 30 sekunder. Maksimum: 600 sekunder."
+    },
+    "PlayerMinimalVotingInterest": {
+      "name": "Mindste deltagelse i afstemning",
+      "description": "Andelen af spillerne, der skal afgive en stemme, for at afstemningen er gyldig.",
+      "valueDescription": "Angives som en andel/procentdel af spillerne, der skal stemme. Der er ikke angivet et minimum eller maksimum i den viste beskrivelse."
+    },
+    "PlayerPositiveVotePercentage": {
+      "name": "Nødvendig andel ja-stemmer",
+      "description": "Andelen af ja-stemmer, der kræves, for at afstemningen bliver vedtaget.",
+      "valueDescription": "Angives som en andel/procentdel af stemmerne. Der er ikke angivet et minimum eller maksimum i den viste beskrivelse."
+    },
+    "MasterServerUpdateSendInterval": {
+      "name": "Interval for opdateringer til masterserver",
+      "description": "Hvor ofte serveren sender opdateringer til masterserveren, målt i sekunder.",
+      "valueDescription": "Standard decimalværdi fra standard-INI-filen."
+    },
+    "MasterServerIsLocalTest": {
+      "name": "Brug lokal proxyserver",
+      "description": "Angiver, om der skal bruges en lokal proxyserver. Beskrivelsen angiver funktionen som beregnet til hurtigere udvikling.",
+      "valueDescription": {
+        "true": "Lokal proxyserver anvendes.",
+        "false": "Lokal proxyserver anvendes ikke."
+      }
+    },
+    "PartialWipe": {
+      "name": "Delvis wipe",
+      "description": "Aktiverer eller deaktiverer en delvis nulstilling af serveren. Ved næste servergenstart slettes fremskridt i verden, mens figurens færdighedserfaring og attributfremskridt bevares.",
+      "valueDescription": {
+        "true": "Delvis wipe udføres ved servergenstart.",
+        "false": "Delvis wipe udføres ikke."
+      }
+    },
+    "GoldWipe": {
+      "name": "Gold wipe",
+      "description": "Aktiverer eller deaktiverer nulstilling af guld på serveren. Ved næste servergenstart slettes alt guld fra spillernes bankkonti.",
+      "valueDescription": {
+        "true": "Alt guld på spillernes bankkonti slettes ved servergenstart.",
+        "false": "Spillernes guld bevares."
+      }
+    },
+    "FullWipe": {
+      "name": "Fuld wipe",
+      "description": "Aktiverer eller deaktiverer en fuld nulstilling af serveren.",
+      "valueDescription": {
+        "true": "Fuld wipe er aktiveret.",
+        "false": "Fuld wipe er deaktiveret."
+      }
+    },
+    "ItemVirtualizationRelevancyUpdatePeriod": {
+      "name": "Opdateringsinterval for item-virtualisering",
+      "description": "Hvor ofte virtualiseringssystemet opdateres, målt i sekunder.",
+      "valueDescription": "Angiver intervallet mellem opdateringer af virtualiseringssystemet i sekunder."
+    },
+    "ItemVirtualizationEventProcessingTimeBudget": {
+      "name": "Tidsbudget for behandling af virtualiseringshændelser",
+      "description": "Hvor lang tid opdateringen af virtualiseringssystemet må tage, målt i millisekunder.",
+      "valueDescription": "Angiver den maksimalt tilladte behandlingstid for en opdatering i millisekunder."
+    },
+    "ItemVirtualizationVisitorDistanceTravelledForUpdate": {
+      "name": "Bevægelsesafstand før opdatering af item-virtualisering",
+      "description": "Hvor langt en spiller skal bevæge sig, målt i centimeter, før det udløser en opdatering af virtualiseringssystemet.",
+      "valueDescription": "Angiver den nødvendige spillerbevægelse i centimeter."
+    },
+    "ItemVirtualizationVisitorBounds": {
+      "name": "Afstand omkring spiller ved devirtualisering",
+      "description": "Hvor stort et område omkring spilleren, målt i centimeter, der medregnes under devirtualisering.",
+      "valueDescription": "Angiver størrelsen på området omkring spilleren i centimeter."
+    },
+    "VirtualizedItemBounds": {
+      "name": "Standardstørrelse for virtualiserede genstande",
+      "description": "Den standardstørrelse i centimeter, som hver genstand antages at have, når den vurderes med henblik på devirtualisering.",
+      "valueDescription": "Angiver den antagne størrelse for hver genstand i centimeter."
+    },
+    "FameGainMultiplier": {
+      "name": "Multiplikator for berømmelsespoint",
+      "description": "Global multiplikator for optjening af berømmelsespoint (Fame Points).",
+      "valueDescription": "1.0 = standard optjening; under 1.0 = færre point; over 1.0 = flere point."
+    },
+    "FamePointPenaltyOnDeath": {
+      "name": "Tab af berømmelsespoint ved død",
+      "description": "Andelen af spillerens berømmelsespoint, som mistes ved enhver form for død, bortset fra når spilleren bliver dræbt af en anden fange.",
+      "valueDescription": "Angiver den andel af spillerens Fame Points, der mistes ved død."
+    },
+    "FamePointPenaltyOnKilled": {
+      "name": "Tab af berømmelsespoint ved drab",
+      "description": "Andelen af spillerens berømmelsespoint, som mistes, når spilleren bliver dræbt af en anden fange.",
+      "valueDescription": "Angiver den andel af spillerens Fame Points, der mistes, når en anden fange dræber spilleren."
+    },
+    "FamePointRewardOnKill": {
+      "name": "Belønning i berømmelsespoint ved drab",
+      "description": "Andelen af offerets berømmelsespoint, som drabsmanden modtager, når vedkommende dræber en anden fange.",
+      "valueDescription": "Angiver den andel af offerets Fame Points, som gives til spilleren, der udfører drabet."
+    },
+    "LogSuicides": {
+      "name": "Log registrering af selvmord",
+      "description": "Bestemmer, om selvmord registreres i drabsloggen.",
+      "valueDescription": {
+        "true": "Selvmord registreres i drabsloggen.",
+        "false": "Selvmord registreres ikke i drabsloggen."
+      }
+    },
+    "EnableSpawnOnGround": {
+      "name": "Aktivér genoplivning på jorden",
+      "description": "Aktiverer spillerens spawn på jorden i stedet for spawn med faldskærm.",
+      "valueDescription": {
+        "true": "Spillere spawner på jorden.",
+        "false": "Spillere spawner med faldskærm."
+      }
+    },
+    "DeleteInactiveUsers": {
+      "name": "Slet inaktive spillere",
+      "description": "Aktiverer eller deaktiverer sletning af inaktive spillere, når serveren starter.",
+      "valueDescription": {
+        "true": "Inaktive spillere slettes ved serverstart.",
+        "false": "Inaktive spillere slettes ikke ved serverstart."
+      }
+    },
+    "DaysSinceLastLoginToBecomeInactive": {
+      "name": "Dage siden seneste login før en spiller bliver inaktiv",
+      "description": "Antallet af dage, der skal gå efter en spillers seneste login, før spilleren kan slettes fra databasen.",
+      "valueDescription": "Angiver, hvor mange dage en spiller skal have været væk, før spilleren betragtes som inaktiv og kan slettes. De viste oplysninger angiver minimum og maksimum som pladsholderne {0} og {1}; de konkrete grænser fremgår ikke af skærmbilledet."
+    },
+    "DeleteBannedUsers": {
+      "name": "Slet bannlyste spillere",
+      "description": "Aktiverer eller deaktiverer sletning af bannlyste spillere, når serveren starter.",
+      "valueDescription": {
+        "true": "Bannlyste spillere slettes ved serverstart.",
+        "false": "Bannlyste spillere slettes ikke ved serverstart."
+      }
+    },
+    "MaximumTimeForChestsInForbiddenZones": {
+      "name": "Maksimal tid for kister i forbudte zoner",
+      "description": "Den maksimale tid i HH:MM:SS, som en kiste må befinde sig i en forbudt zone.",
+      "valueDescription": "Minimum: 00:00:00. Maksimum: 2400:00:00."
+    },
+    "LogChestOwnership": {
+      "name": "Log ændringer i kisteejerskab",
+      "description": "Bestemmer, om ændringer i ejerskabet af kister skal registreres i filen chest_ownership.log.",
+      "valueDescription": {
+        "true": "Ændringer i kisteejerskab registreres i chest_ownership.log.",
+        "false": "Ændringer i kisteejerskab registreres ikke i chest_ownership.log."
+      }
+    },
+    "ServerSettingsVersion": {
+      "name": "",
+      "description": "",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "MaxPingCheckEnabled": {
+      "name": "Aktivér kontrol af maksimal ping",
+      "description": "Bestemmer, om serverens indstilling for maksimal ping håndhæves ved forbindelsesforsøg.",
+      "valueDescription": {
+        "true": "Maksimal ping håndhæves. Spillere, der overskrider grænsen, kan blive afvist.",
+        "false": "Maksimal ping håndhæves ikke; spillere kan oprette forbindelse uanset pingværdi."
+      }
+    },
+    "DisableExamineGhost": {
+      "name": "Deaktiver spøgelsesvisning ved undersøgelse",
+      "description": "Aktiverer eller deaktiverer funktionen 'examine ghost'.",
+      "valueDescription": {
+        "true": "Examine ghost-funktionen er deaktiveret.",
+        "false": "Examine ghost-funktionen er aktiveret."
+      }
+    },
+    "PlaySafeIdProtection": {
+      "name": "PlaySafe ID-beskyttelse",
+      "description": "Tillader kun spillere at tilslutte sig serveren, hvis de har verificeret deres identitet, tilknyttet deres konto og ikke aktuelt er bannlyst på PlaySafe ID.",
+      "valueDescription": {
+        "true": "Kun spillere, der opfylder PlaySafe ID-kravene, kan tilslutte sig.",
+        "false": "PlaySafe ID-kravene håndhæves ikke af denne indstilling."
+      }
+    },
+    "DeleteDuplicateChestsOnServerStartup": {
+      "name": "Slet duplikerede kister ved serverstart",
+      "description": "Bestemmer, om duplikerede kister skal slettes, når serveren starter.",
+      "valueDescription": {
+        "true": "Duplikerede kister slettes ved serverstart.",
+        "false": "Duplikerede kister slettes ikke automatisk ved serverstart."
+      }
+    },
+    "UseBuildingProximityRestrictions": {
+      "name": "Brug afstandsbegrænsninger for byggeri",
+      "description": "Aktiverer eller deaktiverer byggebegrænsninger, der er baseret på afstanden til andre bygninger.",
+      "valueDescription": {
+        "true": "Afstandsbaserede byggebegrænsninger er aktiveret.",
+        "false": "Afstandsbaserede byggebegrænsninger er deaktiveret."
+      }
+    },
+    "MaxNumberOfConsecutiveHighPingReadings": {
+      "name": "Maksimalt antal på hinanden følgende målinger med høj ping",
+      "description": "Antallet af gange en spiller skal måles med høj ping i træk, før spilleren bliver smidt af serveren.",
+      "valueDescription": "Angiver, hvor mange på hinanden følgende målinger med høj ping der skal forekomme, før spilleren bliver smidt af serveren."
+    },
+    "MaxAllowedBirds": {
+      "name": "Maksimalt antal fugle",
+      "description": "Angiver det maksimale antal fugle, der må optræde i verden.",
+      "valueDescription": "Maksimalt antal fugle. Skærmbilledet angiver ikke standardværdi eller tilladt interval."
+    },
+    "MaxAllowedCharacters": {
+      "name": "Maksimalt antal karakterer",
+      "description": "Angiver det maksimale antal karakterer, der må være til stede i verden, inklusive spillerkarakterer.",
+      "valueDescription": "Standardværdi: 180. Minimum: 0. Maksimum: 1024."
+    },
+    "MaxAllowedPuppets": {
+      "name": "Maksimalt antal puppets",
+      "description": "Angiver det maksimale antal puppets, der må være til stede i verden.",
+      "valueDescription": "Standardværdi: Ubegrænset. Minimum: 0. Maksimum: 1024."
+    },
+    "MaxAllowedAnimals": {
+      "name": "Maksimalt antal dyr",
+      "description": "Angiver det maksimale antal dyr, der må optræde i verden.",
+      "valueDescription": "Maksimalt antal dyr. Skærmbilledet angiver ikke standardværdi eller tilladt interval."
+    },
+    "MaxAllowedNPCs": {
+      "name": "Maksimalt antal bevæbnede NPC'er",
+      "description": "Angiver det maksimale antal NPC'er, der må være til stede i verden.",
+      "valueDescription": "Standardværdi: 64. Minimum: 0. Maksimum: 512."
+    },
+    "EncounterBaseCharacterAmountMultiplier": {
+      "name": "Multiplikator for grundantal af karakterer i encounters",
+      "description": "Multiplikator for grundantallet af karakterer, der spawner i et encounter.",
+      "valueDescription": "1.0 = standard grundantal; under 1.0 = færre karakterer; over 1.0 = flere karakterer."
+    },
+    "EncounterExtraCharacterPerPlayerMultiplier": {
+      "name": "Multiplikator for ekstra encounter-karakterer pr. spiller",
+      "description": "Multiplikator for antallet af ekstra karakterer, der lægges til grundantallet for hver spiller.",
+      "valueDescription": "1.0 = standard antal ekstra karakterer pr. spiller; under 1.0 = færre; over 1.0 = flere."
+    },
+    "EncounterExtraCharacterPlayerCapMultiplier": {
+      "name": "Multiplikator for spillergrænse ved ekstra encounter-karakterer",
+      "description": "Multiplikator for grænsen for, hvor mange spillere der tæller med, når ekstra karakterer til et encounter beregnes. Over denne grænse tilføjes der ikke flere ekstra karakterer.",
+      "valueDescription": "1.0 = standard spillergrænse; under 1.0 = lavere grænse; over 1.0 = højere grænse."
+    },
+    "EncounterCharacterRespawnTimeMultiplier": {
+      "name": "Multiplikator for respawntid for encounter-karakterer",
+      "description": "Multiplikator for den tid, der går, før encounter-karakterer respawner.",
+      "valueDescription": "1.0 = standard respawntid; under 1.0 = kortere ventetid; over 1.0 = længere ventetid."
+    },
+    "EncounterCharacterRespawnBatchSizeMultiplier": {
+      "name": "Multiplikator for antal encounter-karakterer pr. respawn-bølge",
+      "description": "Multiplikator for antallet af karakterer, der respawner samlet i én bølge.",
+      "valueDescription": "1.0 = standard antal pr. bølge; under 1.0 = færre pr. bølge; over 1.0 = flere pr. bølge."
+    },
+    "EncounterCharacterAggressiveSpawnChanceOverride": {
+      "name": "Overskriv chance for aggressiv spawn af encounter-karakterer",
+      "description": "Angiver en procentchance for, at encounter-karakterer spawner, som om de allerede kender spillerens position. Gælder alle typer encounters.",
+      "valueDescription": "Standardværdi: 0. Minimum: 0. Maksimum: 100. Værdien angives som en procentchance."
+    },
+    "EncounterCharacterAINoiseResponseRadiusMultiplier": {
+      "name": "Multiplikator for AI-karakterers reaktionsradius på lyde",
+      "description": "Ændrer afstanden, hvorfra AI-karakterer kan høre lyde fra andre AI-karakterer, eksempelvis et puppets skrig.",
+      "valueDescription": "1.0 = standard høreafstand; under 1.0 = kortere afstand; over 1.0 = længere afstand."
+    },
+    "EncounterHordeGroupBaseCharacterAmountMultiplier": {
+      "name": "Multiplikator for grundantal af karakterer i hordegrupper",
+      "description": "Ændrer grundantallet af karakterer, der spawner i en hordegruppe under et encounter.",
+      "valueDescription": "1.0 = standard grundantal; under 1.0 = færre karakterer; over 1.0 = flere karakterer."
+    },
+    "EncounterHordeGroupExtraCharacterPerPlayerMultiplier": {
+      "name": "Multiplikator for ekstra hordegruppekarakterer pr. spiller",
+      "description": "Ændrer antallet af ekstra karakterer, der føjes til hordegruppens grundantal for hver spiller.",
+      "valueDescription": "1.0 = standard antal ekstra karakterer pr. spiller; under 1.0 = færre; over 1.0 = flere."
+    },
+    "EncounterHordeGroupExtraCharacterPlayerCapMultiplier": {
+      "name": "Multiplikator for spillergrænse ved ekstra hordegruppekarakterer",
+      "description": "Ændrer grænsen for, hvor mange spillere der tæller med ved beregning af ekstra karakterer i en hordegruppe. Over grænsen tilføjes der ikke flere ekstra karakterer.",
+      "valueDescription": "1.0 = standard spillergrænse; under 1.0 = lavere grænse; over 1.0 = højere grænse."
+    },
+    "EncounterHordeBaseCharacterAmountMultiplier": {
+      "name": "Multiplikator for grundantal af horde-karakterer",
+      "description": "Ændrer grundantallet af horde-karakterer, der spawner i et encounter.",
+      "valueDescription": "1.0 = standard grundantal; under 1.0 = færre karakterer; over 1.0 = flere karakterer."
+    },
+    "EncounterHordeExtraCharacterPerPlayerMultiplier": {
+      "name": "Multiplikator for ekstra horde-karakterer pr. spiller",
+      "description": "Ændrer antallet af ekstra horde-karakterer, der føjes til grundantallet for hver spiller.",
+      "valueDescription": "1.0 = standard antal ekstra karakterer pr. spiller; under 1.0 = færre; over 1.0 = flere."
+    },
+    "EncounterHordeExtraCharacterPlayerCapMultiplier": {
+      "name": "Multiplikator for spillergrænse ved ekstra horde-karakterer",
+      "description": "Ændrer grænsen for, hvor mange spillere der tæller med ved beregning af ekstra karakterer i en horde. Over grænsen tilføjes der ikke flere ekstra karakterer.",
+      "valueDescription": "1.0 = standard spillergrænse; under 1.0 = lavere grænse; over 1.0 = højere grænse."
+    },
+    "EncounterHordeActivationChanceMultiplier": {
+      "name": "Multiplikator for aktiveringschance for horde",
+      "description": "Ændrer sandsynligheden for, at en horde aktiveres i et horde-encounter.",
+      "valueDescription": "1.0 = standard aktiveringschance; under 1.0 = lavere chance; over 1.0 = højere chance."
+    },
+    "EncounterHordeNoiseCheckCooldownMultiplier": {
+      "name": "Multiplikator for nedkølingstid mellem hordens lydkontroller",
+      "description": "Ændrer ventetiden mellem de lydkontroller, der bruges til at aktivere en horde.",
+      "valueDescription": "1.0 = standard ventetid; under 1.0 = kortere ventetid; over 1.0 = længere ventetid."
+    },
+    "EncounterHordeSpawnDistanceMultiplier": {
+      "name": "Multiplikator for hordens spawnafstand",
+      "description": "Ændrer afstanden fra spilleren, hvor horde-karakterer spawner.",
+      "valueDescription": "1.0 = standard spawnafstand; under 1.0 = kortere afstand; over 1.0 = længere afstand."
+    },
+    "EncounterHordeGroupRefillTimeMultiplier": {
+      "name": "Multiplikator for genopfyldningstid for hordegrupper",
+      "description": "Ændrer den tid, der går, før en hordegruppe bliver genopfyldt.",
+      "valueDescription": "1.0 = standard genopfyldningstid; under 1.0 = kortere tid; over 1.0 = længere tid."
+    },
+    "EncounterHordeShouldPlayActivationSound": {
+      "name": "Afspil aktiveringslyd for horde",
+      "description": "Bestemmer, om der afspilles en lyd, når en horde aktiveres.",
+      "valueDescription": {
+        "true": "Aktiveringslyden afspilles.",
+        "false": "Aktiveringslyden afspilles ikke."
+      }
+    },
+    "EncounterHordePuppetHordeActivationScreamOverrideChance": {
+      "name": "Chance for at puppet-skrig aktiverer en horde",
+      "description": "Angiver sandsynligheden for, at et puppet-skrig bliver et skrig, der aktiverer en horde.",
+      "valueDescription": "Standardværdi: 30. Minimum: 0. Maksimum: 100. Værdien angives som en procentchance."
+    },
+    "EncounterCanRemoveLowPriorityCharacters": {
+      "name": "Tillad fjernelse af lavt prioriterede karakterer",
+      "description": "Eksperimentel indstilling. Bestemmer, om encounter-manageren må forsøge at fjerne karakterer med lav prioritet. Det er karakterer, der befinder sig på afstand af spillere, uden for deres synsfelt og ikke er i kamp.",
+      "valueDescription": {
+        "true": "Encounter-manageren må forsøge at fjerne lavt prioriterede karakterer.",
+        "false": "Encounter-manageren må ikke forsøge at fjerne lavt prioriterede karakterer."
+      }
+    },
+    "EncounterCanClampCharacterNumWhenOutOfResources": {
+      "name": "Begræns antal karakterer, når ressourcerne er opbrugt",
+      "description": "Eksperimentel indstilling. Hvis et encounter kan spawne uden at overholde karaktergrænsen, tvinger denne indstilling antallet af spawnede karakterer ned på den minimumsværdi, der er defineret for det pågældende encounter.",
+      "valueDescription": {
+        "true": "Antallet begrænses til encounterets definerede minimum, når betingelsen er opfyldt.",
+        "false": "Denne ekstra begrænsning anvendes ikke."
+      }
+    },
+    "EncounterGlobalZoneCooldownMultiplier": {
+      "name": "Multiplikator for global nedkølingstid i encounter-zoner",
+      "description": "Ændrer nedkølingstiden i encounter-zoner for alle spillere.",
+      "valueDescription": "1.0 = standard nedkølingstid; under 1.0 = kortere nedkølingstid; over 1.0 = længere nedkølingstid."
+    },
+    "EncounterEnableSpawnPreventionAreaSpawnOnCharacterDeath": {
+      "name": "Opret spawnforhindringszone ved karakterens død",
+      "description": "Bestemmer, om der skal oprettes en zone omkring en dræbt karakter, som forhindrer nye karakterer i at spawne i området.",
+      "valueDescription": {
+        "true": "Der oprettes en spawnforhindringszone omkring den dræbte karakter.",
+        "false": "Der oprettes ikke en spawnforhindringszone."
+      }
+    },
+    "EncounterNeverRespawnCharacters": {
+      "name": "Forhindr genoplivning af karakterer i encounters",
+      "description": "Forhindrer, at karakterer genopstår i encounters, hvor genoplivning ellers er mulig.",
+      "valueDescription": {
+        "true": "Karakterer genopstår ikke i encounters.",
+        "false": "Karakterer kan genopstå i encounters, hvor det ellers er muligt."
+      }
+    },
+    "PuppetWorldEncounterSpawnWeightMultiplier": {
+      "name": "Multiplikator for puppet-spawnchance i den åbne verden",
+      "description": "Ændrer den vægt, der bruges ved tilfældig spawning af puppets i den åbne verden, og dermed deres spawnchance.",
+      "valueDescription": "1.0 = standard spawnvægt; under 1.0 = lavere spawnvægt; over 1.0 = højere spawnvægt."
+    },
+    "AnimalWorldEncounterSpawnWeightMultiplier": {
+      "name": "Multiplikator for dyre-spawnvægt i den åbne verden",
+      "description": "Ændrer spawnvægten for dyr i encounters i den åbne verden.",
+      "valueDescription": "1.0 = standard spawnvægt; under 1.0 = lavere spawnvægt; over 1.0 = højere spawnvægt."
+    },
+    "NPCWorldEncounterSpawnWeightMultiplier": {
+      "name": "Spawnvægtmultiplikator for NPC-world-encounters",
+      "description": "",
+      "valueDescription": "Skærmbilledet viser ikke en beskrivelse eller yderligere værdiinformation."
+    },
+    "DropshipWorldEncounterSpawnWeightMultiplier": {
+      "name": "Multiplikator for dropship-spawnchance i den åbne verden",
+      "description": "Ændrer den vægt, der bruges ved tilfældig spawning af dropships i den åbne verden, og dermed deres spawnchance.",
+      "valueDescription": "1.0 = standard spawnvægt; under 1.0 = lavere spawnvægt; over 1.0 = højere spawnvægt."
+    },
+    "EnableDropshipAbandonedBunkerEncounter": {
+      "name": "Aktivér dropship-encounter ved forladte bunkere",
+      "description": "Bestemmer, om alarmen i en forladt bunker kan udløse et dropship-encounter.",
+      "valueDescription": {
+        "true": "Bunkeralarmer kan udløse dropship-encounters.",
+        "false": "Bunkeralarmer udløser ikke dropship-encounters."
+      }
+    },
+    "DropshipAbandonedBunkerEncounterTriggerChance": {
+      "name": "Chance for dropship-encounter ved alarm i forladt bunker",
+      "description": "Angiver sandsynligheden for, at et dropship-encounter udløses, når alarmen aktiveres i en forladt bunker.",
+      "valueDescription": "Standardværdi: 50. Minimum: 0. Maksimum: 100. Værdien angives som en procentchance."
+    },
+    "BaseBuildingEncounterTriggerChance": {
+      "name": "Chance for at udløse base building-encounter",
+      "description": "Angiver sandsynligheden for, at et base building-encounter udløses.",
+      "valueDescription": "Standardværdi: 7.5. Minimum: 0. Maksimum: 100. Værdien angives som en procentchance."
+    },
+    "BaseBuildingEncounterTriggerTimeMultiplier": {
+      "name": "Multiplikator for start- og nedkølingstid for base building-encounter",
+      "description": "Ændrer både den indledende tid før et base building-encounter udløses og dets nedkølingstid.",
+      "valueDescription": "1.0 = standardtider; under 1.0 = kortere tider; over 1.0 = længere tider."
+    },
+    "EnableDropshipBaseBuildingEncounter": {
+      "name": "Aktivér dropship-encounters ved stærke spillerbaser",
+      "description": "Bestemmer, om dropship-encounters kan spawne ved spillerbaser, der vurderes som stærke.",
+      "valueDescription": {
+        "true": "Dropship-encounters kan spawne ved stærke spillerbaser.",
+        "false": "Dropship-encounters spawner ikke ved stærke spillerbaser via denne funktion."
+      }
+    },
+    "SpawnEncountersInThreatZonesIgnoringBaseBuilding": {
+      "name": "Tillad encounters i threat zones trods spillerbaser",
+      "description": "Bestemmer, om encounters må spawne i threat zones, selvom tilstedeværelsen af baser normalt ville forhindre spawning.",
+      "valueDescription": {
+        "true": "Encounters kan spawne i threat zones uden hensyn til den normale base-relaterede spawnforhindring.",
+        "false": "Den normale spawnforhindring på grund af baser gælder."
+      }
+    },
+    "EnableEncounterManagerLowPlayerCountMode": {
+      "name": "Aktivér encounter-managerens tilstand for få spillere",
+      "description": "Aktiverer Low Player Count-tilstand. Den øger threat zone-radius, øger antallet af zombier pr. encounter og aktiverer HTZ med det samme. Der advares om meget stor belastning på multiplayer-servere.",
+      "valueDescription": {
+        "true": "Low Player Count-tilstand aktiveres. Kan medføre meget stor serverbelastning på multiplayer-servere.",
+        "false": "Low Player Count-tilstand er deaktiveret."
+      }
+    },
+    "BaseBuildingEncounterMinNumElementsToStart": {
+      "name": "Minimum antal base building-elementer før encounter starter",
+      "description": "Angiver, hvor mange base building-elementer en base mindst skal have, før et base building-encounter kan starte.",
+      "valueDescription": "-1 bruger standardværdien 100. Værdier fra 0 til 10 begrænses til 10. Andre værdier følger den angivne grænse."
+    },
+    "BaseBuildingEncounterMinNumElementsToEnd": {
+      "name": "Antal resterende base building-elementer før encounter slutter",
+      "description": "Angiver, hvor mange base building-elementer der skal være tilbage, før et base building-encounter afsluttes.",
+      "valueDescription": "-1 bruger standardværdien 50. Værdier fra 0 til 5 begrænses til 5. Andre værdier følger den angivne grænse."
+    },
+    "BaseBuildingEncounterDamagePercentageIncreasePerSquadMember": {
+      "name": "Skadeforøgelse pr. ekstra squad-medlem ved base building-encounter",
+      "description": "Angiver den procentvise forøgelse af skaden på base building-elementer for hvert squad-medlem ud over det første.",
+      "valueDescription": "Angives som en procentvis skadeforøgelse pr. ekstra squad-medlem. Skærmbilledet angiver ikke standardværdi eller tilladt interval."
+    },
+    "BaseBuildingEncounterTimeToFullMinNumToEnd": {
+      "name": "Tid før fuldt minimumskrav for afslutning af base building-encounter",
+      "description": "Angiver, hvor længe en base skal have eksisteret, før den fulde værdi for minimumsantallet af baseelementer, der skal være tilbage for at afslutte et encounter, gælder. Tiden angives i dage.",
+      "valueDescription": "Standardværdi: 3 dage. Minimum: 0. Maksimum: 30 dage."
+    },
+    "BaseBuildingEncounterMaximumMinToEndReduction": {
+      "name": "Maksimal reduktion af minimumskravet for at afslutte base building-encounter",
+      "description": "Angiver den maksimale reduktion af antallet af baseelementer, der normalt skal være tilbage, før et base building-encounter afsluttes. Reduktionen starter ved oprettelse af basen og mindskes over tid.",
+      "valueDescription": "Standardværdi: 0. Minimum: 0. Maksimum: 1000."
+    },
+    "MaxAllowedDrones": {
+      "name": "Maksimalt antal droner",
+      "description": "Angiver det maksimale antal droner, der må spawne i verden.",
+      "valueDescription": "Skærmbilledet angiver ikke standardværdi eller tilladt interval."
+    },
+    "DisableSentrySpawning": {
+      "name": "Deaktivér spawning af sentries",
+      "description": "Bestemmer, om sentries må spawne i verden.",
+      "valueDescription": {
+        "true": "Spawning af sentries er deaktiveret.",
+        "false": "Spawning af sentries er tilladt."
+      }
+    },
+    "EnableSentryRespawning": {
+      "name": "Aktivér respawning af POI-sentries",
+      "description": "Bestemmer, om sentries ved POI'er kan respawne via dropships.",
+      "valueDescription": {
+        "true": "POI-sentries kan respawne via dropships.",
+        "false": "POI-sentries respawner ikke via dropships."
+      }
+    },
+    "DisableSuicidePuppetSpawning": {
+      "name": "Deaktivér spawning af suicide puppets",
+      "description": "Bestemmer, om suicide puppets (selvmordszombier) må spawne.",
+      "valueDescription": {
+        "true": "Spawning af suicide puppets er deaktiveret.",
+        "false": "Spawning af suicide puppets er tilladt."
+      }
+    },
+    "AbandonedBunkerCommotionThreshold": {
+      "name": "Støjgrænse i forladte bunkere",
+      "description": "Angiver støjgrænsen for uro i en forladt bunker.",
+      "valueDescription": "Standardværdi: 4. Minimum: 0. Maksimum: 1000."
+    },
+    "AbandonedBunkerCommotionThresholdPerPlayerExtra": {
+      "name": "Ekstra støjgrænse pr. spiller i forladte bunkere",
+      "description": "Angiver den ekstra støjgrænse, der tilføjes for hver spiller i en forladt bunker.",
+      "valueDescription": "Standardværdi: 0.75. Minimum: 0. Maksimum: 1000."
+    },
+    "AbandonedBunkerEnemyActivationThreshold": {
+      "name": "Støjgrænse for aktivering af fjender i forladte bunkere",
+      "description": "Angiver støjniveauet, der skal nås, før fjender aktiveres i en forladt bunker.",
+      "valueDescription": "Standardværdi: 5.5. Minimum: 0. Maksimum: 1000."
+    },
+    "AbandonedBunkerEnemyActivationThresholdPerPlayerExtra": {
+      "name": "Ekstra støjgrænse pr. spiller for fjendeaktivering i forladte bunkere",
+      "description": "Angiver, hvor meget den nødvendige støjgrænse for fjendeaktivering øges for hver ekstra spiller i en forladt bunker.",
+      "valueDescription": "Standardværdi: 1. Minimum: 0. Maksimum: 1000."
+    },
+    "AbandonedBunkerResetArmoryLockersOnActivationOnly": {
+      "name": "Nulstil kun våbenskabene, når den forladte bunker aktiveres",
+      "description": "Bestemmer, om loot i våbenskabene kun nulstilles, når den forladte bunker aktiveres.",
+      "valueDescription": {
+        "true": "Loot i våbenskabene nulstilles kun ved aktivering af den forladte bunker.",
+        "false": "Loot i våbenskabene nulstilles ikke kun ved denne aktivering; den særlige begrænsning er slået fra."
+      }
+    },
+    "PuppetsCanOpenDoors": {
+      "name": "Puppets kan åbne døre",
+      "description": "Bestemmer, om puppets kan åbne døre.",
+      "valueDescription": {
+        "true": "Puppets kan åbne døre.",
+        "false": "Puppets kan ikke åbne døre."
+      }
+    },
+    "PuppetsCanVaultWindows": {
+      "name": "Puppets kan forcere vinduer",
+      "description": "Bestemmer, om puppets kan forcere og komme igennem vinduer.",
+      "valueDescription": {
+        "true": "Puppets kan forcere vinduer.",
+        "false": "Puppets kan ikke forcere vinduer."
+      }
+    },
+    "PuppetHealthMultiplier": {
+      "name": "Multiplikator for puppets maksimale helbred",
+      "description": "Ændrer puppets maksimale helbred.",
+      "valueDescription": "1.0 = standard helbred; under 1.0 = mindre helbred; over 1.0 = mere helbred."
+    },
+    "DropshipHealthMultiplier": {
+      "name": "Multiplikator for dropships maksimale helbred",
+      "description": "Ændrer dropships maksimale helbred.",
+      "valueDescription": "1.0 = standard helbred; under 1.0 = mindre helbred; over 1.0 = mere helbred."
+    },
+    "SentryHealthMultiplier": {
+      "name": "Multiplikator for sentries maksimale helbred",
+      "description": "Ændrer sentries maksimale helbred.",
+      "valueDescription": "1.0 = standard helbred; under 1.0 = mindre helbred; over 1.0 = mere helbred."
+    },
+    "BaseBuildingAttackerSentryHealthMultiplier": {
+      "name": "Multiplikator for base building-angribende sentries maksimale helbred",
+      "description": "Ændrer det maksimale helbred for sentries, der angriber spillerbaser.",
+      "valueDescription": "1.0 = standard helbred; under 1.0 = mindre helbred; over 1.0 = mere helbred."
+    },
+    "ArmedNPCDifficultyLevel": {
+      "name": "Sværhedsgrad for bevæbnede NPC'er",
+      "description": "Angiver sværhedsgraden for bevæbnede NPC'er.",
+      "valueDescription": "Indstillingen styrer sværhedsgraden for bevæbnede NPC'er. Skærmbilledet angiver ikke mulige niveauer eller deres betydning."
+    },
+    "ProbabilityForArmedNPCToDropItemFromHandsWhenSearched": {
+      "name": "Sandsynlighed for at bevæbnet NPC taber genstanden i hånden ved søgning",
+      "description": "Angiver sandsynligheden for, at en bevæbnet NPC taber den genstand, vedkommende holder i hånden, når NPC'en bliver gennemsøgt.",
+      "valueDescription": "Værdien angiver sandsynligheden for, at genstanden droppes. Skærmbilledet angiver ikke standardværdi eller tilladt interval."
+    },
+    "StartTimeOfDay": {
+      "name": "Starttidspunkt for dagen",
+      "description": "Angiver klokkeslættet, hvor dagen starter i spillets døgncyklus.",
+      "valueDescription": "Format: HH:MM:SS. Minimum: 00:00:00. Maksimum: 23:59:59."
+    },
+    "TimeOfDaySpeed": {
+      "name": "Hastighed for døgnets tidsforløb",
+      "description": "Angiver, hvor hurtigt tidspunktet på dagen ændrer sig i spillet.",
+      "valueDescription": "Et helt døgn i spillet varer 24 ÷ TimeOfDaySpeed timer. Standardværdien 3,84 giver cirka 6 timer og 15 minutter. En værdi på 4 giver 6 timer."
+    },
+    "NighttimeDarkness": {
+      "name": "Mørkegrad om natten",
+      "description": "Angiver intensiteten af mørket om natten. Jo lavere værdien er, desto lysere er natten.",
+      "valueDescription": "Lavere værdi = lysere nat. Højere værdi = mørkere nat."
+    },
+    "SunriseTime": {
+      "name": "Solopgang",
+      "description": "Angiver klokkeslættet, hvor solen står op i spillet.",
+      "valueDescription": "Format: HH:MM:SS. Minimum: 00:00:00. Maksimum: 23:59:59."
+    },
+    "SunsetTime": {
+      "name": "Solnedgang",
+      "description": "Angiver klokkeslættet, hvor solen går ned i spillet.",
+      "valueDescription": "Format: HH:MM:SS. Minimum: 00:00:00. Maksimum: 23:59:59."
+    },
+    "ShouldDestroyEntitiesOutsideMapLimitsOnRestart": {
+      "name": "Ødelæg objekter uden for kortets grænser ved genstart",
+      "description": "Bestemmer, om objekter uden for kortets grænser skal ødelægges, når spillet genstartes.",
+      "valueDescription": {
+        "true": "Objekter uden for kortets grænser ødelægges ved genstart.",
+        "false": "Objekter uden for kortets grænser ødelægges ikke automatisk ved genstart."
+      }
+    },
+    "EnableLockedLootContainers": {
+      "name": "Aktivér låste loot-beholdere",
+      "description": "Bestemmer, om loot-beholdere i verden er låste eller ulåste.",
+      "valueDescription": {
+        "true": "Loot-beholdere i verden er låste.",
+        "false": "Loot-beholdere i verden er ulåste."
+      }
+    },
+    "CustomMapEnabled": {
+      "name": "Aktivér brugerdefineret kortstørrelse",
+      "description": "Bestemmer, om brugerdefinerede kortstørrelser er aktiveret.",
+      "valueDescription": {
+        "true": "Brugerdefinerede kortstørrelser er aktiveret.",
+        "false": "Brugerdefinerede kortstørrelser er deaktiveret."
+      }
+    },
+    "CustomMapCenterXCoordinate": {
+      "name": "Brugerdefineret korts centrum – X-koordinat",
+      "description": "Angiver X-koordinaten for centrum af det brugerdefinerede kort.",
+      "valueDescription": "Minimum: -922896. Maksimum: 637685."
+    },
+    "CustomMapCenterYCoordinate": {
+      "name": "Brugerdefineret korts centrum – Y-koordinat",
+      "description": "Angiver Y-koordinaten for centrum af det brugerdefinerede kort.",
+      "valueDescription": "Minimum: -922896. Maksimum: 619200."
+    },
+    "CustomMapWidth": {
+      "name": "Brugerdefineret kortbredde",
+      "description": "Angiver bredden på det brugerdefinerede kort i kilometer.",
+      "valueDescription": "Standard decimalværdi fra standard-INI-filen."
+    },
+    "CustomMapHeight": {
+      "name": "Brugerdefineret korthøjde",
+      "description": "Angiver højden på det brugerdefinerede kort i kilometer.",
+      "valueDescription": "Standard decimalværdi fra standard-INI-filen."
+    },
+    "DoorLockability.Garage": {
+      "name": "Mulighed for at låse garageporte",
+      "description": "Bestemmer, om garageporte kan låses.",
+      "valueDescription": {
+        "true": "Garageporte kan låses.",
+        "false": "Garageporte kan ikke låses."
+      }
+    },
+    "CargoDropCooldownMinimum": {
+      "name": "Minimum nedkølingstid mellem cargo drops",
+      "description": "Angiver den korteste tid i minutter, der skal gå mellem cargo drop-hændelser.",
+      "valueDescription": "Minimum: 1 minut. Maksimum: 720 minutter."
+    },
+    "CargoDropCooldownMaximum": {
+      "name": "Maksimum nedkølingstid mellem cargo drops",
+      "description": "Angiver den længste tid i minutter, der kan gå mellem cargo drop-hændelser.",
+      "valueDescription": "Minimum: 1 minut. Maksimum: 720 minutter."
+    },
+    "CargoDropFallDelay": {
+      "name": "Forsinkelse før cargo drop begynder at falde",
+      "description": "Angiver forsinkelsen i sekunder, før cargo droppet begynder at falde.",
+      "valueDescription": "Minimum: 1 sekund. Maksimum: 600 sekunder."
+    },
+    "CargoDropFallDuration": {
+      "name": "Cargo droppets faldvarighed",
+      "description": "Angiver, hvor mange sekunder cargo droppets fald varer.",
+      "valueDescription": "Minimum: 1 sekund. Maksimum: 600 sekunder."
+    },
+    "CargoDropSelfdestructTime": {
+      "name": "Tid før cargo drop selvdestruerer",
+      "description": "Angiver, hvor mange sekunder der går, før cargo droppet eksploderer.",
+      "valueDescription": "Minimum: 1 sekund. Maksimum: 3600 sekunder."
+    },
+    "CargoDropZombieEncounterWeightMultiplier": {
+      "name": "Spawnvægt for zombie-encounters ved cargo drops",
+      "description": "Angiver spawnvægtmultiplikatoren (spawn-sandsynligheden) for zombie-encounters ved cargo drops.",
+      "valueDescription": "Multiplikator for spawnvægt. Skærmbilledet angiver ikke standardværdi eller tilladt interval."
+    },
+    "CargoDropDropshipEncounterWeightMultiplier": {
+      "name": "Spawnvægt for dropship-encounters ved cargo drops",
+      "description": "Angiver spawnvægtmultiplikatoren (spawn-sandsynligheden) for dropship-encounters ved cargo drops.",
+      "valueDescription": "Multiplikator for spawnvægt. Skærmbilledet angiver ikke standardværdi eller tilladt interval."
+    },
+    "MaxAllowedHunts": {
+      "name": "Maksimalt antal tilladte jagter",
+      "description": "",
+      "valueDescription": "Skærmbilledet viser ikke en beskrivelse, standardværdi eller tilladt interval."
+    },
+    "HuntTriggerChanceOverride_ContinentalForest": {
+      "name": "Overskrivning af jagtudløsningssandsynlighed – Continental Forest",
+      "description": "",
+      "valueDescription": "Skærmbilledet viser ikke en beskrivelse, standardværdi eller tilladt interval."
+    },
+    "HuntTriggerChanceOverride_ContinentalMeadow": {
+      "name": "Overskrivning af jagtudløsningssandsynlighed – Continental Meadow",
+      "description": "",
+      "valueDescription": "Skærmbilledet viser ikke en beskrivelse, standardværdi eller tilladt interval."
+    },
+    "HuntTriggerChanceOverride_Mediterranean": {
+      "name": "Overskrivning af jagtudløsningssandsynlighed – Mediterranean",
+      "description": "",
+      "valueDescription": "Skærmbilledet viser ikke en beskrivelse, standardværdi eller tilladt interval."
+    },
+    "HuntTriggerChanceOverride_Mountain": {
+      "name": "Overskrivning af jagtudløsningssandsynlighed – Mountain",
+      "description": "",
+      "valueDescription": "Skærmbilledet viser ikke en beskrivelse, standardværdi eller tilladt interval."
+    },
+    "HuntTriggerChanceOverride_Urban": {
+      "name": "Overskrivning af jagtudløsningssandsynlighed – Urban",
+      "description": "",
+      "valueDescription": "Skærmbilledet viser ikke en beskrivelse, standardværdi eller tilladt interval."
+    },
+    "HuntTriggerChanceOverride_Village": {
+      "name": "Overskrivning af jagtudløsningssandsynlighed – Village",
+      "description": "",
+      "valueDescription": "Skærmbilledet viser ikke en beskrivelse, standardværdi eller tilladt interval."
+    },
+    "HuntFailureTime": {
+      "name": "Tid før jagt mislykkes",
+      "description": "",
+      "valueDescription": "Skærmbilledet viser ikke en beskrivelse, standardværdi eller tilladt interval."
+    },
+    "HuntFailureDistance": {
+      "name": "Afstand før jagt mislykkes",
+      "description": "",
+      "valueDescription": "Skærmbilledet viser ikke en beskrivelse, standardværdi eller tilladt interval."
+    },
+    "BearMaxHealthMultiplier": {
+      "name": "Multiplikator for bjørnes maksimale helbred",
+      "description": "Angiver multiplikatoren for bjørnes maksimale helbred.",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred."
+    },
+    "BoarMaxHealthMultiplier": {
+      "name": "Multiplikator for vildsvins maksimale helbred",
+      "description": "Angiver multiplikatoren for vildsvins maksimale helbred.",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred."
+    },
+    "ChickenMaxHealthMultiplier": {
+      "name": "Multiplikator for kyllingers maksimale helbred",
+      "description": "Angiver multiplikatoren for kyllingers maksimale helbred.",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred."
+    },
+    "DeerMaxHealthMultiplier": {
+      "name": "Multiplikator for hjortes maksimale helbred",
+      "description": "Angiver multiplikatoren for hjortes maksimale helbred.",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred."
+    },
+    "DonkeyMaxHealthMultiplier": {
+      "name": "Multiplikator for æslers maksimale helbred",
+      "description": "Angiver multiplikatoren for æslers maksimale helbred.",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred."
+    },
+    "GoatMaxHealthMultiplier": {
+      "name": "Multiplikator for geders maksimale helbred",
+      "description": "Angiver multiplikatoren for geders maksimale helbred.",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred."
+    },
+    "HorseMaxHealthMultiplier": {
+      "name": "Multiplikator for hestes maksimale helbred",
+      "description": "Angiver multiplikatoren for hestes maksimale helbred.",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred."
+    },
+    "RabbitMaxHealthMultiplier": {
+      "name": "Multiplikator for kaniners maksimale helbred",
+      "description": "Angiver multiplikatoren for kaniners maksimale helbred.",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred."
+    },
+    "WolfMaxHealthMultiplier": {
+      "name": "Multiplikator for ulves maksimale helbred",
+      "description": "Angiver multiplikatoren for ulves maksimale helbred.",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred."
+    },
+    "MaxAllowedKillboxKeycards": {
+      "name": "Maksimalt antal Killbox-nøglekort",
+      "description": "Angiver det samlede antal Killbox-nøglekort, der kan findes på politistationer eller i radioaktive zoner.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "MaxAllowedKillboxKeycards_PoliceStation": {
+      "name": "Maksimalt antal Killbox-nøglekort på politistationer",
+      "description": "Angiver antallet af Apex Facility-nøglekort, der kan findes på politistationer.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "MaxAllowedKillboxKeycards_RadiationZone": {
+      "name": "Maksimalt antal Killbox-nøglekort i radioaktive zoner",
+      "description": "Angiver antallet af Killbox-nøglekort, der kan findes i radioaktive zoner.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "AbandonedBunkerMaxSimultaneouslyActive": {
+      "name": "Maksimalt antal aktive forladte bunkere",
+      "description": "Angiver, hvor mange forladte bunkere der kan være aktive samtidig.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "AbandonedBunkerActiveDurationHours": {
+      "name": "Aktiv varighed for forladte bunkere",
+      "description": "Angiver, hvor mange timer en forladt bunker forbliver aktiv.",
+      "valueDescription": "Standard decimalværdi fra standard-INI-filen."
+    },
+    "AbandonedBunkerKeyCardActiveDurationHours": {
+      "name": "Aktiv varighed for forladte bunkere aktiveret med nøglekort",
+      "description": "Angiver, hvor mange timer en forladt bunker forbliver aktiv, når den aktiveres med et nøglekort.",
+      "valueDescription": "Standard decimalværdi fra standard-INI-filen."
+    },
+    "SecretBunkerKeyCardActiveDurationHours": {
+      "name": "Aktiv varighed for hemmelige bunkere aktiveret med nøglekort",
+      "description": "Angiver, hvor mange timer en hemmelig bunker forbliver aktiv, når den aktiveres med et nøglekort.",
+      "valueDescription": "Standard decimalværdi fra standard-INI-filen."
+    },
+    "PuppetCullDistanceOverride": {
+      "name": "Overskrivning af puppets cull-afstand",
+      "description": "Angiver puppets netværksbaserede cull-afstand i meter.",
+      "valueDescription": "Standardværdi: 250 meter. Minimum: 0 meter. Maksimum: 1000 meter."
+    },
+    "EncounterCharacterSpawnDistanceMinOverrideLTZ": {
+      "name": "Overskrivning af minimum spawn-afstand for encounter-karakterer i LTZ",
+      "description": "Overskriver minimumsafstanden for spawn af encounter-karakterer. Bemærk: Indstillingen gælder for ALLE LTZ-encounters.",
+      "valueDescription": "Standardværdi: 50. Minimum: 0. Maksimum: 1000."
+    },
+    "EncounterCharacterSpawnDistanceMaxOverrideLTZ": {
+      "name": "Overskrivning af maksimum spawn-afstand for encounter-karakterer i LTZ",
+      "description": "Overskriver maksimumsafstanden for spawn af encounter-karakterer. Bemærk: Indstillingen gælder for ALLE LTZ-encounters.",
+      "valueDescription": "Standardværdi: 70. Minimum: 0. Maksimum: 1100."
+    },
+    "EncounterCharacterSpawnDistanceMinOverrideLargePOI": {
+      "name": "Minimum spawn-afstand for encounter-karakterer ved store POI'er",
+      "description": "Overskriver minimumsafstanden i meter for spawn af encounter-karakterer. Advarsel: Indstillingen gælder for ALLE encounters ved store POI'er.",
+      "valueDescription": "Standardafstande: 50 m ved Samobor city, Nuclear power plant, Abandoned city, Airports og Hospitals; 40 m ved Large settlements. Minimum: 0 m. Maksimum: 200 m."
+    },
+    "EncounterCharacterSpawnDistanceMaxOverrideLargePOI": {
+      "name": "Maksimum spawn-afstand for encounter-karakterer ved store POI'er",
+      "description": "Overskriver maksimumsafstanden i meter for spawn af encounter-karakterer. Advarsel: Indstillingen gælder for ALLE encounters ved store POI'er.",
+      "valueDescription": "Standardafstande: 50 m ved Samobor city, Nuclear power plant, Abandoned city, Airports og Hospitals; 40 m ved Large settlements. Minimum: 0 m. Maksimum: 220 m."
+    },
+    "EncounterCharacterRespawnDistanceMinOverrideLTZ": {
+      "name": "Minimum respawn-afstand for encounter-karakterer i LTZ",
+      "description": "Overskriver minimumsafstanden for respawn af encounter-karakterer. Advarsel: Indstillingen gælder for ALLE LTZ-encounters.",
+      "valueDescription": "Standardværdi: 50. Minimum: 0. Maksimum: 1000."
+    },
+    "EncounterCharacterRespawnDistanceMaxOverrideLTZ": {
+      "name": "Maksimum respawn-afstand for encounter-karakterer i LTZ",
+      "description": "Overskriver maksimumsafstanden for respawn af encounter-karakterer. Advarsel: Indstillingen gælder for ALLE LTZ-encounters.",
+      "valueDescription": "Standardværdi: 70. Minimum: 0. Maksimum: 1100."
+    },
+    "EncounterCharacterRespawnDistanceMinOverrideLargePOI": {
+      "name": "Minimum respawn-afstand for encounter-karakterer ved store POI'er",
+      "description": "Overskriver minimumsafstanden i meter for respawn af encounter-karakterer. Advarsel: Indstillingen gælder for ALLE encounters ved store POI'er.",
+      "valueDescription": "Standardafstande: 50 m ved Samobor city, Nuclear power plant, Abandoned city, Airports og Hospitals; 40 m ved Large settlements. Minimum: 0 m. Maksimum: 200 m."
+    },
+    "EncounterCharacterRespawnDistanceMaxOverrideLargePOI": {
+      "name": "Maksimum respawn-afstand for encounter-karakterer ved store POI'er",
+      "description": "Overskriver maksimumsafstanden for encounter-karakterers respawn i meter. Advarsel: Indstillingen gælder for ALLE encounters ved store POI'er.",
+      "valueDescription": "Standardafstande: 50 m ved Samobor city, Nuclear power plant, Abandoned city, Airports og Hospitals; 40 m ved Large settlements. Minimum: 0 m. Maksimum: 220 m."
+    },
+    "EncounterLTZRadiusMultiplier": {
+      "name": "Encounter-radiusmultiplikator i LTZ",
+      "description": "Multiplikator for encounter-radius. Advarsel: Gælder for ALLE ny-spawnede encounters i low threat zones (LTZ).",
+      "valueDescription": "Standardværdi fra standard-INI: 1.0."
+    },
+    "EncounterMTZRadiusMultiplier": {
+      "name": "Encounter-radiusmultiplikator i MTZ",
+      "description": "Multiplikator for encounter-radius. Advarsel: Gælder for ALLE ny-spawnede encounters i mid threat zones (MTZ).",
+      "valueDescription": "Standardværdi fra standard-INI: 1.0."
+    },
+    "EncounterVirtualizedTimeOverride": {
+      "name": "Override af virtualiseringstid for encounters",
+      "description": "Overskriver den tid i minutter, et encounter befinder sig i virtualiseret tilstand, før det bliver destrueret. Værdierne afhænger af trusselszonen.",
+      "valueDescription": "Følgende værdier: LTZ: 10 minutter; MTZ: 5–10 minutter (varierer fra zone til zone); HTZ: 10–20 minutter (varierer fra zone til zone); Bunkers: 30 minutter. Standard-INI-værdien er -1.0."
+    },
+    "EncounterZoneActivationDistanceMultiplier": {
+      "name": "Multiplikator for aktiveringsafstand i encounter-zoner",
+      "description": "Multiplikator for encounter-zonens aktiveringsafstand. Advarsel: Gælder for ALLE zoner.",
+      "valueDescription": "Standardværdi fra standard-INI: 1.0."
+    },
+    "PuppetRunningSpeedMultiplier": {
+      "name": "Puppet-løbehastighedsmultiplikator",
+      "description": "Justerer puppets løbehastighed.",
+      "valueDescription": "Standardværdi fra standard-INI: 1.0."
+    },
+    "PuppetLimpingEnabled": {
+      "name": "Aktivér puppet-halten",
+      "description": "Aktiverer eller deaktiverer puppets evne til at halte.",
+      "valueDescription": {
+        "true": "Aktiveret (True).",
+        "false": "Deaktiveret (False)."
+      }
+    },
+    "ArmedNPCHealthMultiplier": {
+      "name": "Helbredsmultiplikator for bevæbnede NPC'er",
+      "description": "Justerer bevæbnede NPC'ers maksimale helbred.",
+      "valueDescription": "Standardværdi fra standard-INI: 1.0."
+    },
+    "ArmedNPCDamageMultiplier": {
+      "name": "Skadesmultiplikator for bevæbnede NPC'er",
+      "description": "Justerer den skade, bevæbnede NPC'er påfører.",
+      "valueDescription": "Standardværdi fra standard-INI: 1.0."
+    },
+    "ArmedNPCSpreadMultiplier": {
+      "name": "Spredningsmultiplikator for bevæbnede NPC'er",
+      "description": "Justerer spredningen på bevæbnede NPC'ers skydevåben.",
+      "valueDescription": "Standard decimalværdi fra standard-INI-filen."
+    },
+    "ArmedNPCRunningSpeedMultiplier": {
+      "name": "Løbehastighedsmultiplikator for bevæbnede NPC'er",
+      "description": "Justerer bevæbnede NPC'ers løbehastighed.",
+      "valueDescription": "Standard decimalværdi fra standard-INI-filen."
+    },
+    "ArmedNPCNetCullDistanceOverride": {
+      "name": "Overskrivning af netværks-cull-afstand for bevæbnede NPC'er",
+      "description": "Angiver en overskrevet netværks-cull-afstand for bevæbnede NPC'er i meter.",
+      "valueDescription": "Standardværdi: 150 meter. Minimum: 0 meter. Maksimum: 1000 meter."
+    },
+    "MinimumDurabilityOfArmedNPCsDroppedItemFromHands": {
+      "name": "Minimumsholdbarhed for genstande tabt af bevæbnede NPC'er",
+      "description": "Holdbarheden på en genstand, som en bevæbnet NPC taber fra hænderne, vælges tilfældigt inden for intervallet fra minimums- til maksimumsholdbarheden.",
+      "valueDescription": "Standard decimalværdi fra standard-INI-filen."
+    },
+    "MaximumDurabilityOfArmedNPCsDroppedItemFromHands": {
+      "name": "Maksimumsholdbarhed for genstande tabt af bevæbnede NPC'er",
+      "description": "Holdbarheden på en genstand, som en bevæbnet NPC taber fra hænderne, vælges tilfældigt inden for intervallet fra minimums- til maksimumsholdbarheden.",
+      "valueDescription": "Standard decimalværdi fra standard-INI-filen."
+    },
+    "ArmedNPCLimpingEnabled": {
+      "name": "Aktivér halten for bevæbnede NPC'er",
+      "description": "Aktiverer eller deaktiverer, at bevæbnede NPC'er kan halte.",
+      "valueDescription": {
+        "true": "Aktiveret (True).",
+        "false": "Deaktiveret (False)."
+      }
+    },
+    "AnimalNetCullDistanceOverride": {
+      "name": "Overskrivning af netværks-cull-afstand for dyr",
+      "description": "Angiver en overskrevet netværks-cull-afstand for dyr i meter.",
+      "valueDescription": "Standardværdi: 300 meter. Minimum: 0 meter. Maksimum: 1000 meter."
+    },
+    "EncounterHTZRadiusMultiplier": {
+      "name": "Encounter-radiusmultiplikator i HTZ",
+      "description": "Multiplikator for encounter-radius. Advarsel: Gælder for ALLE ny-spawnede encounters i high threat zones (HTZ).",
+      "valueDescription": "Standard decimalværdi fra standard-INI-filen."
+    },
+    "EnableFog": {
+      "name": "Aktivér tåge",
+      "description": "Aktiverer eller deaktiverer forskellige tågeeffekter på øen.",
+      "valueDescription": {
+        "true": "Aktiveret (True).",
+        "false": "Deaktiveret (False)."
+      }
+    },
+    "AbandonedBunkerBCUTerminalCooldown": {
+      "name": "Nedkøling for BCU-terminaler i forladte bunkere",
+      "description": "Justerer nedkølingsperioden for BCU-terminaler i forladte bunkere.",
+      "valueDescription": "Tidsformat: HH:MM:SS. Minimum: 00:00:01. Maksimum: 2400:00:00."
+    },
+    "DisableLootPuppetSpawning": {
+      "name": "Deaktiver spawn af loot-puppets",
+      "description": "Aktiverer eller deaktiverer spawn af loot-zombier.",
+      "valueDescription": {
+        "true": "Aktiveret (True).",
+        "false": "Deaktiveret (False)."
+      }
+    },
+    "EnableLootPuppetHorde": {
+      "name": "Aktivér loot-puppet-horder",
+      "description": "Aktiverer eller deaktiverer spawn af horder, når loot-puppets dør.",
+      "valueDescription": {
+        "true": "Aktiveret (True).",
+        "false": "Deaktiveret (False)."
+      }
+    },
+    "PuppetLimpingHealthThreshold": {
+      "name": "Puppet-grænse for halten ved lavt helbred",
+      "description": "Bestemmer ved hvilken resterende helbredsprocent puppets begynder at halte.",
+      "valueDescription": "Beskrivelse: Standardværdi 0.2 (20 %). Minimum: 0 – puppets halter aldrig, og benskader medfører ikke halten. Maksimum: 1 – puppets halter altid. Værdien styrer, hvor tidligt eller sent puppets begynder at halte ud fra deres resterende helbred."
+    },
+    "ArmedNPCLimpingHealthThreshold": {
+      "name": "Grænse for halten hos bevæbnede NPC'er ved lavt helbred",
+      "description": "Bestemmer ved hvilken resterende helbredsprocent bevæbnede NPC'er begynder at halte.",
+      "valueDescription": "Beskrivelse: Standardværdi 0.2 (20 %). Minimum: 0 – bevæbnede NPC'er halter aldrig, og benskader medfører ikke halten. Maksimum: 1 – bevæbnede NPC'er halter altid. Værdien styrer, hvor tidligt eller sent de begynder at halte ud fra deres resterende helbred."
+    },
+    "RadiationEnabled": {
+      "name": "Aktivér radioaktiv stråling",
+      "description": "Aktiverer eller deaktiverer radioaktiv stråling.",
+      "valueDescription": {
+        "true": "Aktiveret (True).",
+        "false": "Deaktiveret (False)."
+      }
+    },
+    "AreAnimalsAllowedInWorld": {
+      "name": "Tillad dyr i verden",
+      "description": "Aktiverer eller deaktiverer dyr i spilverdenen.",
+      "valueDescription": {
+        "true": "Aktiveret (True).",
+        "false": "Deaktiveret (False)."
+      }
+    },
+    "AnimalGlobalDensityMultiplier": {
+      "name": "Global multiplikator for dyretæthed",
+      "description": "Multiplikator for den globale grænse for dyretæthed. En højere værdi øger det mulige antal dyr.",
+      "valueDescription": "Standardværdi: 0.5. Minimum: 0. Maksimum: 25."
+    },
+    "MaxNonVirtualAnimalsInWorld": {
+      "name": "Maksimalt antal ikke-virtualiserede dyr i verden",
+      "description": "Det maksimale antal ikke-virtualiserede dyre-aktører, der må være til stede i verden. Virtualiserede dyrepopulationer kan eksistere ud over dette antal.",
+      "valueDescription": "Standardværdi: 500. Minimum: 0. Maksimum: 2500."
+    },
+    "BearPrevalenceMultiplier": {
+      "name": "Multiplikator for bjørnes andel af dyrebestanden",
+      "description": "Justerer bjørnes relative andel af dyrebestanden. En højere værdi øger, hvor mange bjørne der spawner i forhold til andre dyr i biomer, hvor bjørne kan forekomme.",
+      "valueDescription": "Standardværdi: 1. Minimum: 0. Maksimum: 100."
+    },
+    "BoarPrevalenceMultiplier": {
+      "name": "Multiplikator for vildsvins andel af dyrebestanden",
+      "description": "Justerer vildsvins relative andel af dyrebestanden. En højere værdi øger, hvor mange vildsvin der spawner i forhold til andre dyr i biomer, hvor vildsvin kan forekomme.",
+      "valueDescription": "Standardværdi: 1. Minimum: 0. Maksimum: 100."
+    },
+    "ChickenPrevalenceMultiplier": {
+      "name": "Multiplikator for kyllingers andel af dyrebestanden",
+      "description": "Justerer kyllingers relative andel af dyrebestanden. En højere værdi øger, hvor mange kyllinger der spawner i forhold til andre dyr i biomer, hvor kyllinger kan forekomme.",
+      "valueDescription": "Standardværdi: 1. Minimum: 0. Maksimum: 100."
+    },
+    "DeerPrevalenceMultiplier": {
+      "name": "Multiplikator for hjortes andel af dyrebestanden",
+      "description": "Justerer hjortes relative andel af dyrebestanden. En højere værdi øger, hvor mange hjorte der spawner i forhold til andre dyr i biomer, hvor hjorte kan forekomme.",
+      "valueDescription": "Standardværdi: 1. Minimum: 0. Maksimum: 100."
+    },
+    "DonkeyPrevalenceMultiplier": {
+      "name": "Multiplikator for æslers andel af dyrebestanden",
+      "description": "Justerer æslers relative andel af dyrebestanden. En højere værdi øger, hvor mange æsler der spawner i forhold til andre dyr i biomer, hvor æsler kan forekomme.",
+      "valueDescription": "Standardværdi: 1. Minimum: 0. Maksimum: 100."
+    },
+    "GoatPrevalenceMultiplier": {
+      "name": "Multiplikator for geders andel af dyrebestanden",
+      "description": "Justerer geders relative andel af dyrebestanden. En højere værdi øger, hvor mange geder der spawner i forhold til andre dyr i biomer, hvor geder kan forekomme.",
+      "valueDescription": "Standardværdi: 1. Minimum: 0. Maksimum: 100."
+    },
+    "HorsePrevalenceMultiplier": {
+      "name": "Multiplikator for hestes andel af dyrebestanden",
+      "description": "Justerer hestes relative andel af dyrebestanden. En højere værdi øger, hvor mange heste der spawner i forhold til andre dyr i biomer, hvor heste kan forekomme.",
+      "valueDescription": "Standardværdi: 1. Minimum: 0. Maksimum: 100."
+    },
+    "RabbitPrevalenceMultiplier": {
+      "name": "Multiplikator for kaniners andel af dyrebestanden",
+      "description": "Justerer kaniners relative andel af dyrebestanden. En højere værdi øger, hvor mange kaniner der spawner i forhold til andre dyr i biomer, hvor kaniner kan forekomme.",
+      "valueDescription": "Standardværdi: 1. Minimum: 0. Maksimum: 100."
+    },
+    "WolfPrevalenceMultiplier": {
+      "name": "Multiplikator for ulves andel af dyrebestanden",
+      "description": "Justerer ulves relative andel af dyrebestanden. En højere værdi øger, hvor mange ulve der spawner i forhold til andre dyr i biomer, hvor ulve kan forekomme.",
+      "valueDescription": "Standardværdi: 1. Minimum: 0. Maksimum: 100."
+    },
+    "FishingHighActivityZoneRotationTime": {
+      "name": "Rotationstid for fiskezoner med høj aktivitet",
+      "description": "Antal timer, der skal gå, før et nyt sæt fiskezoner med høj aktivitet aktiveres. Ændringen træder i kraft efter servergenstart.",
+      "valueDescription": "Standardværdi: 5 timer. Minimum: 0. Maksimum: 8760 timer."
+    },
+    "FishingHighActivityZoneAmount": {
+      "name": "Andel af fiskezoner med høj aktivitet",
+      "description": "Procentdel af fiskezonerne med høj aktivitet, der er aktive på samme tid.",
+      "valueDescription": "Standardværdi: 10 %. Minimum: 0 %. Maksimum: 100 %."
+    },
+    "MaxAllowedApexFacilityKeycards": {
+      "name": "Maksimalt antal Apex Facility-nøglekort",
+      "description": "Det samlede antal Apex Facility-nøglekort, der kan findes på politistationer og i radioaktive zoner.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "MaxAllowedApexFacilityKeycards_PoliceStation": {
+      "name": "Maksimalt antal Apex Facility-nøglekort på politistationer",
+      "description": "Antallet af Apex Facility-nøglekort, der kan findes på politistationer.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "MaxAllowedApexFacilityKeycards_RadiationZone": {
+      "name": "Maksimalt antal Apex Facility-nøglekort i radioaktive zoner",
+      "description": "Antallet af Apex Facility-nøglekort, der kan findes i radioaktive zoner.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "AllowSectorRespawn": {
+      "name": "Tillad genoplivning i sektor",
+      "description": "Aktiverer eller deaktiverer genoplivning i en sektor.",
+      "valueDescription": {
+        "true": "Genoplivning i sektor er tilladt.",
+        "false": "Genoplivning i sektor er deaktiveret."
+      }
+    },
+    "AllowShelterRespawn": {
+      "name": "Tillad genoplivning ved shelter",
+      "description": "Aktiverer eller deaktiverer genoplivning ved et shelter.",
+      "valueDescription": {
+        "true": "Genoplivning ved shelter er tilladt.",
+        "false": "Genoplivning ved shelter er deaktiveret."
+      }
+    },
+    "AllowSquadmateRespawn": {
+      "name": "Tillad genoplivning hos squad-medlem",
+      "description": "Aktiverer eller deaktiverer genoplivning hos et squad-medlem.",
+      "valueDescription": {
+        "true": "Genoplivning hos squad-medlemmer er tilladt.",
+        "false": "Genoplivning hos squad-medlemmer er deaktiveret."
+      }
+    },
+    "RandomRespawnPrice": {
+      "name": "Startpris for tilfældig genoplivning",
+      "description": "Startprisen for tilfældig genoplivning.",
+      "valueDescription": "Minimum: 0. Maksimum: 100000."
+    },
+    "SectorRespawnPrice": {
+      "name": "Startpris for genoplivning i sektor",
+      "description": "Startprisen for genoplivning i en sektor.",
+      "valueDescription": "Minimum: 0 kontanter eller 1 guld. Maksimum: 100000 kontanter eller 100 guld."
+    },
+    "ShelterRespawnPrice": {
+      "name": "Startpris for genoplivning ved shelter",
+      "description": "Startprisen for genoplivning ved et shelter.",
+      "valueDescription": "Minimum: 0 kontanter eller 1 guld. Maksimum: 100000 kontanter eller 100 guld."
+    },
+    "SquadRespawnPrice": {
+      "name": "Startpris for genoplivning hos squad-medlem",
+      "description": "Startprisen for genoplivning hos et squad-medlem.",
+      "valueDescription": "Minimum: 0 kontanter eller 1 guld. Maksimum: 100000 kontanter eller 100 guld."
+    },
+    "RandomRespawnInitialTime": {
+      "name": "Ventetid før tilfældig genoplivning",
+      "description": "Ventetiden i sekunder, før tilfældig genoplivning bliver tilgængelig.",
+      "valueDescription": "Minimum: 0 sekunder. Maksimum: 18000 sekunder."
+    },
+    "SectorRespawnInitialTime": {
+      "name": "Ventetid før genoplivning i sektor",
+      "description": "Ventetiden i sekunder, før genoplivning i sektor bliver tilgængelig.",
+      "valueDescription": "Minimum: 0 sekunder. Maksimum: 18000 sekunder."
+    },
+    "ShelterRespawnInitialTime": {
+      "name": "Ventetid før genoplivning ved shelter",
+      "description": "Ventetiden i sekunder, før genoplivning ved shelter bliver tilgængelig.",
+      "valueDescription": "Minimum: 0 sekunder. Maksimum: 18000 sekunder."
+    },
+    "SquadRespawnInitialTime": {
+      "name": "Ventetid før genoplivning hos squad-medlem",
+      "description": "Ventetiden i sekunder, før genoplivning hos et squad-medlem bliver tilgængelig.",
+      "valueDescription": "Minimum: 0 sekunder. Maksimum: 18000 sekunder."
+    },
+    "RandomRespawnCooldown": {
+      "name": "Nedkølingstid for tilfældig genoplivning",
+      "description": "Nedkølingstid i sekunder for muligheden for tilfældig genoplivning.",
+      "valueDescription": "Minimum: 0 sekunder. Maksimum: 18000 sekunder."
+    },
+    "SectorRespawnCooldown": {
+      "name": "Nedkølingstid for genoplivning i sektor",
+      "description": "Nedkølingstid i sekunder for muligheden for genoplivning i sektor.",
+      "valueDescription": "Minimum: 0 sekunder. Maksimum: 18000 sekunder."
+    },
+    "ShelterRespawnCooldown": {
+      "name": "Nedkølingstid for genoplivning ved shelter",
+      "description": "Nedkølingstid i sekunder for muligheden for genoplivning ved shelter.",
+      "valueDescription": "Minimum: 0 sekunder. Maksimum: 18000 sekunder."
+    },
+    "SquadRespawnCooldown": {
+      "name": "Nedkølingstid for genoplivning hos squad-medlem",
+      "description": "Nedkølingstid i sekunder for muligheden for genoplivning hos et squad-medlem.",
+      "valueDescription": "Minimum: 0 sekunder. Maksimum: 18000 sekunder."
+    },
+    "RandomCooldownResetMultiplier": {
+      "name": "Nulstillingsmultiplikator for tilfældig genoplivnings nedkøling",
+      "description": "Multiplikator for nulstilling af nedkølingstimeren for tilfældig genoplivning.",
+      "valueDescription": "Multiplikator, der anvendes ved nulstilling af nedkølingstimeren for tilfældig genoplivning."
+    },
+    "SectorCooldownResetMultiplier": {
+      "name": "Nulstillingsmultiplikator for sektor-genoplivningens nedkøling",
+      "description": "Multiplikator for nulstilling af nedkølingstimeren for genoplivning i sektor.",
+      "valueDescription": "Multiplikator, der anvendes ved nulstilling af nedkølingstimeren for genoplivning i sektor."
+    },
+    "ShelterCooldownResetMultiplier": {
+      "name": "Nulstillingsmultiplikator for shelter-genoplivningens nedkøling",
+      "description": "Multiplikator for nulstilling af nedkølingstimeren for genoplivning ved shelter.",
+      "valueDescription": "Multiplikator, der anvendes ved nulstilling af nedkølingstimeren for genoplivning ved shelter."
+    },
+    "SquadCooldownResetMultiplier": {
+      "name": "Nulstillingsmultiplikator for squad-genoplivningens nedkøling",
+      "description": "Multiplikator for nulstilling af nedkølingstimeren for genoplivning hos et squad-medlem.",
+      "valueDescription": "Multiplikator, der anvendes ved nulstilling af nedkølingstimeren for squad-genoplivning."
+    },
+    "RandomPricePerSquadmateModifier": {
+      "name": "Prisændring pr. online squad-medlem ved tilfældig genoplivning",
+      "description": "Multiplikator for prisen på tilfældig genoplivning for hvert squad-medlem, der er online.",
+      "valueDescription": "Multiplikator for genoplivningsprisen pr. online squad-medlem."
+    },
+    "SectorPricePerSquadmateModifier": {
+      "name": "Prisændring pr. online squad-medlem ved sektor-genoplivning",
+      "description": "Multiplikator for prisen på genoplivning i sektor for hvert squad-medlem, der er online.",
+      "valueDescription": "Multiplikator for sektor-genoplivningsprisen pr. online squad-medlem."
+    },
+    "ShelterPricePerSquadmateModifier": {
+      "name": "Prisændring pr. online squad-medlem ved shelter-genoplivning",
+      "description": "Multiplikator for prisen på genoplivning ved shelter for hvert squad-medlem, der er online.",
+      "valueDescription": "Multiplikator for shelter-genoplivningsprisen pr. online squad-medlem."
+    },
+    "CommitSuicideInitialTime": {
+      "name": "Ventetid før 'Afslut det hele' bliver tilgængelig",
+      "description": "Ventetiden i sekunder, før muligheden 'END IT ALL' bliver tilgængelig i pausemenuen.",
+      "valueDescription": "Minimum: 0 sekunder. Maksimum: 18000 sekunder."
+    },
+    "CommitSuicideCooldown": {
+      "name": "Nedkølingstid for 'Afslut det hele'",
+      "description": "Nedkølingstid i sekunder for muligheden 'END IT ALL'.",
+      "valueDescription": "Minimum: 0 sekunder. Maksimum: 18000 sekunder."
+    },
+    "CommitSuicideCooldownResetMultiplier": {
+      "name": "Nulstillingsmultiplikator for 'Afslut det hele'",
+      "description": "Multiplikator for nulstilling af nedkølingstimeren for muligheden 'END IT ALL'.",
+      "valueDescription": "Multiplikator, der anvendes ved nulstilling af nedkølingstimeren."
+    },
+    "MaximumBaseProximityWhenSpawning": {
+      "name": "Maksimal afstand til base ved genoplivning",
+      "description": "Afstand fra baser, hvor spillere ikke kan genoplives, målt i meter.",
+      "valueDescription": "Afstand i meter. Spillere kan ikke genoplives inden for den angivne afstand fra baser."
+    },
+    "PermadeathThreshold": {
+      "name": "Grænse for permanent død",
+      "description": "Angiver pengebeløbsgrænsen, hvor permanent død indtræffer.",
+      "valueDescription": "Minimum: -1000000. Maksimum: 2147483646."
+    },
+    "ShelterRespawnPriceOutsideFlagArea": {
+      "name": "Pris for shelter-genoplivning uden for flagområde",
+      "description": "Startprisen for genoplivning ved shelter uden for et flagområde.",
+      "valueDescription": "Minimum: 0 kontanter eller 1 guld. Maksimum: 100000 kontanter eller 100 guld."
+    },
+    "CloningSicknessEnabled": {
+      "name": "Aktivér klonesyge",
+      "description": "Aktiverer eller deaktiverer klonesyge.",
+      "valueDescription": {
+        "true": "Klonesyge er aktiveret.",
+        "false": "Klonesyge er deaktiveret."
+      }
+    },
+    "FuelDrainFromEngineMultiplier": {
+      "name": "Brændstofforbrug fra motor",
+      "description": "Multiplikator, der ændrer, hvor meget brændstof motoren bruger.",
+      "valueDescription": "1.0 = standardforbrug; under 1.0 = lavere forbrug; over 1.0 = højere forbrug."
+    },
+    "BatteryDrainFromEngineMultiplier": {
+      "name": "Batteriforbrug fra motor",
+      "description": "Multiplikator, der ændrer, hvor meget batteri der bruges fra motoren.",
+      "valueDescription": "1.0 = standardforbrug; under 1.0 = lavere forbrug; over 1.0 = højere forbrug."
+    },
+    "BatteryDrainFromDevicesMultiplier": {
+      "name": "Batteriforbrug fra køretøjsdele",
+      "description": "Multiplikator, der ændrer, hvor meget batteri forskellige køretøjsdele bruger.",
+      "valueDescription": "1.0 = standardforbrug; under 1.0 = lavere forbrug; over 1.0 = højere forbrug."
+    },
+    "BatteryDrainFromInactivityMultiplier": {
+      "name": "Batteriforbrug ved inaktivitet",
+      "description": "Multiplikator, der ændrer, hvor meget batteri køretøjet bruger, når det er inaktivt.",
+      "valueDescription": "1.0 = standardforbrug; under 1.0 = lavere forbrug; over 1.0 = højere forbrug."
+    },
+    "BatteryChargeWithAlternatorMultiplier": {
+      "name": "Batteriopladning fra generator",
+      "description": "Multiplikator, der ændrer, hvor meget batteriet oplades af generatoren (alternatoren).",
+      "valueDescription": "1.0 = standardopladning; under 1.0 = langsommere/mindre opladning; over 1.0 = hurtigere/større opladning."
+    },
+    "BatteryChargeWithDynamoMultiplier": {
+      "name": "Batteriopladning fra dynamo",
+      "description": "Multiplikator, der ændrer, hvor meget batteriet oplades af dynamoen.",
+      "valueDescription": "1.0 = standardopladning; under 1.0 = langsommere/mindre opladning; over 1.0 = hurtigere/større opladning."
+    },
+    "KingletDusterMaxAmount": {
+      "name": "Maksimalt antal Kinglet Dusters",
+      "description": "Det maksimale antal Kinglet Dusters på serveren.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "KingletDusterMaxFunctionalAmount": {
+      "name": "Maksimalt antal funktionsdygtige Kinglet Dusters",
+      "description": "Det maksimale antal funktionsdygtige Kinglet Dusters, der kan spawne.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "KingletDusterMinPurchasedAmount": {
+      "name": "Mindste antal købte Kinglet Dusters",
+      "description": "Det mindste antal Kinglet Dusters, der skal være tilgængelige for køb.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "DirtbikeMaxAmount": {
+      "name": "Maksimalt antal dirtbikes",
+      "description": "Det maksimale antal dirtbikes på serveren.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "DirtbikeMaxFunctionalAmount": {
+      "name": "Maksimalt antal funktionsdygtige dirtbikes",
+      "description": "Det maksimale antal funktionsdygtige dirtbikes, der kan spawne.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "DirtbikeMinPurchasedAmount": {
+      "name": "Mindste antal dirtbikes til salg",
+      "description": "Det mindste antal dirtbikes, der er tilgængelige for køb.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "LaikaMaxAmount": {
+      "name": "Maksimalt antal Laika",
+      "description": "Det maksimale antal Laika-køretøjer på serveren.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "LaikaMaxFunctionalAmount": {
+      "name": "Maksimalt antal funktionsdygtige Laika",
+      "description": "Det maksimale antal funktionsdygtige Laika-køretøjer, der kan spawne.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "LaikaMinPurchasedAmount": {
+      "name": "Mindste antal Laika til salg",
+      "description": "Det mindste antal Laika-køretøjer eller Laika-motorer, der er tilgængelige for køb.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "MotorboatMaxAmount": {
+      "name": "Maksimalt antal motorbåde",
+      "description": "Det maksimale antal motorbåde på serveren.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "MotorboatMaxFunctionalAmount": {
+      "name": "Maksimalt antal funktionsdygtige motorbåde",
+      "description": "",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "MotorboatMinPurchasedAmount": {
+      "name": "Mindste antal motorbåde til salg",
+      "description": "Det mindste antal motorbåde, der er tilgængelige for køb.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "WheelbarrowMaxAmount": {
+      "name": "Maksimalt antal trillebøre",
+      "description": "Det maksimale antal trillebøre på serveren.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "WheelbarrowMaxFunctionalAmount": {
+      "name": "Maksimalt antal funktionsdygtige trillebøre",
+      "description": "",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "WheelbarrowMinPurchasedAmount": {
+      "name": "Mindste antal trillebøre til salg",
+      "description": "Det mindste antal trillebøre, der er tilgængelige for køb.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "WolfswagenMaxAmount": {
+      "name": "Maksimalt antal Wolfswagen",
+      "description": "Det maksimale antal Wolfswagen-køretøjer på serveren.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "WolfswagenMaxFunctionalAmount": {
+      "name": "Maksimalt antal funktionsdygtige Wolfswagen",
+      "description": "Det maksimale antal funktionsdygtige Wolfswagen-køretøjer, der kan spawne.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "WolfswagenMinPurchasedAmount": {
+      "name": "Mindste antal Wolfswagen til salg",
+      "description": "Det mindste antal Wolfswagen-køretøjer eller Wolfswagen-motorer, der er tilgængelige for køb.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "BicycleMaxAmount": {
+      "name": "Maksimalt antal cykler",
+      "description": "Det maksimale antal cykler på serveren.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "BicycleMaxFunctionalAmount": {
+      "name": "Maksimalt antal funktionsdygtige cykler",
+      "description": "",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "BicycleMinPurchasedAmount": {
+      "name": "Mindste antal cykler til salg",
+      "description": "Det mindste antal cykler, der er tilgængelige for køb.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "RagerMaxAmount": {
+      "name": "Maksimalt antal Rager",
+      "description": "Det maksimale antal Rager-køretøjer på serveren.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "RagerMaxFunctionalAmount": {
+      "name": "Maksimalt antal funktionsdygtige Rager",
+      "description": "Det maksimale antal funktionsdygtige Rager-køretøjer, der kan spawne.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "RagerMinPurchasedAmount": {
+      "name": "Mindste antal Rager til salg",
+      "description": "Det mindste antal Rager-køretøjer eller Rager-motorer, der er tilgængelige for køb.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "CruiserMaxAmount": {
+      "name": "Maksimalt antal Cruisers",
+      "description": "Det maksimale antal Cruisers på serveren.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "CruiserMaxFunctionalAmount": {
+      "name": "Maksimalt antal funktionsdygtige Cruisers",
+      "description": "Det maksimale antal funktionsdygtige Cruisers, der kan spawne.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "CruiserMinPurchasedAmount": {
+      "name": "Mindste antal Cruisers til salg",
+      "description": "Det mindste antal Cruisers eller Cruiser-motorer, der er tilgængelige for køb.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "RisMaxAmount": {
+      "name": "Maksimalt antal RIS",
+      "description": "Det maksimale antal RIS-køretøjer på serveren.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "RisMaxFunctionalAmount": {
+      "name": "Maksimalt antal funktionsdygtige RIS",
+      "description": "Det maksimale antal funktionsdygtige RIS-køretøjer, der kan spawne.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "RisMinPurchasedAmount": {
+      "name": "Mindste antal RIS til salg",
+      "description": "Det mindste antal RIS-køretøjer, der er tilgængelige for køb.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "SUPMaxAmount": {
+      "name": "Maksimalt antal SUP",
+      "description": "Det maksimale antal SUP-brætter på serveren.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "SUPMaxFunctionalAmount": {
+      "name": "Maksimalt antal funktionsdygtige SUP",
+      "description": "",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "SUPMinPurchasedAmount": {
+      "name": "Mindste antal SUP til salg",
+      "description": "Det mindste antal SUP-brætter, der er tilgængelige for køb.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "KingletMarinerMaxAmount": {
+      "name": "Maksimalt antal Kinglet Mariners",
+      "description": "Det maksimale antal Kinglet Mariners på serveren.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "KingletMarinerMaxFunctionalAmount": {
+      "name": "Maksimalt antal funktionsdygtige Kinglet Mariners",
+      "description": "Det maksimale antal funktionsdygtige Kinglet Mariners, der kan spawne.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "KingletMarinerMinPurchasedAmount": {
+      "name": "Mindste antal købte Kinglet Mariners",
+      "description": "Det mindste antal Kinglet Mariners, der skal være tilgængelige for køb.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "TractorMaxAmount": {
+      "name": "Maksimalt antal traktorer",
+      "description": "Det maksimale antal traktorer på serveren.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "TractorMaxFunctionalAmount": {
+      "name": "Maksimalt antal funktionsdygtige traktorer",
+      "description": "",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "TractorMinPurchasedAmount": {
+      "name": "Mindste antal traktorer til salg",
+      "description": "Det mindste antal traktorer eller traktormotorer, der er tilgængelige for køb.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "MaximumTimeOfVehicleInactivity": {
+      "name": "Maksimal inaktivitetstid for køretøjer",
+      "description": "Tiden i HH:MM:SS, før et køretøj despawner, hvis det er inaktivt.",
+      "valueDescription": "Minimum: 00:00:00. Maksimum: 2400:00:00."
+    },
+    "MaximumTimeForVehiclesInForbiddenZones": {
+      "name": "Maksimal tid for køretøjer i forbudte zoner",
+      "description": "Den maksimale tid i HH:MM:SS, som et køretøj må opholde sig i en forbudt zone.",
+      "valueDescription": "Minimum: 00:00:00. Maksimum: 2400:00:00."
+    },
+    "LogVehicleDestroyed": {
+      "name": "Log registrering af ødelagte køretøjer",
+      "description": "Registrering af køretøjer, der bliver ødelagt, vises i filen vehicle_destruction.log.",
+      "valueDescription": {
+        "true": "Ødelæggelse af køretøjer registreres i vehicle_destruction.log.",
+        "false": "Ødelæggelse af køretøjer registreres ikke i vehicle_destruction.log."
+      }
+    },
+    "DinghyMaxAmount": {
+      "name": "Maksimalt antal gummibåde",
+      "description": "Det maksimale antal gummibåde på serveren.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "DinghyMaxFunctionalAmount": {
+      "name": "Maksimalt antal funktionsdygtige gummibåde",
+      "description": "",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "DinghyMinPurchasedAmount": {
+      "name": "Mindste antal gummibåde til salg",
+      "description": "Det mindste antal gummibåde eller gummibådsmotorer, der er tilgængelige for køb.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "SidecarBikeMaxAmount": {
+      "name": "Maksimalt antal motorcykler med sidevogn",
+      "description": "Det maksimale antal motorcykler med sidevogn på serveren.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "SidecarBikeMaxFunctionalAmount": {
+      "name": "Maksimalt antal funktionsdygtige motorcykler med sidevogn",
+      "description": "Det maksimale antal funktionsdygtige motorcykler med sidevogn, der kan spawne.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "SidecarBikeMinPurchasedAmount": {
+      "name": "Mindste antal motorcykler med sidevogn til salg",
+      "description": "Det mindste antal motorcykler med sidevogn eller sidevognsmotorer, der er tilgængelige for køb.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "HumanToHumanDamageMultiplier": {
+      "name": "Skade-multiplikator mellem spillere",
+      "description": "Bestemmer, hvor meget grundskaden ganges med, når skaden påføres mellem spillere.",
+      "valueDescription": "1.0 = standard skade; under 1.0 = mindre skade; over 1.0 = større skade. Den konkrete effekt afhænger af denne indstillings skade-type."
+    },
+    "HumanToHumanArmedMeleeDamageMultiplier": {
+      "name": "Skade-multiplikator for nærkamp med våben mellem spillere",
+      "description": "Ekstra faktor, som grundskaden ganges med, men kun når spilleren er bevæbnet med et nærkampsvåben.",
+      "valueDescription": "1.0 = standard skade; under 1.0 = mindre skade; over 1.0 = større skade. Den konkrete effekt afhænger af denne indstillings skade-type."
+    },
+    "HumanToHumanUnarmedMeleeDamageMultiplier": {
+      "name": "Skade-multiplikator for ubevæbnet nærkamp mellem spillere",
+      "description": "Ekstra faktor, som grundskaden ganges med, men kun ved ubevæbnede nærkampsangreb.",
+      "valueDescription": "1.0 = standard skade; under 1.0 = mindre skade; over 1.0 = større skade. Den konkrete effekt afhænger af denne indstillings skade-type."
+    },
+    "HumanToHumanThrowingDamageMultiplier": {
+      "name": "Skade-multiplikator for kast mellem spillere",
+      "description": "Ekstra faktor, som grundskaden ganges med, men kun ved kasteangreb.",
+      "valueDescription": "1.0 = standard skade; under 1.0 = mindre skade; over 1.0 = større skade. Den konkrete effekt afhænger af denne indstillings skade-type."
+    },
+    "SentryDamageMultiplier": {
+      "name": "Sentry-skademultiplikator",
+      "description": "Ændrer den skade, som sentries (vagtrobotter) påfører.",
+      "valueDescription": "1.0 = standard skade; under 1.0 = mindre skade; over 1.0 = større skade. Den konkrete effekt afhænger af denne indstillings skade-type."
+    },
+    "SentryRailgunDamageMultiplier": {
+      "name": "Sentry railgun-skademultiplikator",
+      "description": "Ændrer skaden fra sentries' railgun.",
+      "valueDescription": "1.0 = standard skade; under 1.0 = mindre skade; over 1.0 = større skade. Den konkrete effekt afhænger af denne indstillings skade-type."
+    },
+    "SentryGrenadeDamageMultiplier": {
+      "name": "Sentry-granatskademultiplikator",
+      "description": "Ændrer skaden fra sentries' granater.",
+      "valueDescription": "1.0 = standard skade; under 1.0 = mindre skade; over 1.0 = større skade. Den konkrete effekt afhænger af denne indstillings skade-type."
+    },
+    "BaseBuildingAttackerSentryDamageMultiplier": {
+      "name": "Skademultiplikator for base-angribende sentries",
+      "description": "Ændrer skaden fra sentries, der angriber baser.",
+      "valueDescription": "1.0 = standard skade; under 1.0 = mindre skade; over 1.0 = større skade. Den konkrete effekt afhænger af denne indstillings skade-type."
+    },
+    "BaseBuildingAttackerSentryRailgunDamageMultiplier": {
+      "name": "Railgun-skademultiplikator for base-angribende sentries",
+      "description": "Ændrer railgun-skaden fra sentries, der angriber baser.",
+      "valueDescription": "1.0 = standard skade; under 1.0 = mindre skade; over 1.0 = større skade. Den konkrete effekt afhænger af denne indstillings skade-type."
+    },
+    "BaseBuildingAttackerSentryGrenadeDamageMultiplier": {
+      "name": "Granatskademultiplikator for base-angribende sentries",
+      "description": "Ændrer granatskaden fra sentries, der angriber baser.",
+      "valueDescription": "1.0 = standard skade; under 1.0 = mindre skade; over 1.0 = større skade. Den konkrete effekt afhænger af denne indstillings skade-type."
+    },
+    "SentryBaseBuildingDamageMultiplier": {
+      "name": "Sentry-skademultiplikator mod basebyggeri",
+      "description": "Ændrer den skade, som sentries påfører basebyggeri.",
+      "valueDescription": "1.0 = standard skade; under 1.0 = mindre skade; over 1.0 = større skade. Den konkrete effekt afhænger af denne indstillings skade-type."
+    },
+    "DropshipDamageMultiplier": {
+      "name": "Dropship-skademultiplikator",
+      "description": "Bestemmer skademultiplikatoren for den skade, dropship påfører andre karakterer.",
+      "valueDescription": "1.0 = standard skade; under 1.0 = mindre skade; over 1.0 = større skade. Den konkrete effekt afhænger af denne indstillings skade-type."
+    },
+    "DropshipRailgunDamageMultiplier": {
+      "name": "Dropship railgun-skademultiplikator",
+      "description": "Bestemmer skademultiplikatoren for den skade, dropshipsets railgun-angreb påfører andre karakterer.",
+      "valueDescription": "1.0 = standardværdi; under 1.0 = mindre effekt/skade eller langsommere forfald; over 1.0 = større effekt/skade eller hurtigere forfald. Den konkrete betydning afhænger af indstillingen."
+    },
+    "DropshipBaseBuildingElementsDamageMultiplier": {
+      "name": "Dropship-skademultiplikator mod basebygningselementer",
+      "description": "Bestemmer skademultiplikatoren for den skade, dropship påfører basebygningselementer.",
+      "valueDescription": "1.0 = standardværdi; under 1.0 = mindre effekt/skade eller langsommere forfald; over 1.0 = større effekt/skade eller hurtigere forfald. Den konkrete betydning afhænger af indstillingen."
+    },
+    "ZombieDamageMultiplier": {
+      "name": "Zombie-skademultiplikator",
+      "description": "Ændrer den skade, zombier påfører.",
+      "valueDescription": "1.0 = standardværdi; under 1.0 = mindre effekt/skade eller langsommere forfald; over 1.0 = større effekt/skade eller hurtigere forfald. Den konkrete betydning afhænger af indstillingen."
+    },
+    "ItemDecayDamageMultiplier": {
+      "name": "Skademultiplikator for genstandes forfald",
+      "description": "Multiplikator, der ændrer den skade, genstande modtager over tid.",
+      "valueDescription": "1.0 = standardværdi; under 1.0 = mindre effekt/skade eller langsommere forfald; over 1.0 = større effekt/skade eller hurtigere forfald. Den konkrete betydning afhænger af indstillingen."
+    },
+    "FoodDecayDamageMultiplier": {
+      "name": "Multiplikator for madvarers fordærv",
+      "description": "Multiplikator, der ændrer, hvor hurtigt madvarer bliver fordærvede over tid.",
+      "valueDescription": "1.0 = standardværdi; under 1.0 = mindre effekt/skade eller langsommere forfald; over 1.0 = større effekt/skade eller hurtigere forfald. Den konkrete betydning afhænger af indstillingen."
+    },
+    "WeaponDecayDamageOnFiring": {
+      "name": "Våbenslitage ved affyring",
+      "description": "Multiplikator, der ændrer den skade, våbnet påføres efter hvert affyret skud.",
+      "valueDescription": "1.0 = standardværdi; under 1.0 = mindre effekt/skade eller langsommere forfald; over 1.0 = større effekt/skade eller hurtigere forfald. Den konkrete betydning afhænger af indstillingen."
+    },
+    "LockProtectionDamageMultiplier": {
+      "name": "Skademultiplikator for låsebeskyttelse",
+      "description": "Angiver skademultiplikatoren for genstande, der beskytter låse.",
+      "valueDescription": "1.0 = standardværdi; under 1.0 = mindre effekt/skade eller langsommere forfald; over 1.0 = større effekt/skade eller hurtigere forfald. Den konkrete betydning afhænger af indstillingen."
+    },
+    "FlagOvertakeDuration": {
+      "name": "Varighed af overtagelse af flag",
+      "description": "Angiver, hvor lang tid det tager at overtage et flag.",
+      "valueDescription": "Angives i formatet HH:MM:SS. Minimum: 00:00:01. Maksimum: 2400:00:00."
+    },
+    "MaximumAmountOfElementsPerFlag": {
+      "name": "Maksimalt antal byggeelementer pr. flag",
+      "description": "Angiver det maksimale antal basebygningselementer, der må være tilknyttet hvert flag.",
+      "valueDescription": "Minimum: 1. Maksimum: 9999."
+    },
+    "ExtraElementsPerFlagForAdditionalSquadMember": {
+      "name": "Ekstra byggeelementer pr. flag for hvert ekstra squadmedlem",
+      "description": "Angiver, hvor mange ekstra basebygningselementer der gives for hvert yderligere squadmedlem.",
+      "valueDescription": "Minimum: 1. Maksimum: 100."
+    },
+    "MaximumNumberOfExpandedElementsPerFlag": {
+      "name": "Maksimalt antal udvidede byggeelementer pr. flag",
+      "description": "Angiver antallet af ekstra basebygningselementer, der kan opnås for yderligere flag.",
+      "valueDescription": "Minimum: 1. Maksimum: 500."
+    },
+    "AllowMultipleFlagsPerPlayer": {
+      "name": "Tillad flere flag pr. spiller",
+      "description": "Aktiverer eller deaktiverer muligheden for, at en spiller kan have flere flag.",
+      "valueDescription": {
+        "true": "Spillere må have flere flag.",
+        "false": "Spillere må kun have ét flag."
+      }
+    },
+    "AllowFlagPlacementOnBBElements": {
+      "name": "Tillad placering af flag på basebygningselementer",
+      "description": "Tillader, at flag kan placeres oven på basebygningselementer.",
+      "valueDescription": {
+        "true": "Flag må placeres på basebygningselementer.",
+        "false": "Flag må ikke placeres på basebygningselementer."
+      }
+    },
+    "ChestAcquisitionDuration": {
+      "name": "Ventetid for overtagelse af kiste",
+      "description": "Den tid i timer, der skal gå, efter et andet squad har placeret en kiste i dit flagområde, og du har logget ind i dit flagområde.",
+      "valueDescription": "Angives i timer."
+    },
+    "WeaponRackMaxAmountPerFlagArea": {
+      "name": "Maksimalt antal våbenstativer pr. flagområde",
+      "description": "Angiver det maksimale antal våbenstativer i hvert flagområde. Værdien -1 betyder, at standardværdien anvendes.",
+      "valueDescription": "Standardværdi: 2. Minimum: 0. Maksimum: 10. Værdien -1 betyder standardværdi."
+    },
+    "WeaponRackStartDecayingIfFlagAreaHasMoreThan": {
+      "name": "Antal våbenstativer før hurtigere forfald",
+      "description": "Angiver, hvor mange våbenstativer et flagområde må indeholde, før de begynder at forfalde hurtigere. Værdien -1 betyder, at standardværdien anvendes.",
+      "valueDescription": "Standardværdi: 2. Minimum: 0. Maksimum: 10. Værdien -1 betyder standardværdi."
+    },
+    "WallWeaponRackMaxAmountPerFlagArea": {
+      "name": "Maksimalt antal vægvåbenstativer pr. flagområde",
+      "description": "Angiver det maksimale antal vægvåbenstativer i hvert flagområde. Værdien -1 betyder, at standardværdien anvendes.",
+      "valueDescription": "Standardværdi: 5. Minimum: 0. Maksimum: 10. Værdien -1 betyder standardværdi."
+    },
+    "WallWeaponRackStartDecayingIfFlagAreaHasMoreThan": {
+      "name": "Antal vægvåbenstativer før hurtigere forfald",
+      "description": "Angiver, hvor mange vægvåbenstativer et flagområde må indeholde, før de begynder at forfalde hurtigere. Værdien -1 betyder, at standardværdien anvendes.",
+      "valueDescription": "Standardværdi: 5. Minimum: 0. Maksimum: 10. Værdien -1 betyder standardværdi."
+    },
+    "WellMaxAmountPerFlagArea": {
+      "name": "Maksimalt antal brønde pr. flagområde",
+      "description": "Angiver det maksimale antal brønde i hvert flagområde. Værdien -1 betyder, at standardværdien anvendes.",
+      "valueDescription": "Standardværdi: 1. Minimum: 0. Maksimum: 10. Værdien -1 betyder standardværdi."
+    },
+    "WellStartDecayingIfFlagAreaHasMoreThan": {
+      "name": "Antal brønde før hurtigere forfald",
+      "description": "Angiver, hvor mange brønde et flagområde må indeholde, før de begynder at forfalde hurtigere. Værdien -1 betyder, at standardværdien anvendes.",
+      "valueDescription": "Standardværdi: 1. Minimum: 0. Maksimum: 10. Værdien -1 betyder standardværdi."
+    },
+    "TurretMaxAmountPerFlagArea": {
+      "name": "Maksimalt antal tårne pr. flagområde",
+      "description": "Angiver det maksimale antal tårne i hvert flagområde. Værdien -1 betyder, at standardværdien anvendes.",
+      "valueDescription": "Standardværdi: 3. Minimum: 0. Maksimum: 10. Værdien -1 betyder standardværdi."
+    },
+    "TurretStartDecayingIfFlagAreaHasMoreThan": {
+      "name": "Antal tårne før hurtigere forfald",
+      "description": "Angiver, hvor mange tårne et flagområde må indeholde, før de begynder at forfalde hurtigere. Værdien -1 betyder, at standardværdien anvendes.",
+      "valueDescription": "Standardværdi: 3. Minimum: 0. Maksimum: 10. Værdien -1 betyder standardværdi."
+    },
+    "GardenMaxAmountPerFlagArea": {
+      "name": "Maksimalt antal haver pr. flagområde",
+      "description": "Angiver det maksimale antal haver i hvert flagområde. Værdien -1 betyder, at standardværdien anvendes.",
+      "valueDescription": "Standardværdi: 1. Minimum: 0. Maksimum: 10. Værdien -1 betyder standardværdi."
+    },
+    "AllowFloorPlacementOnHalfAndLowWalls": {
+      "name": "Tillad placering af gulve på halve og lave vægge",
+      "description": "Tillader, at gulve kan placeres på halve og lave vægge.",
+      "valueDescription": {
+        "true": "Gulve må placeres på halve og lave vægge.",
+        "false": "Gulve må ikke placeres på halve og lave vægge."
+      }
+    },
+    "AllowWallPlacementOnHalfAndLowWalls": {
+      "name": "Tillad placering af vægge på halve og lave vægge",
+      "description": "Tillader, at vægge kan placeres på halve og lave vægge.",
+      "valueDescription": {
+        "true": "Vægge må placeres på halve og lave vægge.",
+        "false": "Vægge må ikke placeres på halve og lave vægge."
+      }
+    },
+    "RaidProtectionType": {
+      "name": "Type af raidbeskyttelse",
+      "description": "Vælger, hvilken type raidbeskyttelse serveren skal bruge.",
+      "valueDescription": "Skærmbilledet viser ikke de mulige valg. Dropdown-værdierne skal tilføjes, når de er kendt."
+    },
+    "RaidProtectionEnableLog": {
+      "name": "Aktivér logning af raidbeskyttelse",
+      "description": "Aktiverer logning, når beskyttelse aktiveres eller deaktiveres for offline- og flagspecifik raidbeskyttelse.",
+      "valueDescription": {
+        "true": "Aktivering og deaktivering af raidbeskyttelse logges.",
+        "false": "Aktivering og deaktivering af raidbeskyttelse logges ikke."
+      }
+    },
+    "RaidProtectionFlagSpecificChangeSettingCooldown": {
+      "name": "Nedkølingstid mellem ændringer af sikkerhedstid",
+      "description": "Angiver ventetiden mellem ændringer af nye sikkerhedstider.",
+      "valueDescription": "Angives i formatet HH:MM:SS. Minimum: 00:00:00. Maksimum: 240:00:00."
+    },
+    "RaidProtectionFlagSpecificChangeSettingPrice": {
+      "name": "Pris for at springe nedkøling over ved ændring af sikkerhedstid",
+      "description": "Angiver, hvor mange penge det koster at springe nedkølingstiden over, når en ny sikkerhedstid indstilles.",
+      "valueDescription": "Minimum: 0 cash eller 1 gold. Maksimum: 100000 cash eller 100 gold. Funktionen kan deaktiveres med værdien '-'."
+    },
+    "RaidProtectionFlagSpecificMaxProtectionTime": {
+      "name": "Maksimal beskyttelsestid for base",
+      "description": "Angiver, hvor længe basen kan være beskyttet.",
+      "valueDescription": "Angives i formatet HH:MM:SS. Minimum: 00:00:00. Maksimum: 08:00:00."
+    },
+    "RaidProtectionOfflineProtectionStartDelay": {
+      "name": "Forsinkelse før offlinebeskyttelse starter",
+      "description": "Angiver, hvor længe basen stadig kan tage skade eller få låse dirket, efter den sidste spiller er logget ud.",
+      "valueDescription": "Angives i formatet HH:MM. Minimum: 00:00:00. Maksimum: 23:59:59."
+    },
+    "RaidProtectionOfflineMaxProtectionTime": {
+      "name": "Maksimal offlinebeskyttelsestid",
+      "description": "Angiver, hvor længe basen er beskyttet, mens offlinebeskyttelsen er aktiv.",
+      "valueDescription": "Angives i formatet HH:MM:SS. Minimum: 00:00:00. Maksimum: 2400:00:00. Værdien '-' betyder ubegrænset beskyttelsestid."
+    },
+    "RaidProtectionGlobalShouldShowRaidTimesMessage": {
+      "name": "Vis global besked om raidtider",
+      "description": "Bestemmer, om beskeden om raidtider skal vises hos spillerne.",
+      "valueDescription": {
+        "true": "Beskeden om raidtider vises hos spillerne.",
+        "false": "Beskeden om raidtider vises ikke hos spillerne."
+      }
+    },
+    "RaidProtectionGlobalShouldShowRaidAnnouncementMessage": {
+      "name": "Vis global raidannoncering",
+      "description": "Bestemmer, om raidannonceringen skal vises hos spillerne.",
+      "valueDescription": {
+        "true": "Raidannonceringen vises hos spillerne.",
+        "false": "Raidannonceringen vises ikke hos spillerne."
+      }
+    },
+    "RaidProtectionGlobalShouldShowRaidStartEndMessages": {
+      "name": "Vis globale beskeder om raidstart og -slut",
+      "description": "Bestemmer, om beskeder om raidets start og afslutning skal vises hos spillerne.",
+      "valueDescription": {
+        "true": "Beskeder om raidstart og -slut vises hos spillerne.",
+        "false": "Beskeder om raidstart og -slut vises ikke hos spillerne."
+      }
+    },
+    "WaterPricePerUnitMultiplier": {
+      "name": "Multiplikator for vandpris pr. liter",
+      "description": "Multiplikator for prisen på vand pr. liter.",
+      "valueDescription": "1.0 = standardpris; under 1.0 = lavere pris; over 1.0 = højere pris."
+    },
+    "WaterPeriodicInitialAmountMultiplier": {
+      "name": "Multiplikator for startmængde af vand i beholdere",
+      "description": "Multiplikator for den oprindelige mængde vand i beholdere med periodisk genopfyldning (basebrønde).",
+      "valueDescription": "1.0 = standard startmængde; under 1.0 = mindre vand; over 1.0 = mere vand."
+    },
+    "WaterPeriodicMaxAmountMultiplier": {
+      "name": "Multiplikator for maksimal vandmængde i beholdere",
+      "description": "Multiplikator for den maksimale mængde vand i beholdere med periodisk genopfyldning (basebrønde).",
+      "valueDescription": "1.0 = standard maksimal vandmængde; under 1.0 = mindre vand; over 1.0 = mere vand."
+    },
+    "WaterPeriodicReplenishAmountMultiplier": {
+      "name": "Multiplikator for genopfyldningsmængde i beholdere",
+      "description": "Multiplikator for den mængde vand, der genopfyldes i beholdere med periodisk genopfyldning (basebrønde).",
+      "valueDescription": "1.0 = standard genopfyldningsmængde; under 1.0 = mindre vand pr. genopfyldning; over 1.0 = mere vand pr. genopfyldning."
+    },
+    "WaterPeriodicReplenishIntervalMultiplier": {
+      "name": "Multiplikator for interval mellem genopfyldninger",
+      "description": "Multiplikator for tidsintervallet mellem genopfyldninger af beholdere med periodisk genopfyldning (basebrønde).",
+      "valueDescription": "1.0 = standardinterval; under 1.0 = kortere interval og hyppigere genopfyldning; over 1.0 = længere interval og sjældnere genopfyldning."
+    },
+    "WaterProximityReplenishAmountMultiplier": {
+      "name": "Multiplikator for genopfyldningsmængde i verdensbrønde",
+      "description": "Multiplikator for den mængde vand, der genopfyldes i nærhedsbaserede beholdere (verdensbrønde).",
+      "valueDescription": "1.0 = standard genopfyldningsmængde; under 1.0 = mindre vand pr. genopfyldning; over 1.0 = mere vand pr. genopfyldning."
+    },
+    "WaterProximityReplenishChanceMultiplier": {
+      "name": "Multiplikator for chance for genopfyldning af verdensbrønde",
+      "description": "Multiplikator for sandsynligheden for, at nærhedsbaserede beholdere (verdensbrønde) bliver genopfyldt.",
+      "valueDescription": "1.0 = standard sandsynlighed; under 1.0 = lavere chance for genopfyldning; over 1.0 = højere chance for genopfyldning."
+    },
+    "WaterProximityReplenishTimeoutMultiplier": {
+      "name": "Multiplikator for kontrolinterval ved genopfyldning af verdensbrønde",
+      "description": "Multiplikator for tidsrummet mellem hver kontrol af nærhedsbaserede genopfyldningsbeholdere (verdensbrønde).",
+      "valueDescription": "1.0 = standardinterval; under 1.0 = kortere tid mellem kontroller; over 1.0 = længere tid mellem kontroller."
+    },
+    "GasolinePricePerUnitMultiplier": {
+      "name": "Multiplikator for benzinpris pr. liter",
+      "description": "Multiplikator for prisen på benzin pr. liter.",
+      "valueDescription": "1.0 = standardpris; under 1.0 = lavere pris; over 1.0 = højere pris."
+    },
+    "GasolinePeriodicInitialAmountMultiplier": {
+      "name": "Multiplikator for startmængde af benzin i tankstationer",
+      "description": "Multiplikator for den oprindelige mængde benzin i beholdere med periodisk genopfyldning (tankstationer).",
+      "valueDescription": "1.0 = standard startmængde; under 1.0 = mindre benzin; over 1.0 = mere benzin."
+    },
+    "GasolinePeriodicMaxAmountMultiplier": {
+      "name": "Multiplikator for maksimal benzinmængde i tankstationer",
+      "description": "Multiplikator for den maksimale mængde benzin i beholdere med periodisk genopfyldning (tankstationer).",
+      "valueDescription": "1.0 = standard maksimal mængde; under 1.0 = mindre benzin; over 1.0 = mere benzin."
+    },
+    "GasolinePeriodicReplenishAmountMultiplier": {
+      "name": "Multiplikator for genopfyldningsmængde af benzin",
+      "description": "Multiplikator for den mængde benzin, der genopfyldes i tankstationer.",
+      "valueDescription": "1.0 = standard genopfyldningsmængde; under 1.0 = mindre benzin pr. genopfyldning; over 1.0 = mere benzin pr. genopfyldning."
+    },
+    "GasolinePeriodicReplenishIntervalMultiplier": {
+      "name": "Multiplikator for interval mellem benzin-genopfyldninger",
+      "description": "Multiplikator for tidsintervallet mellem genopfyldninger af tankstationer.",
+      "valueDescription": "1.0 = standardinterval; under 1.0 = kortere interval og hyppigere genopfyldning; over 1.0 = længere interval og sjældnere genopfyldning."
+    },
+    "GasolineProximityReplenishAmountMultiplier": {
+      "name": "Multiplikator for benzinmængde ved nærhedsbaseret genopfyldning",
+      "description": "Multiplikator for den mængde benzin, der genopfyldes i nærhedsbaserede beholdere.",
+      "valueDescription": "1.0 = standard genopfyldningsmængde; under 1.0 = mindre benzin pr. genopfyldning; over 1.0 = mere benzin pr. genopfyldning."
+    },
+    "GasolineProximityReplenishChanceMultiplier": {
+      "name": "Multiplikator for chance for genopfyldning af benzinbeholdere",
+      "description": "Multiplikator for sandsynligheden for, at nærhedsbaserede benzinbeholdere bliver genopfyldt.",
+      "valueDescription": "1.0 = standard sandsynlighed; under 1.0 = lavere chance for genopfyldning; over 1.0 = højere chance for genopfyldning."
+    },
+    "GasolineProximityReplenishTimeoutMultiplier": {
+      "name": "Multiplikator for kontrolinterval ved benzin-genopfyldning",
+      "description": "Multiplikator for tidsrummet mellem hver kontrol af nærhedsbaserede benzinbeholdere.",
+      "valueDescription": "1.0 = standardinterval; under 1.0 = kortere tid mellem kontroller; over 1.0 = længere tid mellem kontroller."
+    },
+    "PropanePricePerUnitMultiplier": {
+      "name": "Multiplikator for propanpris pr. liter",
+      "description": "Multiplikator for prisen på propan pr. liter.",
+      "valueDescription": "1.0 = standardpris; under 1.0 = lavere pris; over 1.0 = højere pris."
+    },
+    "PropanePeriodicInitialAmountMultiplier": {
+      "name": "Multiplikator for startmængde af propan i beholdere",
+      "description": "Multiplikator for den oprindelige mængde propan i beholdere med periodisk genopfyldning (tankstationer).",
+      "valueDescription": "1.0 = standard startmængde; under 1.0 = mindre propan; over 1.0 = mere propan."
+    },
+    "PropanePeriodicMaxAmountMultiplier": {
+      "name": "Multiplikator for maksimal propanmængde i tankstationer",
+      "description": "Multiplikator for den maksimale mængde propan i beholdere med periodisk genopfyldning (tankstationer).",
+      "valueDescription": "1.0 = standard maksimal mængde; under 1.0 = mindre propan; over 1.0 = mere propan."
+    },
+    "PropanePeriodicReplenishAmountMultiplier": {
+      "name": "Multiplikator for genopfyldningsmængde af propan",
+      "description": "Multiplikator for den mængde propan, der genopfyldes i tankstationer.",
+      "valueDescription": "1.0 = standard genopfyldningsmængde; under 1.0 = mindre propan pr. genopfyldning; over 1.0 = mere propan pr. genopfyldning."
+    },
+    "PropanePeriodicReplenishIntervalMultiplier": {
+      "name": "Multiplikator for interval mellem propan-genopfyldninger",
+      "description": "Multiplikator for tidsintervallet mellem genopfyldninger af tankstationer.",
+      "valueDescription": "1.0 = standardinterval; under 1.0 = kortere interval og hyppigere genopfyldning; over 1.0 = længere interval og sjældnere genopfyldning."
+    },
+    "PropaneProximityReplenishAmountMultiplier": {
+      "name": "Multiplikator for propanmængde ved nærhedsbaseret genopfyldning",
+      "description": "Multiplikator for den mængde propan, der genopfyldes i nærhedsbaserede beholdere.",
+      "valueDescription": "1.0 = standard genopfyldningsmængde; under 1.0 = mindre propan pr. genopfyldning; over 1.0 = mere propan pr. genopfyldning."
+    },
+    "PropaneProximityReplenishChanceMultiplier": {
+      "name": "Multiplikator for chance for genopfyldning af propanbeholdere",
+      "description": "Multiplikator for sandsynligheden for, at nærhedsbaserede propanbeholdere bliver genopfyldt.",
+      "valueDescription": "1.0 = standard sandsynlighed; under 1.0 = lavere chance for genopfyldning; over 1.0 = højere chance for genopfyldning."
+    },
+    "PropaneProximityReplenishTimeoutMultiplier": {
+      "name": "Multiplikator for kontrolinterval ved propan-genopfyldning",
+      "description": "Multiplikator for tidsrummet mellem hver kontrol af nærhedsbaserede propanbeholdere.",
+      "valueDescription": "1.0 = standardinterval; under 1.0 = kortere tid mellem kontroller; over 1.0 = længere tid mellem kontroller."
+    },
+    "SpawnerProbabilityMultiplier": {
+      "name": "Multiplikator for spawn-sandsynlighed",
+      "description": "Multiplikator, der ændrer sandsynligheden for, at genstande bliver oprettet af en spawner.",
+      "valueDescription": "1.0 = standard sandsynlighed; under 1.0 = lavere spawn-sandsynlighed; over 1.0 = højere spawn-sandsynlighed."
+    },
+    "ExamineSpawnerProbabilityMultiplier": {
+      "name": "Multiplikator for spawn-sandsynlighed ved undersøgelse",
+      "description": "Multiplikator, der ændrer sandsynligheden for, at genstande, som findes via funktionen \"Undersøg\", bliver oprettet af en spawner.",
+      "valueDescription": "1.0 = standard sandsynlighed; under 1.0 = lavere sandsynlighed; over 1.0 = højere sandsynlighed."
+    },
+    "ExamineSpawnerExpirationTimeMultiplier": {
+      "name": "Multiplikator for udløbstid for undersøgelses-spawnere",
+      "description": "Multiplikator, der ændrer udløbstiden for spawnere, som bruges af funktionen \"Undersøg\".",
+      "valueDescription": "1.0 = standard udløbstid; under 1.0 = kortere udløbstid; over 1.0 = længere udløbstid."
+    },
+    "SpawnerExpirationTimeMultiplier": {
+      "name": "Multiplikator for spawnernes udløbstid",
+      "description": "Multiplikator, der ændrer, hvor længe en spawner forbliver aktiv, før den udløber.",
+      "valueDescription": "1.0 = standard udløbstid; under 1.0 = kortere udløbstid; over 1.0 = længere udløbstid."
+    },
+    "EnableItemCooldownGroups": {
+      "name": "Aktivér nedkølingsgrupper for genstande",
+      "description": "Aktiverer eller deaktiverer nedkølingsgrupper for genstande.",
+      "valueDescription": {
+        "true": "Nedkølingsgrupper for genstande er aktiveret.",
+        "false": "Nedkølingsgrupper for genstande er deaktiveret."
+      }
+    },
+    "ItemCooldownGroupsDurationMultiplier": {
+      "name": "Multiplikator for varighed af genstandes nedkølingsgrupper",
+      "description": "Multiplikator, der ændrer varigheden af nedkølingsgrupper for genstande.",
+      "valueDescription": "1.0 = standardvarighed; under 1.0 = kortere nedkøling; over 1.0 = længere nedkøling."
+    },
+    "SquadMemberCountAtIntLevel1": {
+      "name": "Maksimalt antal squadmedlemmer ved INT-niveau 1",
+      "description": "Angiver det maksimale antal squadmedlemmer, når squadlederens INT-attribut er på niveau 1.",
+      "valueDescription": "Bestemmer det maksimale antal medlemmer i squaddet ved INT-niveau 1."
+    },
+    "SquadMemberCountAtIntLevel2": {
+      "name": "Maksimalt antal squadmedlemmer ved INT-niveau 2",
+      "description": "Angiver det maksimale antal squadmedlemmer, når squadlederens INT-attribut er på niveau 2.",
+      "valueDescription": "Bestemmer det maksimale antal medlemmer i squaddet ved INT-niveau 2."
+    },
+    "SquadMemberCountAtIntLevel3": {
+      "name": "Maksimalt antal squadmedlemmer ved INT-niveau 3",
+      "description": "Angiver det maksimale antal squadmedlemmer, når squadlederens INT-attribut er på niveau 3.",
+      "valueDescription": "Bestemmer det maksimale antal medlemmer i squaddet ved INT-niveau 3."
+    },
+    "SquadMemberCountAtIntLevel4": {
+      "name": "Maksimalt antal squadmedlemmer ved INT-niveau 4",
+      "description": "Angiver det maksimale antal squadmedlemmer, når squadlederens INT-attribut er på niveau 4.",
+      "valueDescription": "Bestemmer det maksimale antal medlemmer i squaddet ved INT-niveau 4."
+    },
+    "SquadMemberCountAtIntLevel5": {
+      "name": "Maksimalt antal squadmedlemmer ved INT-niveau 5",
+      "description": "Angiver det maksimale antal squadmedlemmer, når squadlederens INT-attribut er på niveau 5.",
+      "valueDescription": "Bestemmer det maksimale antal medlemmer i squaddet ved INT-niveau 5."
+    },
+    "SquadMemberCountLimitForPunishment": {
+      "name": "Grænse for squadstørrelse uden straf ved udmeldelse",
+      "description": "Angiver den maksimale squadstørrelse, hvor spillere ikke får en straf for at forlade squaddet.",
+      "valueDescription": "Spillere, der forlader et squad med højst det angivne antal medlemmer, får ingen straf ifølge denne regel."
+    },
+    "RTSquadProbationDuration": {
+      "name": "Prøvetid i dage pr. tidligere squadmedlem",
+      "description": "Angiver, hvor mange dage squadprøvetiden varer pr. medlem i spillerens tidligere squad.",
+      "valueDescription": "Værdien angiver antal dage pr. tidligere squadmedlem."
+    },
+    "SquadMoneyPenaltyPerPrevSquadMember": {
+      "name": "Pengestraf pr. medlem af tidligere squad",
+      "description": "Angiver den pengestraf (cash eller gold), som spilleren skal betale pr. medlem af sit tidligere squad for at oprette eller tilslutte sig et nyt squad.",
+      "valueDescription": "Beløbet opkræves pr. medlem af spillerens tidligere squad."
+    },
+    "SquadFamePointsPenaltyPerPrevSquadMember": {
+      "name": "Tab af Fame Points pr. medlem af tidligere squad",
+      "description": "Angiver, hvor mange Fame Points spilleren mister pr. medlem af sit tidligere squad for at oprette eller tilslutte sig et nyt squad.",
+      "valueDescription": "Det angivne antal Fame Points trækkes pr. medlem af spillerens tidligere squad."
+    },
+    "EnableSquadMemberNameWidget": {
+      "name": "Vis squadmedlemmers navne",
+      "description": "Bestemmer, om navnevisningen for squadmedlemmer skal vises.",
+      "valueDescription": {
+        "true": "Navnevisningen for squadmedlemmer vises.",
+        "false": "Navnevisningen for squadmedlemmer skjules."
+      }
+    },
+    "PlantHarvestExamineTimeMultiplier": {
+      "name": "Multiplikator for udløbstid ved undersøgelse af planter",
+      "description": "Multiplikator, der ændrer udløbstiden for planters spawnere i forbindelse med funktionen \"Undersøg\".",
+      "valueDescription": "1.0 = standard udløbstid; under 1.0 = kortere udløbstid; over 1.0 = længere udløbstid."
+    },
+    "FirstPlantHarvestAdditionalChance": {
+      "name": "Ekstra chance for udbytte ved første plantehøst",
+      "description": "Procentværdi, der ændrer sandsynligheden for, at der dukker udbytte op ved den første høst af en plante.",
+      "valueDescription": "Angiver den procentvise ændring af chancen for at få udbytte ved første høst."
+    },
+    "ArcherySkillMultiplier": {
+      "name": "Multiplikator for fremgang i bueskydning",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden bueskydning.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "AviationSkillMultiplier": {
+      "name": "Multiplikator for fremgang i pilotering",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden pilotering.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "AwarenessSkillMultiplier": {
+      "name": "Multiplikator for fremgang i opmærksomhed",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden opmærksomhed.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "BrawlingSkillMultiplier": {
+      "name": "Multiplikator for fremgang i nærkamp",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden nærkamp.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "CamouflageSkillMultiplier": {
+      "name": "Multiplikator for fremgang i camouflage",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden camouflage.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "CookingSkillMultiplier": {
+      "name": "Multiplikator for fremgang i madlavning",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden madlavning.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "DemolitionSkillMultiplier": {
+      "name": "Multiplikator for fremgang i sprængning",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden sprængning.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "DrivingSkillMultiplier": {
+      "name": "Multiplikator for fremgang i kørsel",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden kørsel.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "EnduranceSkillMultiplier": {
+      "name": "Multiplikator for fremgang i udholdenhed",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden udholdenhed.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "EngineeringSkillMultiplier": {
+      "name": "Multiplikator for fremgang i ingeniørarbejde",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden ingeniørarbejde.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "FarmingSkillMultiplier": {
+      "name": "Multiplikator for fremgang i landbrug",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden landbrug.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "HandgunSkillMultiplier": {
+      "name": "Multiplikator for fremgang i pistolskydning",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden pistolskydning.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "MedicalSkillMultiplier": {
+      "name": "Multiplikator for fremgang i medicin",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i den medicinske færdighed.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "MeleeWeaponsSkillMultiplier": {
+      "name": "Multiplikator for fremgang med nærkampsvåben",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden med nærkampsvåben.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "MotorcycleSkillMultiplier": {
+      "name": "Multiplikator for fremgang i motorcykelkørsel",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden motorcykelkørsel.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "RiflesSkillMultiplier": {
+      "name": "Multiplikator for fremgang i riffelskydning",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden riffelskydning.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "RunningSkillMultiplier": {
+      "name": "Multiplikator for fremgang i løb",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden løb.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "SnipingSkillMultiplier": {
+      "name": "Multiplikator for fremgang i snigskydning",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden snigskydning.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "StealthSkillMultiplier": {
+      "name": "Multiplikator for fremgang i snigeri",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden snigeri.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "SurvivalSkillMultiplier": {
+      "name": "Multiplikator for fremgang i overlevelse",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden overlevelse.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "ThieverySkillMultiplier": {
+      "name": "Multiplikator for fremgang i tyveri",
+      "description": "Multiplikator for, hvor hurtigt spilleren optjener erfaring i færdigheden tyveri.",
+      "valueDescription": "1.0 = standard færdighedsfremgang; under 1.0 = langsommere fremgang; over 1.0 = hurtigere fremgang."
+    },
+    "QuestsEnabled": {
+      "name": "Aktivér missioner",
+      "description": "Bestemmer, om missionssystemet er aktiveret på serveren.",
+      "valueDescription": {
+        "true": "Missioner er aktiveret.",
+        "false": "Missioner er deaktiveret."
+      }
+    },
+    "QuestsGlobalCycleDuration": {
+      "name": "Varighed af global missionscyklus",
+      "description": "Angiver, hvor længe en missionscyklus varer, før grænser pr. cyklus nulstilles, og nye missioner bliver tilgængelige.",
+      "valueDescription": "Varighed angives som HH:MM:SS."
+    },
+    "MaxQuestsPerCyclePerTrader": {
+      "name": "Maksimalt antal missioner pr. cyklus pr. handelsmand",
+      "description": "Angiver, hvor mange missioner en spiller højst må acceptere hos hver handelsmand i én missionscyklus.",
+      "valueDescription": "Antal missioner pr. spiller, pr. cyklus og pr. handelsmand."
+    },
+    "MaxSimultaneousQuestsPerTrader": {
+      "name": "Maksimalt antal samtidige missioner pr. handelsmand",
+      "description": "Angiver, hvor mange aktive missioner en spiller højst må have samtidigt hos hver handelsmand.",
+      "valueDescription": "Maksimalt antal samtidige aktive missioner pr. spiller hos én handelsmand."
+    },
+    "QuestsTraderRefillCooldown": {
+      "name": "Genopfyldningsinterval for missioner hos handelsmand",
+      "description": "Angiver, hvor lang tid der går, før nye missioner begynder at dukke op i handelsmandens missionsbog.",
+      "valueDescription": "Varighed angives som HH:MM:SS."
+    },
+    "QuestsPhoneRefillCooldown": {
+      "name": "Genopfyldningsinterval for missioner på telefoner",
+      "description": "Angiver, hvor lang tid der går, før nye missioner begynder at dukke op på telefoner.",
+      "valueDescription": "Varighed angives som HH:MM:SS."
+    },
+    "QuestsNoticeBoardRefillCooldown": {
+      "name": "Genopfyldningsinterval for missioner på opslagstavler",
+      "description": "Angiver, hvor lang tid der går, før nye missioner begynder at dukke op på opslagstavler.",
+      "valueDescription": "Varighed angives som HH:MM:SS."
+    },
+    "QuestRequirementsBlockTradeableItems": {
+      "name": "Blokér køb af omsættelige missionsgenstande",
+      "description": "Bestemmer, om missionskrav forhindrer spillere i at købe genstande, der kan handles.",
+      "valueDescription": {
+        "true": "Køb af omsættelige genstande, der indgår i missionskrav, blokeres.",
+        "false": "Køb af omsættelige genstande, der indgår i missionskrav, blokeres ikke."
+      }
+    },
+    "TurretsAttackPrisoners": {
+      "name": "Tårne angriber spillere",
+      "description": "Bestemmer, om automatiske tårne skal angribe spillere.",
+      "valueDescription": {
+        "true": "Automatiske tårne angriber spillere.",
+        "false": "Automatiske tårne angriber ikke spillere."
+      }
+    },
+    "TurretsAttackPuppets": {
+      "name": "Tårne angriber puppets",
+      "description": "Bestemmer, om automatiske tårne skal angribe puppets.",
+      "valueDescription": {
+        "true": "Automatiske tårne angriber puppets.",
+        "false": "Automatiske tårne angriber ikke puppets."
+      }
+    },
+    "TurretsAttackVehicles": {
+      "name": "Tårne angriber køretøjer",
+      "description": "Bestemmer, om automatiske tårne skal angribe køretøjer.",
+      "valueDescription": {
+        "true": "Automatiske tårne angriber køretøjer.",
+        "false": "Automatiske tårne angriber ikke køretøjer."
+      }
+    },
+    "TurretsAttackSentries": {
+      "name": "Tårne angriber sentries",
+      "description": "Bestemmer, om automatiske tårne skal angribe sentries.",
+      "valueDescription": {
+        "true": "Automatiske tårne angriber sentries.",
+        "false": "Automatiske tårne angriber ikke sentries."
+      }
+    },
+    "TurretsAttackAnimals": {
+      "name": "Tårne angriber dyr",
+      "description": "Bestemmer, om automatiske tårne skal angribe dyr.",
+      "valueDescription": {
+        "true": "Automatiske tårne angriber dyr.",
+        "false": "Automatiske tårne angriber ikke dyr."
+      }
+    },
+    "TurretsAttackArmedNPCs": {
+      "name": "Tårne angriber bevæbnede NPC'er",
+      "description": "Bestemmer, om automatiske tårne skal angribe bevæbnede NPC'er.",
+      "valueDescription": {
+        "true": "Automatiske tårne angriber bevæbnede NPC'er.",
+        "false": "Automatiske tårne angriber ikke bevæbnede NPC'er."
+      }
+    },
+    "MovementInertiaAmount": {
+      "name": "Mængde af bevægelsestræghed",
+      "description": "Bestemmer, hvor meget bevægelsestræghed der påvirker spillerens bevægelser.",
+      "valueDescription": "En højere værdi giver større påvirkning fra bevægelsestræghed; en lavere værdi giver mindre påvirkning."
+    },
+    "StaminaDrainOnJumpMultiplier": {
+      "name": "Multiplikator for staminaforbrug ved hop",
+      "description": "Multiplikator for, hvor meget stamina spilleren bruger ved hop.",
+      "valueDescription": "1.0 = standardforbrug; under 1.0 = mindre staminaforbrug; over 1.0 = større staminaforbrug."
+    },
+    "StaminaDrainOnClimbMultiplier": {
+      "name": "Multiplikator for staminaforbrug ved klatring",
+      "description": "Multiplikator for, hvor meget stamina spilleren bruger ved klatring.",
+      "valueDescription": "1.0 = standardforbrug; under 1.0 = mindre staminaforbrug; over 1.0 = større staminaforbrug."
+    },
+    "DisableExhaustion": {
+      "name": "Deaktivér udmattelse",
+      "description": "Bestemmer, om udmattelse er slået fra.",
+      "valueDescription": {
+        "true": "Udmattelse er deaktiveret.",
+        "false": "Udmattelse er aktiveret."
+      }
+    },
+    "BodySimulationSpeedMultiplier": {
+      "name": "Multiplikator for hastighed af kropssimulation",
+      "description": "Multiplikator for tidsforløbet i spillerens kropssimulation.",
+      "valueDescription": "Ændrer hastigheden af kropssimulationen. Højere værdi øger hastigheden, mens lavere værdi sænker den."
+    },
+    "MaintainItemsExpirationTime": {
+      "name": "Udløbstid for vedligeholdelseskrævende genstande",
+      "description": "Angiver, hvor lang tid der går, før genstande, som kræver vedligeholdelse, udløber, når de ikke er blevet interageret med.",
+      "valueDescription": "Angives i formatet HH:MM:SS. Minimum: 00:00:01. Maksimum: 2400:00:00."
+    },
+    "KillboxDefuseFailureBonus": {
+      "name": "Ekstra tid ved mislykket desarmering af Killbox",
+      "description": "Angiver, hvor mange ekstra sekunder der gives, hver gang et forsøg på at desarmere en Killbox mislykkes.",
+      "valueDescription": "Ekstra tid angives i sekunder pr. mislykket desarmeringsforsøg."
+    },
+    "BedrollVisibilityTimer": {
+      "name": "Synlighedstid for bedroll",
+      "description": "Angiver, hvor længe en bedroll forbliver synlig, efter at en spiller logger ud på den.",
+      "valueDescription": "Angives i sekunder. Minimum: 1. Maksimum: 43200 sekunder (12 timer)."
+    },
+    "EnableBCULocking": {
+      "name": "Aktivér BCU-låsning",
+      "description": "Bestemmer, om BCU-låsning er aktiveret.",
+      "valueDescription": {
+        "true": "BCU-låsning er aktiveret.",
+        "false": "BCU-låsning er deaktiveret."
+      }
+    },
+    "NameChangeCooldown": {
+      "name": "Ventetid mellem navneændringer",
+      "description": "Angiver, hvor mange timer en spiller skal vente, før vedkommende kan ændre sin karakters navn igen.",
+      "valueDescription": "Angives i timer. Minimum: 0. Maksimum: 720 timer (30 dage)."
+    },
+    "NameChangeCost": {
+      "name": "Pris for navneændring",
+      "description": "Angiver, hvor mange penge det koster at ændre karakterens navn.",
+      "valueDescription": "Beløbet angives i spillets valuta."
+    },
+    "EnableNewPlayerProtection": {
+      "name": "Aktivér beskyttelse af nye spillere",
+      "description": "Bestemmer, om beskyttelse af nye spillere er aktiveret.",
+      "valueDescription": {
+        "true": "Beskyttelse af nye spillere er aktiveret.",
+        "false": "Beskyttelse af nye spillere er deaktiveret."
+      }
+    },
+    "NewPlayerProtectionDuration": {
+      "name": "Varighed af beskyttelse for nye spillere",
+      "description": "Angiver, hvor længe beskyttelsen af nye spillere varer.",
+      "valueDescription": "Angives i minutter. Minimum: 120 (2 timer). Maksimum: 1440 (24 timer)."
+    },
+    "AllowAutomaticParachuteOpening": {
+      "name": "Tillad automatisk åbning af faldskærm",
+      "description": "Bestemmer, om faldskærmen må åbne automatisk.",
+      "valueDescription": {
+        "true": "Automatisk åbning af faldskærmen er tilladt.",
+        "false": "Faldskærmen skal åbnes manuelt."
+      }
+    },
+    "HideQuickAccessBar": {
+      "name": "Skjul hurtig adgangslinje",
+      "description": "Bestemmer, om spillerens hurtig adgangslinje skal skjules.",
+      "valueDescription": {
+        "true": "Hurtig adgangslinjen skjules.",
+        "false": "Hurtig adgangslinjen vises."
+      }
+    },
+    "HideLifeIndicators": {
+      "name": "Skjul livsindikatorer",
+      "description": "Bestemmer, om livsindikatorerne på brugergrænsefladen skal skjules.",
+      "valueDescription": {
+        "true": "Livsindikatorerne skjules.",
+        "false": "Livsindikatorerne vises."
+      }
+    },
+    "EnableDeenaOnServer": {
+      "name": "Aktivér Deena på serveren",
+      "description": "Bestemmer, om Deena er aktiveret på serveren.",
+      "valueDescription": {
+        "true": "Deena er aktiveret på serveren.",
+        "false": "Deena er deaktiveret på serveren."
+      }
+    },
+    "EnableNetWatchdog": {
+      "name": "Aktivér NetWatchdog",
+      "description": "Bestemmer, om NETWATCHDOG er aktiveret på serveren.",
+      "valueDescription": {
+        "true": "NETWATCHDOG er aktiveret.",
+        "false": "NETWATCHDOG er deaktiveret."
+      }
+    },
+    "EnableDigitalDeluxeStarterPack": {
+      "name": "Aktivér Deluxe Survival Pack",
+      "description": "Bestemmer, om Deluxe Survival Pack er aktiveret på serveren.",
+      "valueDescription": {
+        "true": "Deluxe Survival Pack er aktiveret.",
+        "false": "Deluxe Survival Pack er deaktiveret."
+      }
+    },
+    "OvenMaxAmountPerFlagArea": {
+      "name": "Maksimalt antal ovne pr. flagområde",
+      "description": "Angiver det maksimale antal ovne, der må være i hvert flagområde. Værdien -1 betyder, at spillets standardværdi anvendes.",
+      "valueDescription": "Standardværdi: 1. Minimum: 0. Maksimum: 10. Værdien -1 betyder standardværdi."
+    },
+    "OvenStartDecayingIfFlagAreaHasMoreThan": {
+      "name": "Grænse for hurtigere forfald af ovne",
+      "description": "Angiver, hvor mange ovne der må være i et flagområde, før de begynder at forfalde hurtigere. Værdien -1 betyder, at spillets standardværdi anvendes.",
+      "valueDescription": "Standardværdi: 2. Minimum: 0. Maksimum: 10. Værdien -1 betyder standardværdi."
+    },
+    "EnableDigitalDeluxeFreeGoldCard": {
+      "name": "Aktivér Deluxe Free Gold Card",
+      "description": "Bestemmer, om Deluxe Free Gold Card er aktiveret på serveren.",
+      "valueDescription": {
+        "true": "Deluxe Free Gold Card er aktiveret.",
+        "false": "Deluxe Free Gold Card er deaktiveret."
+      }
+    },
+    "BaseBuildingDestructionLogDamageThreshold": {
+      "name": "Skadegrænse for log over ødelæggelse af basebyggeri",
+      "description": "Angiver den mindste skade, der skal være påført, før en skadehændelse medtages i loggen over ødelagte baseelementer. Loggen viser de seneste 10 skadehændelser for hvert ødelagt baseelement.",
+      "valueDescription": "Skadehændelser med en skadeværdi, der er lig med eller større end grænsen, logges. Minimum: 0. Standard: 20. Maksimum: 999."
+    },
+    "BaseElementsDecayRateMultiplier": {
+      "name": "Multiplikator for forfald af baseelementer",
+      "description": "Ændrer hastigheden, hvormed baseelementer forfalder. Standardforløbet er 672 timer.",
+      "valueDescription": "1.0 = standard forfaldshastighed; 0 = forfald deaktiveres; over 1.0 = hurtigere forfald; mellem 0 og 1.0 = langsommere forfald."
+    },
+    "EnableNetworkObjectLogging": {
+      "name": "Aktivér logning af netværksobjekter",
+      "description": "Bestemmer, om netværksobjekter logges.",
+      "valueDescription": {
+        "true": "Logning af netværksobjekter er aktiveret.",
+        "false": "Logning af netværksobjekter er deaktiveret."
+      }
+    },
+    "NumberOfAllowedFlagsPerPlayer": {
+      "name": "Antal tilladte flag pr. spiller",
+      "description": "Bestemmer, hvor mange flag hver spiller må placere, når AllowMultipleFlagsPerPlayer er aktiveret.",
+      "valueDescription": "Standard heltalsværdi fra standard-INI-filen."
+    },
+    "SmokerMaxAmountPerFlagArea": {
+      "name": "Maksimalt antal rygere pr. flagområde",
+      "description": "Angiver det maksimale antal rygere, der må være i hvert flagområde. Værdien -1 betyder, at spillets standardværdi anvendes.",
+      "valueDescription": "Standardværdi: 5. Minimum: 0. Maksimum: 10. Værdien -1 betyder standardværdi."
+    },
+    "SmokerStartDecayingIfFlagAreaHasMoreThan": {
+      "name": "Grænse for hurtigere forfald af rygere",
+      "description": "Angiver, hvor mange rygere der må være i et flagområde, før de begynder at forfalde hurtigere. Værdien -1 betyder, at spillets standardværdi anvendes.",
+      "valueDescription": "Standardværdi: 5. Minimum: 0. Maksimum: 10. Værdien -1 betyder standardværdi."
+    },
+    "TombstoneMaxAmountPerSquad": {
+      "name": "Maksimalt antal gravsten pr. squad",
+      "description": "Angiver det maksimale antal gravsten, som hver squad må have. Værdien -1 betyder, at spillets standardværdi anvendes.",
+      "valueDescription": "Standardværdi: 3. Minimum: 0. Maksimum: 100. Værdien -1 betyder standardværdi."
+    },
+    "EnableSelectedSkillsPromotion": {
+      "name": "Aktivér kampagnebaseret færdighedsboost",
+      "description": "Bestemmer, om der gives ekstra erfaringspoint til færdigheder, der er relateret til den aktuelle kampagne.",
+      "valueDescription": {
+        "true": "Ekstra erfaringsboost til kampagnerelaterede færdigheder er aktiveret.",
+        "false": "Ekstra erfaringsboost til kampagnerelaterede færdigheder er deaktiveret."
+      }
+    }
+  },
+  "metadata": {
+    "game": "SCUM",
+    "sourceFile": "ServerSettings_default.ini"
+  }
+}

@@ -1,0 +1,3091 @@
+{
+  "locale": "en-US",
+  "ui": {
+    "pageTitle": "SCUM Server Settings Comparator",
+    "intro": "Compare SCUM default settings with settings from another server. Files are read locally in your browser and are not uploaded.",
+    "languageLabel": "Language",
+    "defaultLabel": "Default settings (optional)",
+    "embeddedDefaultHint": "If no file is selected, the embedded SCUM defaults are used.",
+    "customSettingsLabel": "Custom settings",
+    "otherServerLabel": "Custom",
+    "compareButton": "Compare",
+    "saveButton": "Save HTML report",
+    "resultsTitle": "Differences",
+    "filterPlaceholder": "Filter by name or value",
+    "showSetting": "Setting",
+    "showStatus": "Status",
+    "showDefault": "Default",
+    "statusChanged": "Changed",
+    "statusOnlyOther": "Only in custom settings",
+    "statusDefaultUsed": "Default used",
+    "statusSame": "Same",
+    "noResults": "No settings match the selected filters.",
+    "selectOtherFile": "Select the custom settings INI file first.",
+    "onlyIniFiles": "Select INI files only (.ini).",
+    "invalidIni": "No settings were found. Check that the file is a valid INI file.",
+    "embeddedDefaultError": "The embedded default file could not be loaded.",
+    "readingFiles": "Reading and comparing files…",
+    "comparedSuffix": "settings compared.",
+    "documented": "Documented",
+    "documentedTitle": "Documented default value",
+    "multiplierTitle": "Change relative to default",
+    "hourSingular": "hour",
+    "hourPlural": "hours",
+    "minuteSingular": "minute",
+    "minutePlural": "minutes",
+    "durationJoiner": " and ",
+    "information": "Information",
+    "obsolete": "Obsolete",
+    "obsoleteTitle": "This setting is marked as obsolete.",
+    "reportTitle": "SCUM Server Settings: differences",
+    "reportCompared": "Default compared with Custom settings",
+    "defaultUsedExplanation": "“Default used” means the setting is missing from the custom settings file, so the game falls back to the default value."
+  },
+  "settings": {
+    "ServerName": {
+      "name": "Server name",
+      "description": "Server name in the server browser",
+      "valueDescription": "Default string value from the default INI file.",
+      "obsolete": false
+    },
+    "ServerDescription": {
+      "name": "Server description",
+      "description": "currently no impact",
+      "valueDescription": "Default string value from the default INI file.",
+      "obsolete": false
+    },
+    "ServerPassword": {
+      "name": "Server password",
+      "description": "Password to join server (leave blank for open server)",
+      "valueDescription": "Default string value from the default INI file.",
+      "obsolete": false
+    },
+    "MaxPlayers": {
+      "name": "Max players",
+      "description": "Maximum number of players that can be connected simultaneously",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "ServerBannerUrl": {
+      "name": "Server banner URL",
+      "description": "currently no impact",
+      "valueDescription": "Default string value from the default INI file.",
+      "obsolete": false
+    },
+    "ServerPlaystyle": {
+      "name": "Server playstyle",
+      "description": "currently no impact",
+      "valueDescription": {
+        "PVP": "See the setting description for details.",
+        "PVE": "See the setting description for details.",
+        "PVPVE": "See the setting description for details.",
+        "RPPVP": "See the setting description for details.",
+        "RPPVE": "See the setting description for details."
+      },
+      "obsolete": false
+    },
+    "WelcomeMessage": {
+      "name": "Welcome message",
+      "description": "Message displayed on every server join",
+      "valueDescription": "Default string value from the default INI file.",
+      "obsolete": false
+    },
+    "MessageOfTheDay": {
+      "name": "Message of the day",
+      "description": "Message that is displayed at the interval defined below",
+      "valueDescription": "Default string value from the default INI file.",
+      "obsolete": false
+    },
+    "MessageOfTheDayCooldown": {
+      "name": "Message of the day cooldown",
+      "description": "Interval at which the message of the day is displayed",
+      "valueDescription": "Minimum: 10 minutes. Maximum: 720 minutes.",
+      "obsolete": false
+    },
+    "MinServerTickRate": {
+      "name": "Min server tick rate",
+      "description": "Tick rate of the server when no player is connected",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "MaxServerTickRate": {
+      "name": "Max server tick rate",
+      "description": "Tick rate of the server with at least one connected player",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "MaxPing": {
+      "name": "Max ping",
+      "description": "Maximum ping before player is denied access to the server or kicked",
+      "valueDescription": "Minimum: 10. Maximum: 999.",
+      "obsolete": false
+    },
+    "LogoutTimer": {
+      "name": "Logout timer",
+      "description": "Time in seconds before player disappears from the game world when logging out",
+      "valueDescription": "Minimum: 1 sekund. Maximum: 600 seconds.",
+      "obsolete": false
+    },
+    "LogoutTimerWhileCaptured": {
+      "name": "Logout timer while captured",
+      "description": "Time in seconds before player disappears from the game world when logged out when tied up",
+      "valueDescription": "Minimum: 1 sekund. Maximum: 600 seconds.",
+      "obsolete": false
+    },
+    "LogoutTimerInBunker": {
+      "name": "Logout timer in bunker",
+      "description": "Time in seconds before player disappears from the game world when logging out if in the bunker",
+      "valueDescription": "Minimum: 1 sekund. Maximum: 36000 seconds.",
+      "obsolete": false
+    },
+    "AllowFirstPerson": {
+      "name": "Allow first person",
+      "description": "Whether first person view is allowed (True=allowed)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowThirdPerson": {
+      "name": "Allow third person",
+      "description": "Whether third person view is allowed (True=allowed)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowCrosshair": {
+      "name": "Allow crosshair",
+      "description": "Whether the crosshair is allowed (True=allowed)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowVoting": {
+      "name": "Allow voting",
+      "description": "Whether players are allowed to participate in votes (True=allowed)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowMapScreen": {
+      "name": "Allow map screen",
+      "description": "Whether players are allowed to view the map screen (True=allowed)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowKillClaiming": {
+      "name": "Allow kill claiming",
+      "description": "Whether BCU drop is allowed after a player is killed (True=allowed)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowComa": {
+      "name": "Allow coma",
+      "description": "Whether players can fall into a coma before death, for example, to be revived (True=allowed)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowMinesAndTraps": {
+      "name": "Allow mines and traps",
+      "description": "Whether mines or traps can be used (True=allowed)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowSkillGainInSafeZones": {
+      "name": "Allow skill gain in safe zones",
+      "description": "Whether experience points can be earned in safe zones (e.g., merchant zone) (True=allowed)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowEvents": {
+      "name": "Allow events",
+      "description": "Whether events are allowed on the server (True=allowed) (Event tab is still displayed when deactivated, but is empty)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "LimitGlobalChat": {
+      "name": "Limit global chat",
+      "description": "Whether the global chat can only be used by admins or by any player (True=admins only)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowGlobalChat": {
+      "name": "Allow global chat",
+      "description": "Whether the global chat is usable (True=usable)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowLocalChat": {
+      "name": "Allow local chat",
+      "description": "Whether the local chat is usable (True=usable)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowSquadChat": {
+      "name": "Allow squad chat",
+      "description": "Whether the Squad Chat is usable (True=usable)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowAdminChat": {
+      "name": "Allow admin chat",
+      "description": "Whether the admin chat is usable (True=usable)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "RustyLocksLogging": {
+      "name": "Rusty locks logging",
+      "description": "Enable log for rusty locks (10 second locks in the world) (True=log enabled)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "HideKillNotification": {
+      "name": "Hide kill notification",
+      "description": "Whether a notification is shown to players who kill each other (True=Hide notification)",
+      "valueDescription": {
+        "true": "Drabsnotifikationer skjules.",
+        "false": "Drabsnotifikationer vises."
+      },
+      "obsolete": false
+    },
+    "DisableTimedGifts": {
+      "name": "Disable timed gifts",
+      "description": "Whether time-based gifts should be deactivated (e.g. gifts at Christmas) (True=deactivated)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "UseMapBaseBuildingRestriction": {
+      "name": "Use map base building restriction",
+      "description": "Restricts base building in certain map areas (e.g. near POIs). Must be enabled (True) for UseBuildingProximityRestrictions to take effect.",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "DisableBaseBuilding": {
+      "name": "Disable base building",
+      "description": "Whether base building should be completely banned (True=banned)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Basebyggeri er tilladt."
+      },
+      "obsolete": false
+    },
+    "VotingDuration": {
+      "name": "Voting duration",
+      "description": "Duration for a vote",
+      "valueDescription": "Minimum: 30 seconds. Maximum: 600 seconds.",
+      "obsolete": false
+    },
+    "PlayerMinimalVotingInterest": {
+      "name": "Player minimal voting interest",
+      "description": "What percentage of online players must vote for a vote to be valid (0.5=50%)",
+      "valueDescription": "Expressed as the proportion/percentage of players who must vote. No minimum or maximum is specified in the displayed description.",
+      "obsolete": false
+    },
+    "PlayerPositiveVotePercentage": {
+      "name": "Player positive vote percentage",
+      "description": "What proportion of votes must be yes for a referendum to be accepted (0.5=50%)",
+      "valueDescription": "Expressed as the proportion/percentage of votes. No minimum or maximum is specified in the displayed description.",
+      "obsolete": false
+    },
+    "MasterServerUpdateSendInterval": {
+      "name": "Master server update send interval",
+      "description": "Probably the update interval to the master server (server browser) for information like number of players etc. (no reliable explanation)",
+      "valueDescription": "Default decimal value from the default INI file.",
+      "obsolete": false
+    },
+    "MasterServerIsLocalTest": {
+      "name": "Use local proxy server",
+      "description": "Probably to hide own server in the server browser for others (no effect when testing)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "PartialWipe": {
+      "name": "Partial wipe",
+      "description": "When the server starts, a partial wipe is performed (world progress but not character development) (True=perform wipe) (Will then automatically be reset to False)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "GoldWipe": {
+      "name": "Gold wipe",
+      "description": "When the server starts, all players' gold is deleted (True=perform wipe) (Will then automatically be reset to False)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "FullWipe": {
+      "name": "Full wipe",
+      "description": "Perform a full wipe at server startup (True=Perform wipe) (Will then automatically be reset to False)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "ItemVirtualizationRelevancyUpdatePeriod": {
+      "name": "Item virtualization relevancy update period",
+      "description": "According to the developer, this should not be changed",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "ItemVirtualizationEventProcessingTimeBudget": {
+      "name": "Item virtualization event processing time budget",
+      "description": "According to the developer, this should not be changed",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "ItemVirtualizationVisitorDistanceTravelledForUpdate": {
+      "name": "Item virtualization visitor distance travelled for update",
+      "description": "According to the developer, this should not be changed",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "ItemVirtualizationVisitorBounds": {
+      "name": "Item virtualization visitor bounds",
+      "description": "According to the developer, this should not be changed",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "VirtualizedItemBounds": {
+      "name": "Virtualized item bounds",
+      "description": "According to the developer, this should not be changed",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "FameGainMultiplier": {
+      "name": "Fame gain multiplier",
+      "description": "Multiplier for earning fame points (>1=more fame, between 0 and 1 for less fame)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "FamePointPenaltyOnDeath": {
+      "name": "Fame point penalty on death",
+      "description": "What percentage of fame points a player loses upon death (excluding PvP) (0.1=10% of his fame points)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "FamePointPenaltyOnKilled": {
+      "name": "Fame point penalty on killed",
+      "description": "What percentage of fame points a player loses when killed by another player (0.5=50% of his fame points)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "FamePointRewardOnKill": {
+      "name": "Fame point reward on kill",
+      "description": "What percentage of the killed player's fame points a player receives (0.25=25% of the killed player's fame points)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "LogSuicides": {
+      "name": "Log self-kills",
+      "description": "Whether a log of suicides should be created (True=Create log)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "EnableSpawnOnGround": {
+      "name": "Enable spawn on ground",
+      "description": "Whether the parachute jump should be skipped and players spawn on the ground (True=Spawn on the ground)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "DeleteInactiveUsers": {
+      "name": "Delete inactive players",
+      "description": "Whether inactive players should be automatically deleted after the following time at server start (True=Inactive players are deleted)",
+      "valueDescription": {
+        "true": "Inaktive players slettes at serverstart.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "DaysSinceLastLoginToBecomeInactive": {
+      "name": "Days since last login to become inactive",
+      "description": "Days after which a player is considered inactive",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "DeleteBannedUsers": {
+      "name": "Delete banned players",
+      "description": "Whether banned players should be deleted at server start (True=banned players are deleted)",
+      "valueDescription": {
+        "true": "Bannlyste players slettes at serverstart.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "MaximumTimeForChestsInForbiddenZones": {
+      "name": "Maximum time for chests in forbidden zones",
+      "description": "Time chests are allowed to exist in forbidden zones (e.g. merchants) (despawn is applied if no player is nearby)",
+      "valueDescription": "Minimum: 00:00:00. Maximum: 2400:00:00.",
+      "obsolete": false
+    },
+    "LogChestOwnership": {
+      "name": "Log chest ownership",
+      "description": "Whether a log of chest owners should be kept (True=log is created)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "ServerSettingsVersion": {
+      "name": "Server Settings Version",
+      "description": "Version of ServerSettings.ini (do not change)",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "MaxPingCheckEnabled": {
+      "name": "Enable max ping checks",
+      "description": "Max Ping Value will be respected only if this is True",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "DisableExamineGhost": {
+      "name": "Disable examine ghost",
+      "description": "Whether a ghost will surprise you when searching item containers (False=Ghost can surprise)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "PlaySafeIdProtection": {
+      "name": "Playsafe ID protection",
+      "description": "Allows only players who have verified their identity, linked their account, and are not currently banned on PlaySafe ID to join the server",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "DeleteDuplicateChestsOnServerStartup": {
+      "name": "Delete duplicated chests on startup",
+      "description": "If set to true, it will delete duplicated chests on the server start",
+      "valueDescription": {
+        "true": "Duplikerede kister slettes at serverstart.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "UseBuildingProximityRestrictions": {
+      "name": "Use building proximity restrictions",
+      "description": "Enables proximity restrictions for base building, preventing structures from being placed too close to each other or to restricted areas. Requires UseMapBaseBuildingRestriction to be True.",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "MaxNumberOfConsecutiveHighPingReadings": {
+      "name": "Max number of consecutive high ping readings",
+      "description": "Number of consecutive high ping readings required before a player is kicked from the server",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "MaxAllowedBirds": {
+      "name": "Max allowed birds",
+      "description": "Still disabled and without effect",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "MaxAllowedCharacters": {
+      "name": "Max allowed characters",
+      "description": "Maximum allowed characters (players, NPCs, mechs, animals, puppets) in the game world (-1 means default value, in this case 128) (HTZ excluded)",
+      "valueDescription": "Default: 180. Minimum: 0. Maximum: 1024.",
+      "obsolete": false
+    },
+    "MaxAllowedPuppets": {
+      "name": "Max allowed puppets",
+      "description": "Maximum number of zombies that can exist at the same time",
+      "valueDescription": "Default: Unlimited. Minimum: 0. Maximum: 1024.",
+      "obsolete": false
+    },
+    "MaxAllowedAnimals": {
+      "name": "Max allowed animals",
+      "description": "Description of the setting Max allowed animals.",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": true
+    },
+    "MaxAllowedNPCs": {
+      "name": "Max allowed armed NPCS",
+      "description": "Maximum number of NPCs that can exist simultaneously (Armed NPCs)",
+      "valueDescription": "Default: 64. Minimum: 0. Maximum: 512.",
+      "obsolete": false
+    },
+    "EncounterBaseCharacterAmountMultiplier": {
+      "name": "Encounter base character amount multiplier",
+      "description": "Multiplies the base character count in an encounter with the standard number per zone (LTZ:1-2, MTZ:2-3, HTZ:4-5) Example: Multiplier 3 for MTZ: between 3*2 and 3*3 puppets",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterExtraCharacterPerPlayerMultiplier": {
+      "name": "Encounter extra character per player multiplier",
+      "description": "Increases base character count in an encounter according to the formula: Standard number + (number of players - 1) * Extra number per player * Multiplier",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterExtraCharacterPlayerCapMultiplier": {
+      "name": "Encounter extra character player cap multiplier",
+      "description": "From which number of players the characters are no longer increased in an encounter (e.g.: Set this to 3 = From 3 players on the numbers of puppets in an encounter will remain the same)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterCharacterRespawnTimeMultiplier": {
+      "name": "Encounter character respawn time multiplier",
+      "description": "Time between respawns according to the formula base value * multiplier (HTZ - From 0 to 0.5sec/MTZ - From 60 to 120sec/LTZ - From 60 to 120sec)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterCharacterRespawnBatchSizeMultiplier": {
+      "name": "Encounter character respawn batch size multiplier",
+      "description": "Multiplier for the size of respawn waves in an encounter according to the formula base value * multiplier (HTZ - 0 / MTZ - From 1 to 2 entities per wave / LTZ - From 1 to 2 entities per wave)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterCharacterAggressiveSpawnChanceOverride": {
+      "name": "Encounter character aggressive spawn chance override",
+      "description": "Percentage of characters that already spawn aggressively and attack the player directly (50=half of the zombies spawn aggressively)",
+      "valueDescription": "Default: 0. Minimum: 0. Maximum: 100. The value is expressed as a percentage chance.",
+      "obsolete": false
+    },
+    "EncounterCharacterAINoiseResponseRadiusMultiplier": {
+      "name": "Encounter character AI noise response radius multiplier",
+      "description": "Distance multiplier for puppets that hear the alarm like a zombie scream from other puppets according to the formula base value*multiplier (HTZ - 20m / MTZ-20m/LTZ-30m)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterHordeGroupBaseCharacterAmountMultiplier": {
+      "name": "Encounter horde group base character amount multiplier",
+      "description": "Multiplier for the size of a horde wave (base value unknown)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterHordeGroupExtraCharacterPerPlayerMultiplier": {
+      "name": "Encounter horde group extra characters per player multiplier",
+      "description": "Increases the number of characters in a horde wave according to the formula: Standard number + (number of players - 1) * Extra number per player * Multiplier",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterHordeGroupExtraCharacterPlayerCapMultiplier": {
+      "name": "Encounter horde group extra characters player cap multiplier",
+      "description": "From which number of players the characters of a horde wave are no longer increased (e.g.: Set this to 3 = From 3 players on the numbers of puppets in a horde wave will remain the same)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterHordeBaseCharacterAmountMultiplier": {
+      "name": "Encounter horde base character amount multiplier",
+      "description": "Multiplier for the total size of a horde (base value unknown)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterHordeExtraCharacterPerPlayerMultiplier": {
+      "name": "Encounter horde extra characters per player multiplier",
+      "description": "Increases total horde size according to formula: Standard number + (number of players - 1) * Extra number per player * Multiplier",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterHordeExtraCharacterPlayerCapMultiplier": {
+      "name": "Encounter horde extra characters player cap multiplier",
+      "description": "From which number of players the characters of a horde are no longer increased (e.g.: Set this to 3 = From 3 players on the total number of puppets in a horde will remain the same)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterHordeActivationChanceMultiplier": {
+      "name": "Encounter horde activation chance multiplier",
+      "description": "Multiplier for the chance that an action that makes noise triggers a horde",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterHordeNoiseCheckCooldownMultiplier": {
+      "name": "Encounter horde noise check cooldown multiplier",
+      "description": "Cooldown multiplier for how often checks are made after Horde trigger (higher values = rare checks after Horde trigger)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterHordeSpawnDistanceMultiplier": {
+      "name": "Encounter horde spawn distance multiplier",
+      "description": "Multiplier for the distance at which puppets spawn around the player (name is confusing and wrongly named)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterHordeGroupRefillTimeMultiplier": {
+      "name": "Encounter horde group refill time multiplier",
+      "description": "Multiplier for the refill time of a horde wave - no reliable explanation what this means",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterHordeShouldPlayActivationSound": {
+      "name": "Encounter horde should play activation sound",
+      "description": "Whether a sound should be played when a horde is triggered (True=sound is played)",
+      "valueDescription": {
+        "true": "Aktiveringslyden afspilles.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "EncounterHordePuppetHordeActivationScreamOverrideChance": {
+      "name": "Encounter horde puppet horde activation scream override chance",
+      "description": "Chance that a Puppet's scream activates a Horde (-1=default value of 20%)",
+      "valueDescription": "Default: 30. Minimum: 0. Maximum: 100. The value is expressed as a percentage chance.",
+      "obsolete": false
+    },
+    "EncounterCanRemoveLowPriorityCharacters": {
+      "name": "Can remove low priority characters",
+      "description": "Removes inactive puppets further away from the player to spawn new ones when spawn limit is reached (True=inactive puppets are removed)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "EncounterCanClampCharacterNumWhenOutOfResources": {
+      "name": "Can clamp character num when out of resources",
+      "description": "Can set the puppet count of an encounter to the minimum value if the spawn limit has been reached (True=number can be reduced if the limit has been reached)",
+      "valueDescription": {
+        "true": "See the setting description for details.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "EncounterGlobalZoneCooldownMultiplier": {
+      "name": "Encounter global zone cooldown multiplier",
+      "description": "Multiplier for the cooldown time after an encounter has ended before a new encounter can occur (higher values = longer time between encounters)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EncounterEnableSpawnPreventionAreaSpawnOnCharacterDeath": {
+      "name": "Encounter enable spawn prevention area spawn on character death",
+      "description": "Prevents characters from spawning near a killed player (True=prevented)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "EncounterNeverRespawnCharacters": {
+      "name": "Encounter never respawn characters",
+      "description": "Whether characters should only spawn at the beginning of an encounter and not respawn (True=no respawn)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "PuppetWorldEncounterSpawnWeightMultiplier": {
+      "name": "Puppet world encounter spawn weight multiplier",
+      "description": "Multiplier for the spawn weight of puppets in an encounter",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "AnimalWorldEncounterSpawnWeightMultiplier": {
+      "name": "Animal world encounter spawn weight multiplier",
+      "description": "Description of the setting Animal world encounter spawn weight multiplier.",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": true
+    },
+    "NPCWorldEncounterSpawnWeightMultiplier": {
+      "name": "NPC world encounter spawn weight multiplier",
+      "description": "No description is available for this setting.",
+      "valueDescription": "The screenshot does not provide a description or additional value information.",
+      "obsolete": true
+    },
+    "DropshipWorldEncounterSpawnWeightMultiplier": {
+      "name": "Dropship world encounter spawn weight multiplier",
+      "description": "Multiplier for the spawn weight of dropships in an encounter",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EnableDropshipAbandonedBunkerEncounter": {
+      "name": "Enable dropship abandoned bunker encounter",
+      "description": "Whether dropships can spawn at abandoned bunkers (True=spawn possible)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "DropshipAbandonedBunkerEncounterTriggerChance": {
+      "name": "Dropship abandoned bunker encounter trigger chance",
+      "description": "Chance for a dropship spawn at Abandoned Bunker Alarms (percent chance, -1 is default and means 50%)",
+      "valueDescription": "Default: 50. Minimum: 0. Maximum: 100. The value is expressed as a percentage chance.",
+      "obsolete": false
+    },
+    "BaseBuildingEncounterTriggerChance": {
+      "name": "Base building encounter trigger chance",
+      "description": "Chance for a dropship spawn during base building (percent chance, -1 is default and means 7.5%)",
+      "valueDescription": "Default: 7.5. Minimum: 0. Maximum: 100. The value is expressed as a percentage chance.",
+      "obsolete": false
+    },
+    "BaseBuildingEncounterTriggerTimeMultiplier": {
+      "name": "Base building encounter trigger time multiplier",
+      "description": "Multiplier of the time of player activity at the base before dropship encounter can happen (default value=900s player activity/ 1800s-2700s spawn after spawn fail/ 28800s-36000s cooldown after BB encounter)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EnableDropshipBaseBuildingEncounter": {
+      "name": "Enable dropship base building encounter",
+      "description": "Whether dropships can spawn during base building (True=spawn possible)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "SpawnEncountersInThreatZonesIgnoringBaseBuilding": {
+      "name": "Spawn encounters in threat zones ignoring base building",
+      "description": "Whether encounters are allowed to spawn in HTZ and MTZ zones if base building is allowed there (in LTZ, spawning is always prohibited if BB is allowed)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "EnableEncounterManagerLowPlayerCountMode": {
+      "name": "Enable encounter manager low player count mode",
+      "description": "Spawn behavior more in the direction of a pre-encounter manager (larger threat zones and more character spawns). WARNING: High server load, designed for single player! (Tested: Server RAM increased from 2GB to 9GB with 1 player)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "BaseBuildingEncounterMinNumElementsToStart": {
+      "name": "Base building encounter min num elements to start",
+      "description": "Total number of BB elements where a Dropship Encounter can start (-1=default value 100)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "BaseBuildingEncounterMinNumElementsToEnd": {
+      "name": "Base building encounter min num elements to end",
+      "description": "Total number of BB elements at which the Dropship Encounter ends (-1=default value 50)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "BaseBuildingEncounterDamagePercentageIncreasePerSquadMember": {
+      "name": "Base building encounter damage percentage increase per squad member",
+      "description": "Increases the damage to BaseBuilding elements in a Dropship Encounter by this percentage per squad member (except the first) (50=Dropship does 50% more damage to BB elements)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "BaseBuildingEncounterTimeToFullMinNumToEnd": {
+      "name": "Base building encounter time to full min num to end (days)",
+      "description": "Time in days after which a BB Encounter finally ends when the minimum number of BB elements is reached (default -1 = 3 days)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "BaseBuildingEncounterMaximumMinToEndReduction": {
+      "name": "Base building encounter maximum min to end reduction",
+      "description": "Reduction of the minimum number of BB elements that must be destroyed at the beginning of a BB encounter (default = 0, so no reduction)",
+      "valueDescription": "Default: 0. Minimum: 0. Maximum: 1000.",
+      "obsolete": false
+    },
+    "MaxAllowedDrones": {
+      "name": "Max allowed drones",
+      "description": "Maximum permitted drones in the world",
+      "valueDescription": "The screenshot does not specify a default value or allowed range.",
+      "obsolete": false
+    },
+    "DisableSentrySpawning": {
+      "name": "Disable sentry spawning",
+      "description": "Whether Mech spawning should be disabled (True=no Mechs)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Spawning af sentries er tilladt."
+      },
+      "obsolete": false
+    },
+    "EnableSentryRespawning": {
+      "name": "Enable POI sentry respawning",
+      "description": "Whether mechs can respawn at POIs through dropship drops, but does not affect general respawning of mechs (True=respawn possible)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "DisableSuicidePuppetSpawning": {
+      "name": "Disable suicide puppet spawning",
+      "description": "Whether explosive puppets should be deactivated (True=no explosive puppets)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Spawning af suicide puppets er tilladt."
+      },
+      "obsolete": false
+    },
+    "AbandonedBunkerCommotionThreshold": {
+      "name": "Abandoned bunker commotion threshold",
+      "description": "Basic threshold for noise generated in the bunker, above which the bunker reacts (noises such as shaft rattling, etc.)",
+      "valueDescription": "Default: 4. Minimum: 0. Maximum: 1000.",
+      "obsolete": false
+    },
+    "AbandonedBunkerCommotionThresholdPerPlayerExtra": {
+      "name": "Abandoned bunker commotion per player extra threshold",
+      "description": "Additional threshold at which the bunker reacts, for noise generated per player in the bunker (except the first) (Base Threshold + Extra Threshold)",
+      "valueDescription": "Default: 0.75. Minimum: 0. Maximum: 1000.",
+      "obsolete": false
+    },
+    "AbandonedBunkerEnemyActivationThreshold": {
+      "name": "Abandoned bunker enemy activation threshold",
+      "description": "Base threshold for generated noise in the bunker, from which Razors spawn from the shafts",
+      "valueDescription": "Default: 5.5. Minimum: 0. Maximum: 1000.",
+      "obsolete": false
+    },
+    "AbandonedBunkerEnemyActivationThresholdPerPlayerExtra": {
+      "name": "Abandoned bunker enemy activation per player extra threshold",
+      "description": "Additional threshold at which Razors spawn for noise generated per player in the bunker (except the first one) (Base Threshold + Extra Threshold)",
+      "valueDescription": "Default: 1. Minimum: 0. Maximum: 1000.",
+      "obsolete": false
+    },
+    "AbandonedBunkerResetArmoryLockersOnActivationOnly": {
+      "name": "Reset armory lockers only on abandoned bunker activation",
+      "description": "Armory rooms in abandoned bunkers are only reset when activated (naturally or by keycard) when this is True",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "PuppetsCanOpenDoors": {
+      "name": "Puppets can open doors",
+      "description": "Whether zombies can open doors (True=Puppets can open doors)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "PuppetsCanVaultWindows": {
+      "name": "Puppets can vault windows",
+      "description": "Whether zombies can jump through windows (True=Puppets can jump through windows)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "PuppetHealthMultiplier": {
+      "name": "Puppet health multiplier",
+      "description": "Puppet health multiplier (higher values = more health)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "DropshipHealthMultiplier": {
+      "name": "Dropship health multiplier",
+      "description": "Dropship health multiplier (higher values = more health)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SentryHealthMultiplier": {
+      "name": "Sentry health multiplier",
+      "description": "Mech Health Multiplier (Higher values = more health)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "BaseBuildingAttackerSentryHealthMultiplier": {
+      "name": "Base building attacker sentry health multiplier",
+      "description": "Multiplier for Mech health of the Mech that can be dropped from a dropship during base building (Higher values = more health)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "ArmedNPCDifficultyLevel": {
+      "name": "Armed NPC difficulty level",
+      "description": "Difficulty of the NPCS (affects accuracy and attack interval) (1=easy, 2=medium, 3=hard)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "ProbabilityForArmedNPCToDropItemFromHandsWhenSearched": {
+      "name": "Probability for armed NPC to drop item from hands when searched",
+      "description": "Chance that an NPC drops the weapon in their hand (0.4=40% chance for drop)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "StartTimeOfDay": {
+      "name": "Start time of day",
+      "description": "Time of day (ingame) the server starts after a wipe",
+      "valueDescription": "Format: HH:MM:SS. Minimum: 00:00:00. Maximum: 23:59:59.",
+      "obsolete": false
+    },
+    "TimeOfDaySpeed": {
+      "name": "Time of day speed",
+      "description": "Day length (default value=6 real-time hours) (Higher values=shorter days)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "NighttimeDarkness": {
+      "name": "Nighttime darkness",
+      "description": "Darkness of the night (Lower values = brighter night)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SunriseTime": {
+      "name": "Sunrise time",
+      "description": "Sunrise time",
+      "valueDescription": "Format: HH:MM:SS. Minimum: 00:00:00. Maximum: 23:59:59.",
+      "obsolete": false
+    },
+    "SunsetTime": {
+      "name": "Sunset time",
+      "description": "Sunset time",
+      "valueDescription": "Format: HH:MM:SS. Minimum: 00:00:00. Maximum: 23:59:59.",
+      "obsolete": false
+    },
+    "ShouldDestroyEntitiesOutsideMapLimitsOnRestart": {
+      "name": "Destroy objects outside map limits on restart",
+      "description": "Whether objects outside the map boundaries should be destroyed on server restart (True=objects are destroyed)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "EnableLockedLootContainers": {
+      "name": "Enable locked loot containers",
+      "description": "Whether the lockers in the world should be locked or open (True= lockers are locked)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "CustomMapEnabled": {
+      "name": "Custom map enabled",
+      "description": "Whether a custom map limit (only part of the map playable) should be applied (True=map limit applied)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "CustomMapCenterXCoordinate": {
+      "name": "Custom map center X coordinate",
+      "description": "Center of your own map area X-coordinate",
+      "valueDescription": "Minimum: -922896. Maximum: 637685.",
+      "obsolete": false
+    },
+    "CustomMapCenterYCoordinate": {
+      "name": "Custom map center y coordinate",
+      "description": "Center of your own map area Y-coordinate",
+      "valueDescription": "Minimum: -922896. Maximum: 619200.",
+      "obsolete": false
+    },
+    "CustomMapWidth": {
+      "name": "Custom map width",
+      "description": "Width of your map in kilometers",
+      "valueDescription": "Default decimal value from the default INI file.",
+      "obsolete": false
+    },
+    "CustomMapHeight": {
+      "name": "Custom map height",
+      "description": "Height of your map in kilometers",
+      "valueDescription": "Default decimal value from the default INI file.",
+      "obsolete": false
+    },
+    "DoorLockability.Garage": {
+      "name": "Garage door lockability",
+      "description": "Whether garage doors can be locked with locks (False=cannot be locked)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "CargoDropCooldownMinimum": {
+      "name": "Cargo drop cooldown minimum",
+      "description": "Minimum time in minutes that must pass before a new Cargo Drop can spawn",
+      "valueDescription": "Minimum: 1 minut. Maximum: 720 minutes.",
+      "obsolete": false
+    },
+    "CargoDropCooldownMaximum": {
+      "name": "Cargo drop cooldown maximum",
+      "description": "Maximum time in minutes that can pass until a new Cargo Drop can spawn",
+      "valueDescription": "Minimum: 1 minut. Maximum: 720 minutes.",
+      "obsolete": false
+    },
+    "CargoDropFallDelay": {
+      "name": "Cargo drop fall delay",
+      "description": "Time in seconds until a CargoDrop starts falling after the announcement",
+      "valueDescription": "Minimum: 1 sekund. Maximum: 600 seconds.",
+      "obsolete": false
+    },
+    "CargoDropFallDuration": {
+      "name": "Cargo drop fall duration",
+      "description": "Time in seconds that a CargoDrop takes to fall to the ground",
+      "valueDescription": "Minimum: 1 sekund. Maximum: 600 seconds.",
+      "obsolete": false
+    },
+    "CargoDropSelfdestructTime": {
+      "name": "Cargo drop self-destruct time",
+      "description": "Time in seconds until a CargoDrop explodes after spawning",
+      "valueDescription": "Minimum: 1 sekund. Maximum: 3600 seconds.",
+      "obsolete": false
+    },
+    "CargoDropZombieEncounterWeightMultiplier": {
+      "name": "Cargo drop zombie encounter weight multiplier",
+      "description": "Multiplier for the chance of encountering zombies during a CargoDrop (base value of 1=Zombies 90% and Dropship 10%)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "CargoDropDropshipEncounterWeightMultiplier": {
+      "name": "Cargo drop dropship encounter weight multiplier",
+      "description": "Multiplier for the chance of encountering a dropship during a cargo drop (base value of 1=Zombies 90% and Dropship 10%)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "MaxAllowedHunts": {
+      "name": "Max allowed hunts",
+      "description": "No description is available for this setting.",
+      "valueDescription": "The screenshot does not provide a description, default value, or allowed range.",
+      "obsolete": true
+    },
+    "HuntTriggerChanceOverride_ContinentalForest": {
+      "name": "Hunt trigger chance override continental forest",
+      "description": "No description is available for this setting.",
+      "valueDescription": "The screenshot does not provide a description, default value, or allowed range.",
+      "obsolete": true
+    },
+    "HuntTriggerChanceOverride_ContinentalMeadow": {
+      "name": "Hunt trigger chance override continental meadow",
+      "description": "No description is available for this setting.",
+      "valueDescription": "The screenshot does not provide a description, default value, or allowed range.",
+      "obsolete": true
+    },
+    "HuntTriggerChanceOverride_Mediterranean": {
+      "name": "Hunt trigger chance override mediterranean",
+      "description": "No description is available for this setting.",
+      "valueDescription": "The screenshot does not provide a description, default value, or allowed range.",
+      "obsolete": true
+    },
+    "HuntTriggerChanceOverride_Mountain": {
+      "name": "Hunt trigger chance override mountain",
+      "description": "No description is available for this setting.",
+      "valueDescription": "The screenshot does not provide a description, default value, or allowed range.",
+      "obsolete": true
+    },
+    "HuntTriggerChanceOverride_Urban": {
+      "name": "Hunt trigger chance override urban",
+      "description": "No description is available for this setting.",
+      "valueDescription": "The screenshot does not provide a description, default value, or allowed range.",
+      "obsolete": true
+    },
+    "HuntTriggerChanceOverride_Village": {
+      "name": "Hunt trigger chance override village",
+      "description": "No description is available for this setting.",
+      "valueDescription": "The screenshot does not provide a description, default value, or allowed range.",
+      "obsolete": true
+    },
+    "HuntFailureTime": {
+      "name": "Hunt failure time",
+      "description": "No description is available for this setting.",
+      "valueDescription": "The screenshot does not provide a description, default value, or allowed range.",
+      "obsolete": true
+    },
+    "HuntFailureDistance": {
+      "name": "Hunt failure distance",
+      "description": "No description is available for this setting.",
+      "valueDescription": "The screenshot does not provide a description, default value, or allowed range.",
+      "obsolete": true
+    },
+    "BearMaxHealthMultiplier": {
+      "name": "Bear max health multiplier",
+      "description": "Bear maximum health multiplier (higher value = more health)",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred.",
+      "obsolete": false
+    },
+    "BoarMaxHealthMultiplier": {
+      "name": "Boar max health multiplier",
+      "description": "Wild boar maximum health multiplier (higher value = more health)",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred.",
+      "obsolete": false
+    },
+    "ChickenMaxHealthMultiplier": {
+      "name": "Chicken max health multiplier",
+      "description": "Multiplier for the maximum health of chickens (higher value = more health)",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred.",
+      "obsolete": false
+    },
+    "DeerMaxHealthMultiplier": {
+      "name": "Deer max health multiplier",
+      "description": "Deer maximum health multiplier (higher value = more health)",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred.",
+      "obsolete": false
+    },
+    "DonkeyMaxHealthMultiplier": {
+      "name": "Donkey max health multiplier",
+      "description": "Donkey maximum health multiplier (higher value = more health)",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred.",
+      "obsolete": false
+    },
+    "GoatMaxHealthMultiplier": {
+      "name": "Goat max health multiplier",
+      "description": "Goat maximum health multiplier (higher value = more health)",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred.",
+      "obsolete": false
+    },
+    "HorseMaxHealthMultiplier": {
+      "name": "Horse max health multiplier",
+      "description": "Multiplier for maximum horse health (higher value = more health)",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred.",
+      "obsolete": false
+    },
+    "RabbitMaxHealthMultiplier": {
+      "name": "Rabbit max health multiplier",
+      "description": "Rabbit maximum health multiplier (higher value = more health)",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred.",
+      "obsolete": false
+    },
+    "WolfMaxHealthMultiplier": {
+      "name": "Wolf max health multiplier",
+      "description": "Multiplier for the maximum health of wolves (higher value = more health)",
+      "valueDescription": "1.0 = standardhelbred; under 1.0 = mindre helbred; over 1.0 = mere helbred.",
+      "obsolete": false
+    },
+    "MaxAllowedKillboxKeycards": {
+      "name": "Max allowed killbox keycards",
+      "description": "Maximum number of keycards that can be found in total (police stations + radiation zone)",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "MaxAllowedKillboxKeycards_PoliceStation": {
+      "name": "Max allowed killbox keycard - police",
+      "description": "Maximum number of keycards that can be found in police stations",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "MaxAllowedKillboxKeycards_RadiationZone": {
+      "name": "Max allowed killbox keycards - radiation",
+      "description": "Maximum number of keycards that can be found in the Radiation Zone",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "AbandonedBunkerMaxSimultaneouslyActive": {
+      "name": "Abandoned bunker active number",
+      "description": "Maximum number of abandoned bunkers that can be active at the same time",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "AbandonedBunkerActiveDurationHours": {
+      "name": "Abandoned bunker active duration",
+      "description": "Duration in hours that abandoned bunkers remain active after natural activation",
+      "valueDescription": "Default decimal value from the default INI file.",
+      "obsolete": false
+    },
+    "AbandonedBunkerKeyCardActiveDurationHours": {
+      "name": "Abandoned bunker key card activation duration",
+      "description": "Duration in hours that abandoned bunkers remain active after activation by keycard",
+      "valueDescription": "Default decimal value from the default INI file.",
+      "obsolete": false
+    },
+    "SecretBunkerKeyCardActiveDurationHours": {
+      "name": "Secret bunker key card activation duration",
+      "description": "Duration in hours that secret bunkers remain active after activation by keycard",
+      "valueDescription": "Default decimal value from the default INI file.",
+      "obsolete": false
+    },
+    "PuppetCullDistanceOverride": {
+      "name": "Puppet cull distance override",
+      "description": "Specifies the maximum distance in meters at which puppets are rendered to connected clients",
+      "valueDescription": "Default: 250 meters. Minimum: 0 meters. Maximum: 1000 meters.",
+      "obsolete": false
+    },
+    "EncounterCharacterSpawnDistanceMinOverrideLTZ": {
+      "name": "Encounter character spawn distance min override LTZ",
+      "description": "Determines the minimal character spawn distance from players; this applies to all LTZ encounters",
+      "valueDescription": "Default: 50. Minimum: 0. Maximum: 1000.",
+      "obsolete": false
+    },
+    "EncounterCharacterSpawnDistanceMaxOverrideLTZ": {
+      "name": "Encounter character spawn distance max override LTZ",
+      "description": "Determines maximum character spawn distance from players; this applies to all LTZ encounters",
+      "valueDescription": "Default: 70. Minimum: 0. Maximum: 1100.",
+      "obsolete": false
+    },
+    "EncounterCharacterSpawnDistanceMinOverrideLargePOI": {
+      "name": "Encounter character spawn distance min override large POI",
+      "description": "Determines the minimal character spawn distance from players; this applies to all large POI encounters",
+      "valueDescription": "Default distances: 50 m at Samobor city, Nuclear power plant, Abandoned city, Airports and Hospitals; 40 m at Large settlements. Minimum: 0 m. Maximum: 200 m.",
+      "obsolete": false
+    },
+    "EncounterCharacterSpawnDistanceMaxOverrideLargePOI": {
+      "name": "Encounter character spawn distance max override large POI",
+      "description": "Determines maximum character spawn distance from players; this applies to all large POI encounters",
+      "valueDescription": "Default distances: 50 m at Samobor city, Nuclear power plant, Abandoned city, Airports and Hospitals; 40 m at Large settlements. Minimum: 0 m. Maximum: 220 m.",
+      "obsolete": false
+    },
+    "EncounterCharacterRespawnDistanceMinOverrideLTZ": {
+      "name": "Encounter character respawn distance min override LTZ",
+      "description": "Determines the minimal character respawn distance from players; this applies for all LTZ encounters",
+      "valueDescription": "Default: 50. Minimum: 0. Maximum: 1000.",
+      "obsolete": false
+    },
+    "EncounterCharacterRespawnDistanceMaxOverrideLTZ": {
+      "name": "Encounter character respawn distance max override LTZ",
+      "description": "Determines the maximum character respawn distance from players; this applies to all LTZ encounters",
+      "valueDescription": "Default: 70. Minimum: 0. Maximum: 1100.",
+      "obsolete": false
+    },
+    "EncounterCharacterRespawnDistanceMinOverrideLargePOI": {
+      "name": "Encounter character respawn distance min override large POI",
+      "description": "Determines the minimal character respawn distance from players; this applies to all large POI encounters",
+      "valueDescription": "Default distances: 50 m at Samobor city, Nuclear power plant, Abandoned city, Airports and Hospitals; 40 m at Large settlements. Minimum: 0 m. Maximum: 200 m.",
+      "obsolete": false
+    },
+    "EncounterCharacterRespawnDistanceMaxOverrideLargePOI": {
+      "name": "Encounter Character Respawn Distance Max Override Large P O I",
+      "description": "Determines maximum character respawn distance from players; this applies for all large POI encounters",
+      "valueDescription": "Default distances: 50 m at Samobor city, Nuclear power plant, Abandoned city, Airports and Hospitals; 40 m at Large settlements. Minimum: 0 m. Maximum: 220 m.",
+      "obsolete": false
+    },
+    "EncounterLTZRadiusMultiplier": {
+      "name": "Encounter L T Z Radius Multiplier",
+      "description": "Multiplies the effective size of LTZ encounters; by changing this, you can change the size of the area the encounter covers, giving you more area/distance to keep the characters owned by the encounter spawned",
+      "valueDescription": "Default value from the default INI: 1.0.",
+      "obsolete": false
+    },
+    "EncounterMTZRadiusMultiplier": {
+      "name": "Encounter M T Z Radius Multiplier",
+      "description": "Multiplies the effective size of MTZ encounters; by changing this, you can change the size of the area the encounter covers, giving you more area/distance to keep the characters owned by the encounter spawned",
+      "valueDescription": "Default value from the default INI: 1.0.",
+      "obsolete": false
+    },
+    "EncounterVirtualizedTimeOverride": {
+      "name": "Encounter Virtualized Time Override",
+      "description": "Overrides the time an encounter spends in a virtualized state before being destroyed",
+      "valueDescription": "The following values: LTZ: 10 minutes; MTZ: 5–10 minutes (varies by zone); HTZ: 10–20 minutes (varies by zone); Bunkers: 30 minutes. The default INI value is -1.0.",
+      "obsolete": false
+    },
+    "EncounterZoneActivationDistanceMultiplier": {
+      "name": "Encounter Zone Activation Distance Multiplier",
+      "description": "Controls the distance from the edges of encounter zones (cities, POIs, ...) where encounters start being triggered",
+      "valueDescription": "Default value from the default INI: 1.0.",
+      "obsolete": false
+    },
+    "PuppetRunningSpeedMultiplier": {
+      "name": "Puppet Running Speed Multiplier",
+      "description": "Is used to set puppets running speed (values >1 = faster, values <1 = slower)",
+      "valueDescription": "Default value from the default INI: 1.0.",
+      "obsolete": false
+    },
+    "PuppetLimpingEnabled": {
+      "name": "Puppet Limping Enabled",
+      "description": "Description of the setting Puppet Limping Enabled.",
+      "valueDescription": {
+        "true": "Enabled (True).",
+        "false": "Disabled (False)."
+      },
+      "obsolete": true
+    },
+    "ArmedNPCHealthMultiplier": {
+      "name": "Armed N P C Health Multiplier",
+      "description": "Armed NPC max health multiplier (higher values = more health)",
+      "valueDescription": "Default value from the default INI: 1.0.",
+      "obsolete": false
+    },
+    "ArmedNPCDamageMultiplier": {
+      "name": "Armed N P C Damage Multiplier",
+      "description": "Armed NPC max damage multiplier (higher values = NPCs deal more damage)",
+      "valueDescription": "Default value from the default INI: 1.0.",
+      "obsolete": false
+    },
+    "ArmedNPCSpreadMultiplier": {
+      "name": "Armed N P C Spread Multiplier",
+      "description": "Armed NPC max spread multiplier (bullet spread of firearms, higher values=more spread)",
+      "valueDescription": "Default decimal value from the default INI file.",
+      "obsolete": false
+    },
+    "ArmedNPCRunningSpeedMultiplier": {
+      "name": "Armed N P C Running Speed Multiplier",
+      "description": "Armed NPC running speed (values >1 = faster, values <1 = slower)",
+      "valueDescription": "Default decimal value from the default INI file.",
+      "obsolete": false
+    },
+    "ArmedNPCNetCullDistanceOverride": {
+      "name": "Armed N P C Net Cull Distance Override",
+      "description": "Armed NPC net cull distance in meters (rendering to connected clients)",
+      "valueDescription": "Default: 150 meters. Minimum: 0 meters. Maximum: 1000 meters.",
+      "obsolete": false
+    },
+    "MinimumDurabilityOfArmedNPCsDroppedItemFromHands": {
+      "name": "Minimum Durability Of Armed N P Cs Dropped Item From Hands",
+      "description": "Durability of an item dropped from hands by an armed NPC will be randomly picked from a minimum - maximum interval (cant be higher than max value)",
+      "valueDescription": "Default decimal value from the default INI file.",
+      "obsolete": false
+    },
+    "MaximumDurabilityOfArmedNPCsDroppedItemFromHands": {
+      "name": "Maximum Durability Of Armed N P Cs Dropped Item From Hands",
+      "description": "Durability of an item dropped from hands by an armed NPC will be randomly picked from a minimum - maximum interval",
+      "valueDescription": "Default decimal value from the default INI file.",
+      "obsolete": false
+    },
+    "ArmedNPCLimpingEnabled": {
+      "name": "Armed N P C Limping Enabled",
+      "description": "Description of the setting Armed N P C Limping Enabled.",
+      "valueDescription": {
+        "true": "Enabled (True).",
+        "false": "Disabled (False)."
+      },
+      "obsolete": true
+    },
+    "AnimalNetCullDistanceOverride": {
+      "name": "Animal Net Cull Distance Override",
+      "description": "Sets animal net cull distance override in meters (rendering to connected clients)",
+      "valueDescription": "Default: 300 meters. Minimum: 0 meters. Maximum: 1000 meters.",
+      "obsolete": false
+    },
+    "EncounterHTZRadiusMultiplier": {
+      "name": "Encounter H T Z Radius Multiplier",
+      "description": "Encounter radius multiplier (applied to ALL newly spawned encoutners in high thread zones)",
+      "valueDescription": "Default decimal value from the default INI file.",
+      "obsolete": false
+    },
+    "EnableFog": {
+      "name": "Enable Fog",
+      "description": "Renders various fogs on the island if this is True",
+      "valueDescription": {
+        "true": "Enabled (True).",
+        "false": "Disabled (False)."
+      },
+      "obsolete": false
+    },
+    "AbandonedBunkerBCUTerminalCooldown": {
+      "name": "Abandoned Bunker B C U Terminal Cooldown",
+      "description": "Modify the cooldown (in HH : MM : SS) of BCU terminals in abandoned bunkers",
+      "valueDescription": "Tidsformat: HH:MM:SS. Minimum: 00:00:01. Maximum: 2400:00:00.",
+      "obsolete": false
+    },
+    "DisableLootPuppetSpawning": {
+      "name": "Disable Loot Puppet Spawning",
+      "description": "Disables loot puppet spawning when set to True",
+      "valueDescription": {
+        "true": "Enabled (True).",
+        "false": "Disabled (False)."
+      },
+      "obsolete": false
+    },
+    "EnableLootPuppetHorde": {
+      "name": "Enable Loot Puppet Horde",
+      "description": "Enables the horde that spawns when a loot puppet dies when set to True",
+      "valueDescription": {
+        "true": "Enabled (True).",
+        "false": "Disabled (False)."
+      },
+      "obsolete": false
+    },
+    "PuppetLimpingHealthThreshold": {
+      "name": "Puppet Limping Health Threshold",
+      "description": "Health threshold at which puppets start limping. Values: -1 or 0 = disables limping, 0.2 = limps below 20% health (default behavior), 0.7 = limps below 70% health, 1 = always limping. Replaces PuppetLimpingEnabled.",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "ArmedNPCLimpingHealthThreshold": {
+      "name": "Armed N P C Limping Health Threshold",
+      "description": "Health threshold at which armed NPCs start limping. Set to -1 to disable limping (replaces ArmedNPCLimpingEnabled)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "RadiationEnabled": {
+      "name": "Radiation Enabled",
+      "description": "Enables or disables the radiation mechanic on the server.",
+      "valueDescription": {
+        "true": "Enabled (True).",
+        "false": "Disabled (False)."
+      },
+      "obsolete": false
+    },
+    "AreAnimalsAllowedInWorld": {
+      "name": "Are Animals Allowed In World",
+      "description": "Enables or disables animal spawning in the world.",
+      "valueDescription": {
+        "true": "Enabled (True).",
+        "false": "Disabled (False)."
+      },
+      "obsolete": false
+    },
+    "AnimalGlobalDensityMultiplier": {
+      "name": "Animal Global Density Multiplier",
+      "description": "Global multiplier for animal population density across the map.",
+      "valueDescription": "Default: 0.5. Minimum: 0. Maximum: 25.",
+      "obsolete": false
+    },
+    "MaxNonVirtualAnimalsInWorld": {
+      "name": "Max Non Virtual Animals In World",
+      "description": "Maximum number of non-virtualized (physically active) animals present in the world at the same time.",
+      "valueDescription": "Default: 500. Minimum: 0. Maximum: 2500.",
+      "obsolete": false
+    },
+    "BearPrevalenceMultiplier": {
+      "name": "Bear Prevalence Multiplier",
+      "description": "Multiplier for bear spawn prevalence relative to other animals.",
+      "valueDescription": "Default: 1. Minimum: 0. Maximum: 100.",
+      "obsolete": false
+    },
+    "BoarPrevalenceMultiplier": {
+      "name": "Boar Prevalence Multiplier",
+      "description": "Multiplier for boar spawn prevalence relative to other animals.",
+      "valueDescription": "Default: 1. Minimum: 0. Maximum: 100.",
+      "obsolete": false
+    },
+    "ChickenPrevalenceMultiplier": {
+      "name": "Chicken Prevalence Multiplier",
+      "description": "Multiplier for chicken spawn prevalence relative to other animals.",
+      "valueDescription": "Default: 1. Minimum: 0. Maximum: 100.",
+      "obsolete": false
+    },
+    "DeerPrevalenceMultiplier": {
+      "name": "Deer Prevalence Multiplier",
+      "description": "Multiplier for deer spawn prevalence relative to other animals.",
+      "valueDescription": "Default: 1. Minimum: 0. Maximum: 100.",
+      "obsolete": false
+    },
+    "DonkeyPrevalenceMultiplier": {
+      "name": "Donkey Prevalence Multiplier",
+      "description": "Multiplier for donkey spawn prevalence relative to other animals.",
+      "valueDescription": "Default: 1. Minimum: 0. Maximum: 100.",
+      "obsolete": false
+    },
+    "GoatPrevalenceMultiplier": {
+      "name": "Goat Prevalence Multiplier",
+      "description": "Multiplier for goat spawn prevalence relative to other animals.",
+      "valueDescription": "Default: 1. Minimum: 0. Maximum: 100.",
+      "obsolete": false
+    },
+    "HorsePrevalenceMultiplier": {
+      "name": "Horse Prevalence Multiplier",
+      "description": "Multiplier for horse spawn prevalence relative to other animals.",
+      "valueDescription": "Default: 1. Minimum: 0. Maximum: 100.",
+      "obsolete": false
+    },
+    "RabbitPrevalenceMultiplier": {
+      "name": "Rabbit Prevalence Multiplier",
+      "description": "Multiplier for rabbit spawn prevalence relative to other animals.",
+      "valueDescription": "Default: 1. Minimum: 0. Maximum: 100.",
+      "obsolete": false
+    },
+    "WolfPrevalenceMultiplier": {
+      "name": "Wolf Prevalence Multiplier",
+      "description": "Multiplier for wolf spawn prevalence relative to other animals.",
+      "valueDescription": "Default: 1. Minimum: 0. Maximum: 100.",
+      "obsolete": false
+    },
+    "FishingHighActivityZoneRotationTime": {
+      "name": "Fishing High Activity Zone Rotation Time",
+      "description": "Time in hours to trigger the activation of a new set of fishing high activity zones. Activation happens on server restart.",
+      "valueDescription": "Default: 5 hours. Minimum: 0. Maximum: 8760 hours.",
+      "obsolete": false
+    },
+    "FishingHighActivityZoneAmount": {
+      "name": "Fishing High Activity Zone Amount",
+      "description": "Percentage of fishing zones simultaneously active as high activity zones. Set to -1 to use the game default (approximately 10%).",
+      "valueDescription": "Default: 10 %. Minimum: 0 %. Maximum: 100 %.",
+      "obsolete": false
+    },
+    "MaxAllowedApexFacilityKeycards": {
+      "name": "Max Allowed Apex Facility Keycards",
+      "description": "Maximum number of Apex Facility keycards that can be found in total (police stations + Radiation Zone)",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "MaxAllowedApexFacilityKeycards_PoliceStation": {
+      "name": "Max Allowed Apex Facility Keycards  Police Station",
+      "description": "Maximum number of Apex Facility keycards that can be found in police stations",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "MaxAllowedApexFacilityKeycards_RadiationZone": {
+      "name": "Max Allowed Apex Facility Keycards  Radiation Zone",
+      "description": "Maximum number of Apex Facility keycards that can be found in the Radiation Zone",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "AllowSectorRespawn": {
+      "name": "Allow sector respawn",
+      "description": "Whether it is allowed to spawn in the sector (with enough money depending on the settings)",
+      "valueDescription": {
+        "true": "Genoplivning i sektor er tilladt.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowShelterRespawn": {
+      "name": "Allow shelter respawn",
+      "description": "Whether it is allowed to spawn at the hideout (with enough money depending on the settings)",
+      "valueDescription": {
+        "true": "Genoplivning at shelter er tilladt.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowSquadmateRespawn": {
+      "name": "Allow squad mate respawn",
+      "description": "Whether it is allowed to spawn with other squad members (with enough money depending on the settings)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "RandomRespawnPrice": {
+      "name": "Random respawn price",
+      "description": "Price to respawn at a random point",
+      "valueDescription": "Minimum: 0. Maximum: 100000.",
+      "obsolete": false
+    },
+    "SectorRespawnPrice": {
+      "name": "Sector respawn price",
+      "description": "Price to respawn in a specific sector",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "ShelterRespawnPrice": {
+      "name": "Shelter respawn price",
+      "description": "Price to respawn at the hideout",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SquadRespawnPrice": {
+      "name": "Squad respawn price",
+      "description": "Price to respawn at squad member (not ingame? is it working?)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "RandomRespawnInitialTime": {
+      "name": "Random respawn initial time",
+      "description": "Waiting time until random respawn is possible after the first death",
+      "valueDescription": "Minimum: 0 seconds. Maximum: 18000 seconds.",
+      "obsolete": false
+    },
+    "SectorRespawnInitialTime": {
+      "name": "Sector respawn initial time",
+      "description": "Waiting time until the sector respawn is possible after the first death",
+      "valueDescription": "Minimum: 0 seconds. Maximum: 18000 seconds.",
+      "obsolete": false
+    },
+    "ShelterRespawnInitialTime": {
+      "name": "Shelter respawn initial time",
+      "description": "Waiting time until the hideout respawn is possible after the first death",
+      "valueDescription": "Minimum: 0 seconds. Maximum: 18000 seconds.",
+      "obsolete": false
+    },
+    "SquadRespawnInitialTime": {
+      "name": "Squad respawn initial time",
+      "description": "Waiting time until the squad member respawn is possible after the first death",
+      "valueDescription": "Minimum: 0 seconds. Maximum: 18000 seconds.",
+      "obsolete": false
+    },
+    "RandomRespawnCooldown": {
+      "name": "Random respawn cooldown",
+      "description": "Cooldown time for random spawn after multiple deaths (added to the standard waiting time)",
+      "valueDescription": "Minimum: 0 seconds. Maximum: 18000 seconds.",
+      "obsolete": false
+    },
+    "SectorRespawnCooldown": {
+      "name": "Sector respawn cooldown",
+      "description": "Cooldown time for the sector spawn after multiple deaths (added to the standard waiting time)",
+      "valueDescription": "Minimum: 0 seconds. Maximum: 18000 seconds.",
+      "obsolete": false
+    },
+    "ShelterRespawnCooldown": {
+      "name": "Shelter respawn cooldown",
+      "description": "Cooldown time for the hideout spawn after multiple deaths (added to the standard waiting time)",
+      "valueDescription": "Minimum: 0 seconds. Maximum: 18000 seconds.",
+      "obsolete": false
+    },
+    "SquadRespawnCooldown": {
+      "name": "Squad respawn cooldown",
+      "description": "Cooldown time for squad member spawn after multiple deaths (added to the standard waiting time)",
+      "valueDescription": "Minimum: 0 seconds. Maximum: 18000 seconds.",
+      "obsolete": false
+    },
+    "RandomCooldownResetMultiplier": {
+      "name": "Random cooldown reset multiplier",
+      "description": "Is multiplied by cooldown time and results in time after which the cooldown is reset to its default value for random respawn",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SectorCooldownResetMultiplier": {
+      "name": "Sector cooldown reset multiplier",
+      "description": "Is multiplied by cooldown time and results in time after which the cooldown is reset to its default value for the sector respawn",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "ShelterCooldownResetMultiplier": {
+      "name": "Shelter cooldown reset multiplier",
+      "description": "Is multiplied by cooldown time and results in time after which the cooldown is reset to its default value for the hideout respawn",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SquadCooldownResetMultiplier": {
+      "name": "Squad cooldown reset multiplier",
+      "description": "Is multiplied by cooldown time and results in time after which the cooldown is reset to its default value for the squad member respawn",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "RandomPricePerSquadmateModifier": {
+      "name": "Random price per squad mate modifier",
+      "description": "Multiplier for the random respawn price per squad member (e.g. price is 100, 3 squad members and multiplier is 1, so 100*(3x1)=300)",
+      "valueDescription": "Multiplikator for genoplivningsprisen pr. online squad-medlem.",
+      "obsolete": false
+    },
+    "SectorPricePerSquadmateModifier": {
+      "name": "Sector price per squad mate modifier",
+      "description": "Multiplier for the sector respawn price per squad member (e.g. price is 100, 3 squad members and multiplier is 1 so 100*(3x1)=300)",
+      "valueDescription": "Multiplikator for sektor-genoplivningsprisen pr. online squad-medlem.",
+      "obsolete": false
+    },
+    "ShelterPricePerSquadmateModifier": {
+      "name": "Shelter price per squad mate modifier",
+      "description": "Multiplier for the hideout respawn price per squad member (e.g. price is 100, 3 squad members and multiplier is 1 so 100*(3x1)=300)",
+      "valueDescription": "Multiplikator for shelter-genoplivningsprisen pr. online squad-medlem.",
+      "obsolete": false
+    },
+    "CommitSuicideInitialTime": {
+      "name": "End it all initial time",
+      "description": "Waiting time until suicide is available",
+      "valueDescription": "Minimum: 0 seconds. Maximum: 18000 seconds.",
+      "obsolete": false
+    },
+    "CommitSuicideCooldown": {
+      "name": "End it all cooldown",
+      "description": "Cooldown time for suicide after use",
+      "valueDescription": "Minimum: 0 seconds. Maximum: 18000 seconds.",
+      "obsolete": false
+    },
+    "CommitSuicideCooldownResetMultiplier": {
+      "name": "End it all cooldown reset multiplier",
+      "description": "Multiplier for cooldown time after multiple uses before cooldown is reset",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "MaximumBaseProximityWhenSpawning": {
+      "name": "Maximum base proximity when spawning",
+      "description": "Minimum distance to enemy flags when respawning (not clear if option has any effect at the moment)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "PermadeathThreshold": {
+      "name": "Permadeath threshold",
+      "description": "Limit of negative account balance at which the player is deleted (permadeath)",
+      "valueDescription": "Minimum: -1000000. Maximum: 2147483646.",
+      "obsolete": false
+    },
+    "ShelterRespawnPriceOutsideFlagArea": {
+      "name": "Shelter respawn price outside flag area",
+      "description": "Determines the price for the respawn on the shelters outside the flag area",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "CloningSicknessEnabled": {
+      "name": "Cloning sickness",
+      "description": "Enables or disables cloning sickness",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "FuelDrainFromEngineMultiplier": {
+      "name": "Fuel drain from engine multiplier",
+      "description": "Multiplier for fuel consumption of all engines",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "BatteryDrainFromEngineMultiplier": {
+      "name": "Battery drain from engine multiplier",
+      "description": "Multiplier for battery consumption of all engines",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "BatteryDrainFromDevicesMultiplier": {
+      "name": "Battery drain from devices multiplier",
+      "description": "Multiplier for battery consumption of all electrical devices",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "BatteryDrainFromInactivityMultiplier": {
+      "name": "Battery drain from inactivity multiplier",
+      "description": "Multiplier for battery consumption due to inactivity of a device or motor",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "BatteryChargeWithAlternatorMultiplier": {
+      "name": "Battery charge with alternator multiplier",
+      "description": "Multiplier for battery charging rate by alternator",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "BatteryChargeWithDynamoMultiplier": {
+      "name": "Battery charge with dynamo multiplier",
+      "description": "Multiplier for battery charging rate by generators",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "KingletDusterMaxAmount": {
+      "name": "Kinglet duster max amount",
+      "description": "Maximum number of aircraft",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "KingletDusterMaxFunctionalAmount": {
+      "name": "Kinglet duster max functional amount",
+      "description": "Description of the setting Kinglet duster max functional amount.",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": true
+    },
+    "KingletDusterMinPurchasedAmount": {
+      "name": "Kinglet duster min purchased amount",
+      "description": "Minimum number of aircraft available for sale at the dealer (to test - does have an impact?)",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "DirtbikeMaxAmount": {
+      "name": "Dirt bike max amount",
+      "description": "Maximum number of motorcycles (dirt bikes)",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "DirtbikeMaxFunctionalAmount": {
+      "name": "Dirt bike max functional amount",
+      "description": "Maximum number of motorcycles (dirt bikes) that work (with engine)",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "DirtbikeMinPurchasedAmount": {
+      "name": "Dirt bike min purchased amount",
+      "description": "Minimum number of motorcycles (dirt bikes) available for sale at the dealer",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "LaikaMaxAmount": {
+      "name": "Laika max amount",
+      "description": "Maximum number of Laika",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "LaikaMaxFunctionalAmount": {
+      "name": "Laika max functional amount",
+      "description": "Maximum number of Laika that work (with engine)",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "LaikaMinPurchasedAmount": {
+      "name": "Laika min purchased amount",
+      "description": "Minimum number of Laika available for sale at the dealer",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "MotorboatMaxAmount": {
+      "name": "Motorboat max amount",
+      "description": "Maximum number of boats (motorboat)",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "MotorboatMaxFunctionalAmount": {
+      "name": "Motorboat max functional amount",
+      "description": "No description is available for this setting.",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": true
+    },
+    "MotorboatMinPurchasedAmount": {
+      "name": "Motorboat min purchased amount",
+      "description": "Minimum number of boats (motorboats) available for sale at the dealer",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "WheelbarrowMaxAmount": {
+      "name": "Wheelbarrow max amount",
+      "description": "Maximum number of wheelbarrows",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "WheelbarrowMaxFunctionalAmount": {
+      "name": "Wheelbarrow max functional amount",
+      "description": "No description is available for this setting.",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": true
+    },
+    "WheelbarrowMinPurchasedAmount": {
+      "name": "Wheelbarrow min purchased amount",
+      "description": "Minimum number of wheelbarrows available for sale at the dealer",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "WolfswagenMaxAmount": {
+      "name": "Wolfswagen max amount",
+      "description": "Maximum number of Wolfswagen",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "WolfswagenMaxFunctionalAmount": {
+      "name": "Wolfswagen max functional amount",
+      "description": "Maximum number of Wolfswagen that work (with engine)",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "WolfswagenMinPurchasedAmount": {
+      "name": "Wolfswagen min purchased amount",
+      "description": "Minimum number of Wolfswagen available for sale at the dealer",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "BicycleMaxAmount": {
+      "name": "Bicycle max amount",
+      "description": "Maximum number of bicycles",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "BicycleMaxFunctionalAmount": {
+      "name": "Bicycle max functional amount",
+      "description": "No description is available for this setting.",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": true
+    },
+    "BicycleMinPurchasedAmount": {
+      "name": "Bicycle min purchased amount",
+      "description": "Minimum number of bicycles available for sale at the dealer",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "RagerMaxAmount": {
+      "name": "Rager max amount",
+      "description": "Maximum number of ragers",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "RagerMaxFunctionalAmount": {
+      "name": "Rager max functional amount",
+      "description": "Maximum number of working ragers (with engine)",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "RagerMinPurchasedAmount": {
+      "name": "Rager min purchased amount",
+      "description": "Minimum number of Ragers available for sale at the dealer",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "CruiserMaxAmount": {
+      "name": "Cruiser max amount",
+      "description": "Maximum number of cruisers",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "CruiserMaxFunctionalAmount": {
+      "name": "Cruiser max functional amount",
+      "description": "Maximum number of cruisers that work (with engine)",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "CruiserMinPurchasedAmount": {
+      "name": "Cruiser min purchased amount",
+      "description": "Minimum number of cruisers available for sale at the dealer",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "RisMaxAmount": {
+      "name": "RIS max amount",
+      "description": "Maximum number of quads (RIS)",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "RisMaxFunctionalAmount": {
+      "name": "RIS max functional amount",
+      "description": "Maximum number of quads (RIS) that work (with engine)",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "RisMinPurchasedAmount": {
+      "name": "RIS min purchased amount",
+      "description": "Minimum number of quads (RIS) available for sale at the dealer",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "SUPMaxAmount": {
+      "name": "SUP max amount",
+      "description": "Maximum number of SUPs",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "SUPMaxFunctionalAmount": {
+      "name": "SUP max functional amount",
+      "description": "No description is available for this setting.",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": true
+    },
+    "SUPMinPurchasedAmount": {
+      "name": "SUP min purchased amount",
+      "description": "Minimum number of SUPs available for sale at the dealer",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "KingletMarinerMaxAmount": {
+      "name": "Kinglet mariner max amount",
+      "description": "Maximum number of seaplanes (Kinglet Mariner)",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "KingletMarinerMaxFunctionalAmount": {
+      "name": "Kinglet mariner max functional amount",
+      "description": "Description of the setting Kinglet mariner max functional amount.",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": true
+    },
+    "KingletMarinerMinPurchasedAmount": {
+      "name": "Kinglet mariner min purchased amount",
+      "description": "Minimum number of seaplanes (Kinglet Mariner) available for sale at the dealer",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "TractorMaxAmount": {
+      "name": "Tractor max amount",
+      "description": "Maximum number of tractors",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "TractorMaxFunctionalAmount": {
+      "name": "Tractor max functional amount",
+      "description": "No description is available for this setting.",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": true
+    },
+    "TractorMinPurchasedAmount": {
+      "name": "Tractor min purchased amount",
+      "description": "Minimum number of tractors available for sale at the dealer",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "MaximumTimeOfVehicleInactivity": {
+      "name": "Maximum time of vehicle inactivity",
+      "description": "Time until a vehicle is considered inactive and removed from the world",
+      "valueDescription": "Minimum: 00:00:00. Maximum: 2400:00:00.",
+      "obsolete": false
+    },
+    "MaximumTimeForVehiclesInForbiddenZones": {
+      "name": "Maximum time for vehicles in forbidden zones",
+      "description": "Time that vehicles may remain in prohibited zones (e.g. dealers) before they are removed",
+      "valueDescription": "Minimum: 00:00:00. Maximum: 2400:00:00.",
+      "obsolete": false
+    },
+    "LogVehicleDestroyed": {
+      "name": "Log destroyed vehicles",
+      "description": "Whether a log should be created about the destroyed vehicles (True=log is created)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "DinghyMaxAmount": {
+      "name": "Dinghy max amount",
+      "description": "Maximum amount of Dingies on the server",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "DinghyMaxFunctionalAmount": {
+      "name": "Dinghy max functional amount",
+      "description": "No description is available for this setting.",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": true
+    },
+    "DinghyMinPurchasedAmount": {
+      "name": "Dinghy min purchased amount",
+      "description": "Minimum amount of Dinghies or dinghy engines available to buy",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "SidecarBikeMaxAmount": {
+      "name": "Sidecar bike max amount",
+      "description": "Maximum amount of Sidecar bikes on the server",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "SidecarBikeMaxFunctionalAmount": {
+      "name": "Sidecar bike max functional amount",
+      "description": "Maximum amount of functional Sidecar bikes spawning",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "SidecarBikeMinPurchasedAmount": {
+      "name": "Sidecar bike min purchased amount",
+      "description": "Minimum amount of Sidecar bikes or Sidecar bike engines available to buy",
+      "valueDescription": "Default integer value from the default INI file.",
+      "obsolete": false
+    },
+    "HumanToHumanDamageMultiplier": {
+      "name": "Human to human damage multiplier",
+      "description": "Multiplier for damage between two people (higher = more damage) (also affects NPCs)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "HumanToHumanArmedMeleeDamageMultiplier": {
+      "name": "Human to human armed melee damage multiplier",
+      "description": "Multiplier for damage between two people with melee weapons (higher = more damage) (also affects NPCs)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "HumanToHumanUnarmedMeleeDamageMultiplier": {
+      "name": "Human to human unarmed melee damage multiplier",
+      "description": "Multiplier for damage between two people with fists (higher = more damage)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "HumanToHumanThrowingDamageMultiplier": {
+      "name": "Human to human throwing damage multiplier",
+      "description": "Multiplier for damage between two people with thrown objects (higher = more damage)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SentryDamageMultiplier": {
+      "name": "Sentry damage multiplier",
+      "description": "Multiplier for damage caused by the sentries (higher = more damage)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SentryRailgunDamageMultiplier": {
+      "name": "Sentry railgun damage multiplier",
+      "description": "Multiplier for damage that sentries cause with their railgun (higher = more damage)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SentryGrenadeDamageMultiplier": {
+      "name": "Sentry grenade damage multiplier",
+      "description": "Multiplier for damage caused by sentries' grenades (higher = more damage)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "BaseBuildingAttackerSentryDamageMultiplier": {
+      "name": "Base building attacker sentry damage multiplier",
+      "description": "Multiplier for damage that BB elements receive in an encounter (higher = more damage)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "BaseBuildingAttackerSentryRailgunDamageMultiplier": {
+      "name": "Base building attacker sentry railgun damage multiplier",
+      "description": "Multiplier for damage that Mechs inflict with the rail gun in the BaseBuilding Encounter (higher = more damage)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "BaseBuildingAttackerSentryGrenadeDamageMultiplier": {
+      "name": "Base building attacker sentry grenade damage multiplier",
+      "description": "Multiplier for damage caused by mechs with grenades in base building encounters (higher = more damage)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SentryBaseBuildingDamageMultiplier": {
+      "name": "Sentry base building damage multiplier",
+      "description": "Multiplier for damage caused by Mechs in BB Encounters (higher = more damage)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "DropshipDamageMultiplier": {
+      "name": "Dropship damage multiplier",
+      "description": "Multiplier for damage that dropships cause to characters (higher = more damage)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "DropshipRailgunDamageMultiplier": {
+      "name": "Dropship railgun damage multiplier",
+      "description": "Multiplier for damage caused by a dropship's rail gun (higher = more damage)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "DropshipBaseBuildingElementsDamageMultiplier": {
+      "name": "Dropship base building elements damage multiplier",
+      "description": "Multiplier for damage that dropships cause to BB elements (higher = more damage)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "ZombieDamageMultiplier": {
+      "name": "Zombie damage multiplier",
+      "description": "Multiplier for damage caused by zombies (higher = more damage)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "ItemDecayDamageMultiplier": {
+      "name": "Item decay damage multiplier",
+      "description": "Multiplier for the damage that items gradually receive (higher = items decay faster) (value 1.0= roughly 1.4% decay per 24 hours)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "FoodDecayDamageMultiplier": {
+      "name": "Food decay damage multiplier",
+      "description": "Food decay multiplier (higher = food decays faster)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "WeaponDecayDamageOnFiring": {
+      "name": "Weapon decay damage on firing",
+      "description": "Multiplier for the wear and tear of a weapon when firing (higher = weapons wear out faster)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "LockProtectionDamageMultiplier": {
+      "name": "Lock protection damage multiplier",
+      "description": "Multiplier for the damage caused by locks (higher = more damage) (excluding killbox locks)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "FlagOvertakeDuration": {
+      "name": "Flag overtake duration",
+      "description": "How long it takes to capture an enemy flag",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "MaximumAmountOfElementsPerFlag": {
+      "name": "Maximum amount of elements per flag",
+      "description": "Maximum number of base elements that can be built per flag",
+      "valueDescription": "Minimum: 1. Maximum: 9999.",
+      "obsolete": false
+    },
+    "ExtraElementsPerFlagForAdditionalSquadMember": {
+      "name": "Extra elements per flag for additional squad member",
+      "description": "Additional elements that can be built per flag per squad member except the first",
+      "valueDescription": "Minimum: 1. Maximum: 100.",
+      "obsolete": false
+    },
+    "MaximumNumberOfExpandedElementsPerFlag": {
+      "name": "Maximum number of expanded elements per flag",
+      "description": "By how many elements the total number of possible elements can be expanded using base expansion kits",
+      "valueDescription": "Minimum: 1. Maximum: 500.",
+      "obsolete": false
+    },
+    "AllowMultipleFlagsPerPlayer": {
+      "name": "Allow multiple flags per player",
+      "description": "Whether players may built multiple flags or only one (True=multiple flags possible)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowFlagPlacementOnBBElements": {
+      "name": "Allow flag placement on base building elements",
+      "description": "Whether flags may be built on BB elements (True=flags on base elements possible)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "ChestAcquisitionDuration": {
+      "name": "Chest acquisition duration",
+      "description": "Time before an enemy chest becomes your property if it is in your flag area",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "WeaponRackMaxAmountPerFlagArea": {
+      "name": "Weapon rack max amount per flag area",
+      "description": "Maximum number of weapon racks per flag area",
+      "valueDescription": "Default: 2. Minimum: 0. Maximum: 10. A value of -1 means the default value.",
+      "obsolete": false
+    },
+    "WeaponRackStartDecayingIfFlagAreaHasMoreThan": {
+      "name": "Weapon rack start decaying if flag area has more than",
+      "description": "Weapon racks start to decay faster when there are more than X per flag area",
+      "valueDescription": "Default: 2. Minimum: 0. Maximum: 10. A value of -1 means the default value.",
+      "obsolete": false
+    },
+    "WallWeaponRackMaxAmountPerFlagArea": {
+      "name": "Wall weapon rack max amount per flag area",
+      "description": "Maximum number of wall weapon racks per flag area",
+      "valueDescription": "Default: 5. Minimum: 0. Maximum: 10. A value of -1 means the default value.",
+      "obsolete": false
+    },
+    "WallWeaponRackStartDecayingIfFlagAreaHasMoreThan": {
+      "name": "Wall weapon rack start decaying if flag area has more than",
+      "description": "Wall weapon racks start to decay faster when there are more than X per flag area",
+      "valueDescription": "Default: 5. Minimum: 0. Maximum: 10. A value of -1 means the default value.",
+      "obsolete": false
+    },
+    "WellMaxAmountPerFlagArea": {
+      "name": "Well max amount per flag area",
+      "description": "Maximum number of wells per flag area",
+      "valueDescription": "Default: 1. Minimum: 0. Maximum: 10. A value of -1 means the default value.",
+      "obsolete": false
+    },
+    "WellStartDecayingIfFlagAreaHasMoreThan": {
+      "name": "Well start decaying if flag area has more than",
+      "description": "Wells begin to decay when there are more than X per flag area",
+      "valueDescription": "Default: 1. Minimum: 0. Maximum: 10. A value of -1 means the default value.",
+      "obsolete": false
+    },
+    "TurretMaxAmountPerFlagArea": {
+      "name": "Turret max amount per flag area",
+      "description": "Maximum number of turrets per flag area",
+      "valueDescription": "Default: 3. Minimum: 0. Maximum: 10. A value of -1 means the default value.",
+      "obsolete": false
+    },
+    "TurretStartDecayingIfFlagAreaHasMoreThan": {
+      "name": "Turret start decaying if flag area has more than",
+      "description": "Turrets start to decay faster if there are more than X per flag area",
+      "valueDescription": "Default: 3. Minimum: 0. Maximum: 10. A value of -1 means the default value.",
+      "obsolete": false
+    },
+    "GardenMaxAmountPerFlagArea": {
+      "name": "Garden max amount per flag area",
+      "description": "Maximum number of gardens per flag area",
+      "valueDescription": "Default: 1. Minimum: 0. Maximum: 10. A value of -1 means the default value.",
+      "obsolete": false
+    },
+    "AllowFloorPlacementOnHalfAndLowWalls": {
+      "name": "Allow floor placement on half and low walls",
+      "description": "Allows placing floors on half-height or low walls (True= allowed)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "AllowWallPlacementOnHalfAndLowWalls": {
+      "name": "Allow wall placement on half and low walls",
+      "description": "Allows placing walls on half-height or low walls (True= allowed)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "RaidProtectionType": {
+      "name": "Raid protection type",
+      "description": "Sets the type of raid protection (0=Off;1=Offline(when everyone is offline);2=Flag-specific(activated by the flag);3=Global(whole server))",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "RaidProtectionEnableLog": {
+      "name": "Enable log",
+      "description": "Enables logging for raid protection events (True= active)",
+      "valueDescription": {
+        "true": "Aktivering and deaktivering af raidbeskyttelse landges.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "RaidProtectionFlagSpecificChangeSettingCooldown": {
+      "name": "Safety time set cooldown",
+      "description": "Cooldown between setting new times for flag-specific raid protection",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "RaidProtectionFlagSpecificChangeSettingPrice": {
+      "name": "Safety time set cooldown price",
+      "description": "Price to skip cooldown for flag-specific raid protection",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "RaidProtectionFlagSpecificMaxProtectionTime": {
+      "name": "Safety time max protection time",
+      "description": "Maximum duration of flag-specific raid protection",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "RaidProtectionOfflineProtectionStartDelay": {
+      "name": "Offline protection start delay",
+      "description": "Time the base is still vulnerable after the last player has logged out",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "RaidProtectionOfflineMaxProtectionTime": {
+      "name": "Offline protection max protection time",
+      "description": "Maximum protected time for offline raid protection",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "RaidProtectionGlobalShouldShowRaidTimesMessage": {
+      "name": "Show global raid times message",
+      "description": "Should clients be shown a message about the global raid time (True=yes)",
+      "valueDescription": {
+        "true": "Beskeden om raidtider vises hos playerne.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "RaidProtectionGlobalShouldShowRaidAnnouncementMessage": {
+      "name": "Show global raid announcement message",
+      "description": "Should clients be shown a raid announcement message (True=yes)",
+      "valueDescription": {
+        "true": "Raidannonceringen vises hos playerne.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "RaidProtectionGlobalShouldShowRaidStartEndMessages": {
+      "name": "Show global raid start/end messages",
+      "description": "Should clients be shown a start and end message (True=yes)",
+      "valueDescription": {
+        "true": "Beskeder om raidstart and -slut vises hos playerne.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "WaterPricePerUnitMultiplier": {
+      "name": "Water price per unit multiplier",
+      "description": "not in use",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "WaterPeriodicInitialAmountMultiplier": {
+      "name": "Water periodic initial amount multiplier",
+      "description": "not in use",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "WaterPeriodicMaxAmountMultiplier": {
+      "name": "Water periodic max amount multiplier",
+      "description": "Multiplier for the maximum water quantity in BB water tanks (BB well)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "WaterPeriodicReplenishAmountMultiplier": {
+      "name": "Water periodic replenish amount multiplier",
+      "description": "Multiplier for the amount of water that is refilled at certain intervals (BB well)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "WaterPeriodicReplenishIntervalMultiplier": {
+      "name": "Water periodic replenish interval multiplier",
+      "description": "Multiplier for the intervals at which water is refilled (BB well)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "WaterProximityReplenishAmountMultiplier": {
+      "name": "Water proximity replenish amount multiplier",
+      "description": "Multiplier for the amount of water refilled in wells around the world (World Wells)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "WaterProximityReplenishChanceMultiplier": {
+      "name": "Water proximity replenish chance multiplier",
+      "description": "Multiplier for the chance that a world well is refilled (World Well)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "WaterProximityReplenishTimeoutMultiplier": {
+      "name": "Water proximity replenish timeout multiplier",
+      "description": "Multiplier for the time between individual checks whether a world well is refilled (World Well)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "GasolinePricePerUnitMultiplier": {
+      "name": "Gasoline price per unit multiplier",
+      "description": "Multiplier for the fuel price per liter at gas stations (1=approx. $15 per liter)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "GasolinePeriodicInitialAmountMultiplier": {
+      "name": "Gasoline periodic initial amount multiplier",
+      "description": "Multiplier for the initial amount of fuel at petrol stations",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "GasolinePeriodicMaxAmountMultiplier": {
+      "name": "Gasoline periodic max amount multiplier",
+      "description": "Multiplier for the maximum amount of fuel in petrol stations",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "GasolinePeriodicReplenishAmountMultiplier": {
+      "name": "Gasoline periodic replenish amount multiplier",
+      "description": "Multiplier for the amount of fuel that is refilled at certain intervals in petrol stations",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "GasolinePeriodicReplenishIntervalMultiplier": {
+      "name": "Gasoline periodic replenish interval multiplier",
+      "description": "Multiplier for the interval at which petrol stations are refilled with fuel",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "GasolineProximityReplenishAmountMultiplier": {
+      "name": "Gasoline proximity replenish amount multiplier",
+      "description": "Was allegedly added although option already existed, not yet clear what is handled",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "GasolineProximityReplenishChanceMultiplier": {
+      "name": "Gasoline proximity replenish chance multiplier",
+      "description": "Was allegedly added although option already existed, not yet clear what is handled",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "GasolineProximityReplenishTimeoutMultiplier": {
+      "name": "Gasoline proximity replenish timeout multiplier",
+      "description": "Was allegedly added although option already existed, not yet clear what is handled",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "PropanePricePerUnitMultiplier": {
+      "name": "Propane price per unit multiplier",
+      "description": "Multiplier for the propane price per liter at gas stations",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "PropanePeriodicInitialAmountMultiplier": {
+      "name": "Propane periodic initial amount multiplier",
+      "description": "Multiplier for the initial amount of propane in propane tanks at gas stations",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "PropanePeriodicMaxAmountMultiplier": {
+      "name": "Propane periodic max amount multiplier",
+      "description": "Multiplier for the maximum amount of propane in gas stations",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "PropanePeriodicReplenishAmountMultiplier": {
+      "name": "Propane periodic replenish amount multiplier",
+      "description": "Multiplier for the amount of propane that is refilled at certain intervals in gas stations",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "PropanePeriodicReplenishIntervalMultiplier": {
+      "name": "Propane periodic replenish interval multiplier",
+      "description": "Multiplier for the interval at which gas stations are refilled with propane",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "PropaneProximityReplenishAmountMultiplier": {
+      "name": "Propane proximity replenish amount multiplier",
+      "description": "not in use",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "PropaneProximityReplenishChanceMultiplier": {
+      "name": "Propane proximity replenish chance multiplier",
+      "description": "not in use",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "PropaneProximityReplenishTimeoutMultiplier": {
+      "name": "Propane proximity replenish timeout multiplier",
+      "description": "not in use",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SpawnerProbabilityMultiplier": {
+      "name": "Spawner probability multiplier",
+      "description": "Multiplier for the probability that a world item spawns (items that are lying around freely)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "ExamineSpawnerProbabilityMultiplier": {
+      "name": "Examine spawner probability multiplier",
+      "description": "Multiplier for the probability that a container you examine will spawn an item",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "ExamineSpawnerExpirationTimeMultiplier": {
+      "name": "Examine spawner expiration time multiplier",
+      "description": "Multiplier for the time without a player nearby (50m) after which a container decides whether it contains items (1=60min;0.5=30min)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SpawnerExpirationTimeMultiplier": {
+      "name": "Spawner expiration time multiplier",
+      "description": "Multiplier for the time without players nearby (50m) after which a world spawner decides whether to spawn items (1=60min;0.5=30min)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EnableItemCooldownGroups": {
+      "name": "Enable item cooldown groups",
+      "description": "Whether certain items should be grouped into cooldown groups to prevent item farming (cooldown when certain rare items are found, on the same group of items)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "ItemCooldownGroupsDurationMultiplier": {
+      "name": "Item cooldown groups duration multiplier",
+      "description": "Multiplier for the time of cooldown groups before items from the group can be found again (higher values = higher cooldown)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SquadMemberCountAtIntLevel1": {
+      "name": "Squad member count at int level 1",
+      "description": "Number of possible team members at INT level 1",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SquadMemberCountAtIntLevel2": {
+      "name": "Squad member count at int level 2",
+      "description": "Number of possible team members at INT level 2",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SquadMemberCountAtIntLevel3": {
+      "name": "Squad member count at int level 3",
+      "description": "Number of possible team members at INT level 3",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SquadMemberCountAtIntLevel4": {
+      "name": "Squad member count at int level 4",
+      "description": "Number of possible team members at INT level 4",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SquadMemberCountAtIntLevel5": {
+      "name": "Squad member count at int level 5",
+      "description": "Number of possible team members at INT level 5",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SquadMemberCountLimitForPunishment": {
+      "name": "Squad member count limit for punishment",
+      "description": "Maximum number of squad mates for which prisoners will not receive a penalty",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "RTSquadProbationDuration": {
+      "name": "Squad probation real time duration per previous squad member",
+      "description": "Probationary period for a squad member who leaves and rejoins the squad",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SquadMoneyPenaltyPerPrevSquadMember": {
+      "name": "Squad money penalty per previous squad's member",
+      "description": "Money that prisoners have to pay per squad member in a former squad to join or form a new one",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SquadFamePointsPenaltyPerPrevSquadMember": {
+      "name": "Squad famepoints penalty per previous squad's member",
+      "description": "Fame points that must be lost per squad member in a former squad to join or form a new one",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EnableSquadMemberNameWidget": {
+      "name": "Enable squad member name widget",
+      "description": "Whether a widget with the name should be displayed above the heads of team members (True=Widget on)",
+      "valueDescription": {
+        "true": "Navnevisningen for squadmedlemmer vises.",
+        "false": "Navnevisningen for squadmedlemmer skjules."
+      },
+      "obsolete": false
+    },
+    "PlantHarvestExamineTimeMultiplier": {
+      "name": "Plant harvest examine time multiplier",
+      "description": "Multiplier for the expiration time of harvested products in plants after they have grown",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "FirstPlantHarvestAdditionalChance": {
+      "name": "First plant harvest additional chance",
+      "description": "Percent chance that harvest products spawn at the first plant harvest (1=100%)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "ArcherySkillMultiplier": {
+      "name": "Archery skill multiplier",
+      "description": "Multiplier for XP gain in archery (higher = more xp per action)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "AviationSkillMultiplier": {
+      "name": "Aviation skill multiplier",
+      "description": "Multiplier for XP gain when flying aircraft",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "AwarenessSkillMultiplier": {
+      "name": "Awareness skill multiplier",
+      "description": "Multiplier for XP gain during perception training",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "BrawlingSkillMultiplier": {
+      "name": "Brawling skill multiplier",
+      "description": "Multiplier for XP gain in fistfights",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "CamouflageSkillMultiplier": {
+      "name": "Camouflage skill multiplier",
+      "description": "Multiplier for XP gain when camouflaging",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "CookingSkillMultiplier": {
+      "name": "Cooking skill multiplier",
+      "description": "Multiplier for XP gain when cooking",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "DemolitionSkillMultiplier": {
+      "name": "Demolition skill multiplier",
+      "description": "Multiplier for XP gain in explosives crafting",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "DrivingSkillMultiplier": {
+      "name": "Driving skill multiplier",
+      "description": "Multiplier for XP gain when driving a car",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EnduranceSkillMultiplier": {
+      "name": "Endurance skill multiplier",
+      "description": "Multiplier for XP gain in endurance activities",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EngineeringSkillMultiplier": {
+      "name": "Engineering skill multiplier",
+      "description": "Multiplier for XP gain in engineering",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "FarmingSkillMultiplier": {
+      "name": "Farming skill multiplier",
+      "description": "Multiplier for XP gain when farming",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "HandgunSkillMultiplier": {
+      "name": "Handgun skill multiplier",
+      "description": "Multiplier for XP gain when shooting with a pistol",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "MedicalSkillMultiplier": {
+      "name": "Medical skill multiplier",
+      "description": "Multiplier for XP gain from medical actions",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "MeleeWeaponsSkillMultiplier": {
+      "name": "Melee weapons skill multiplier",
+      "description": "Multiplier for XP gain with melee weapons",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "MotorcycleSkillMultiplier": {
+      "name": "Motorcycle skill multiplier",
+      "description": "Multiplier for XP gain when riding a motorcycle",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "RiflesSkillMultiplier": {
+      "name": "Rifles skill multiplier",
+      "description": "Multiplier for XP gain when shooting rifles",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "RunningSkillMultiplier": {
+      "name": "Running skill multiplier",
+      "description": "Multiplier for XP gain while running",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SnipingSkillMultiplier": {
+      "name": "Sniping skill multiplier",
+      "description": "Multiplier for XP gain during sniper training",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "StealthSkillMultiplier": {
+      "name": "Stealth skill multiplier",
+      "description": "Multiplier for XP gain when sneaking",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "SurvivalSkillMultiplier": {
+      "name": "Survival skill multiplier",
+      "description": "Multiplier for XP gain in survival training",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "ThieverySkillMultiplier": {
+      "name": "Thievery skill multiplier",
+      "description": "Multiplier for XP gain when stealing",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "QuestsEnabled": {
+      "name": "Enable quests",
+      "description": "Whether the quest system is active (True=active)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "QuestsGlobalCycleDuration": {
+      "name": "Quests global cycle duration",
+      "description": "Duration of the quest cycle",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "MaxQuestsPerCyclePerTrader": {
+      "name": "Max quests per cycle per trader",
+      "description": "Maximum number of quests that can be accepted per merchant per cycle",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "MaxSimultaneousQuestsPerTrader": {
+      "name": "Max simultaneous quests per trader",
+      "description": "Maximum number of quests accepted simultaneously per merchant",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "QuestsTraderRefillCooldown": {
+      "name": "Quests trader refill cooldown",
+      "description": "Cooldown for new quests from merchants",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "QuestsPhoneRefillCooldown": {
+      "name": "Quests phone refill cooldown",
+      "description": "Cooldown for new quests on smartphones",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "QuestsNoticeBoardRefillCooldown": {
+      "name": "Quests notice board refill cooldown",
+      "description": "Cooldown for new quests on notice boards",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "QuestRequirementsBlockTradeableItems": {
+      "name": "Block purchase of required items",
+      "description": "Whether the purchase of quest-relevant items is blocked (True=blocked)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "TurretsAttackPrisoners": {
+      "name": "Turrets attack prisoners",
+      "description": "Whether gun turrets attack prisoners (True=yes)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "TurretsAttackPuppets": {
+      "name": "Turrets attack puppets",
+      "description": "Whether turrets attack zombies (True=yes)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "TurretsAttackVehicles": {
+      "name": "Turrets attack vehicles",
+      "description": "Whether turrets attack vehicles (True=yes)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "TurretsAttackSentries": {
+      "name": "Turrets attack sentries",
+      "description": "Whether turrets attack Mechs (True=yes)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "TurretsAttackAnimals": {
+      "name": "Turrets attack animals",
+      "description": "Whether gun turrets attack animals (True=yes)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "TurretsAttackArmedNPCs": {
+      "name": "TURRETS ATTACK ARMED NPCs",
+      "description": "Whether turrets attack human NPCs (True=yes)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "MovementInertiaAmount": {
+      "name": "Movement inertia amount",
+      "description": "Character's movement inertia value (no effect detected in the test)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "StaminaDrainOnJumpMultiplier": {
+      "name": "Stamina drain on jump multiplier",
+      "description": "Multiplier for stamina costs when jumping (higher = more stamina costs)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "StaminaDrainOnClimbMultiplier": {
+      "name": "Stamina drain on climb multiplier",
+      "description": "Multiplier for stamina costs when climbing (higher = more stamina costs)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "DisableExhaustion": {
+      "name": "Disable exhaustion",
+      "description": "Whether exhaustion can be accumulated (True=disables exhaustion)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "BodySimulationSpeedMultiplier": {
+      "name": "Body simulation speed multiplier",
+      "description": "Multiplier for body simulation speed (digestion, etc.)",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "MaintainItemsExpirationTime": {
+      "name": "Maintain items expiration time",
+      "description": "Expiration time of maintenance items (beds, etc.) before they expire if no interaction has taken place",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "KillboxDefuseFailureBonus": {
+      "name": "Killbox defuse failure bonus",
+      "description": "Additional time in seconds for failed killbox defusing attempts",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "BedrollVisibilityTimer": {
+      "name": "Bedroll visibility timer",
+      "description": "Time a sleeping bag is visible to other players after a player logs out",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EnableBCULocking": {
+      "name": "Enable BCU locking",
+      "description": "Whether the BCU lock can be used (True=activated)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "NameChangeCooldown": {
+      "name": "Hours to change name cooldown",
+      "description": "Cooldown time before a character name change is possible again",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "NameChangeCost": {
+      "name": "Price of name change",
+      "description": "Price for changing the character's name",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EnableNewPlayerProtection": {
+      "name": "Enable new player protection",
+      "description": "Enable or disable protection for new players (True=enabled)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "NewPlayerProtectionDuration": {
+      "name": "New player protection duration",
+      "description": "Duration of protection for new players",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "AllowAutomaticParachuteOpening": {
+      "name": "Allow automatic parachute opening",
+      "description": "Whether the parachute opens automatically shortly before the ground (True=automatic opening activated)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "HideQuickAccessBar": {
+      "name": "Hide quick access bar",
+      "description": "Whether the quickbar slots should be displayed in the HUD (True=not displayed)",
+      "valueDescription": {
+        "true": "Hurtig adgangslinjen skjules.",
+        "false": "Hurtig adgangslinjen vises."
+      },
+      "obsolete": false
+    },
+    "HideLifeIndicators": {
+      "name": "Hide life indicators",
+      "description": "Whether the character stats (health, stamina, ...) are displayed in the HUD (True=not displayed)",
+      "valueDescription": {
+        "true": "Livsindikatorerne skjules.",
+        "false": "Livsindikatorerne vises."
+      },
+      "obsolete": false
+    },
+    "EnableDeenaOnServer": {
+      "name": "Enable deena on server",
+      "description": "Whether Deena is activated on the server (True=activated)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "EnableNetWatchdog": {
+      "name": "Enable netwatchdog",
+      "description": "Server protection against players circumventing ping limits (False= off, True= on)\"",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "EnableDigitalDeluxeStarterPack": {
+      "name": "Enable deluxe survival pack",
+      "description": "Whether the Deluxe Survival Pack (formerly Digital Deluxe Starter Pack) is usable (True=usable)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "OvenMaxAmountPerFlagArea": {
+      "name": "Oven max amount per flag area",
+      "description": "Determines the maximum number of ovens per flag area",
+      "valueDescription": "Default: 1. Minimum: 0. Maximum: 10. A value of -1 means the default value.",
+      "obsolete": false
+    },
+    "OvenStartDecayingIfFlagAreaHasMoreThan": {
+      "name": "Oven start decaying if flag area has more than",
+      "description": "Determines the maximum number of ovens per flag area before they start decaying at an increased pace",
+      "valueDescription": "Default: 2. Minimum: 0. Maximum: 10. A value of -1 means the default value.",
+      "obsolete": false
+    },
+    "EnableDigitalDeluxeFreeGoldCard": {
+      "name": "Enable deluxe free gold card",
+      "description": "Whether the Free Gold Card from the Digital Deluxe Starter Pack can be received (True=can be received)",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "BaseBuildingDestructionLogDamageThreshold": {
+      "name": "Base building destruction log damage threshold",
+      "description": "Damage threshold for the base building destruction log, which outputs the last 10 instances of damage for each destroyed base building element. Only damage instances that would make more or the same damage as the threshold are logged.",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "BaseElementsDecayRateMultiplier": {
+      "name": "Base elements decay rate multiplier",
+      "description": "Multiplier for the default base element decay rate of 672 hours. Setting 0 disables decay entirely. Values greater than 1 cause faster decay; values less than 1 cause slower decay.",
+      "valueDescription": "See the setting description for details.",
+      "obsolete": false
+    },
+    "EnableNetworkObjectLogging": {
+      "name": "Enable network object logging",
+      "description": "Enables logging of active network objects to SaveFiles/Logs/network_objects. Useful for diagnosing network object leaks. May slightly reduce server performance and should be kept disabled unless a leak is being investigated.",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    },
+    "NumberOfAllowedFlagsPerPlayer": {
+      "name": "Number of allowed flags per player",
+      "description": "Number of flags each player is allowed to place. Only applies when AllowMultipleFlagsPerPlayer is enabled.",
+      "valueDescription": "The allowed number of flags is controlled by this setting when multiple flags per player are enabled.",
+      "obsolete": false
+    },
+    "SmokerMaxAmountPerFlagArea": {
+      "name": "Smoker max amount per flag area",
+      "description": "Maximum number of smokers per flag area.",
+      "valueDescription": "Default: 5. Minimum: 0. Maximum: 10. A value of -1 means the default value.",
+      "obsolete": false
+    },
+    "SmokerStartDecayingIfFlagAreaHasMoreThan": {
+      "name": "Smoker start decaying if flag area has more than",
+      "description": "Maximum number of smokers per flag area before they start decaying at an increased pace.",
+      "valueDescription": "Default: 5. Minimum: 0. Maximum: 10. A value of -1 means the default value.",
+      "obsolete": false
+    },
+    "TombstoneMaxAmountPerSquad": {
+      "name": "Tombstone max amount per squad",
+      "description": "Maximum number of tombstones allowed per squad. Set to -1 for no limit.",
+      "valueDescription": "Default: 3. Minimum: 0. Maximum: 100. A value of -1 means the default value.",
+      "obsolete": false
+    },
+    "EnableSelectedSkillsPromotion": {
+      "name": "Enable campaign skills boost",
+      "description": "Enable or disable experience gain boosts from skills related to the current campaign.",
+      "valueDescription": {
+        "true": "Enabled.",
+        "false": "Disabled."
+      },
+      "obsolete": false
+    }
+  }
+}
