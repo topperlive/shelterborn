@@ -17,6 +17,7 @@
     "showDefault": "Standard",
     "booleanTrue": "Ja",
     "booleanFalse": "Nej",
+    "allowedRange": "Interval",
     "statusChanged": "Ændret",
     "statusOnlyOther": "Kun i brugerdefinerede indstillinger",
     "statusDefaultUsed": "Standard bruges",

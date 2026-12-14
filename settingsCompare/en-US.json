@@ -17,6 +17,7 @@
     "showDefault": "Default",
     "booleanTrue": "Yes",
     "booleanFalse": "No",
+    "allowedRange": "Range",
     "statusChanged": "Changed",
     "statusOnlyOther": "Only in custom settings",
     "statusDefaultUsed": "Default used",

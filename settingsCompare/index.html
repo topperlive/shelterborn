@@ -42,6 +42,7 @@
     .setting-key { display:block; margin-top:3px; color:#90a0b3; font: .78rem ui-monospace,Consolas,monospace; overflow-wrap:anywhere }
     .info-icon { display:inline-grid; place-items:center; width:17px; height:17px; margin-left:5px; border:1px solid #71849a; border-radius:50%; color:#bcd8f3; font:700 11px/1 system-ui,sans-serif; cursor:help; vertical-align:2px }
     .default-value { white-space:pre-wrap }
+    .allowed-range { display:block; margin-top:4px; color:#aab6c7; font-size:.82rem; white-space:nowrap }
     .time-duration { margin-left:6px; color:#aab6c7; font-size:.88rem; white-space:nowrap }
     .documented-default { display:inline-block; margin:3px 0 3px 8px; padding:2px 7px; border:1px solid #53657c; border-radius:6px; color:#c6d1df; font-size:.8rem; white-space:nowrap }
     .multiplier-delta { display:inline-block; margin-left:8px; padding:2px 7px; border-radius:999px; background:#26364a; color:#b9d8f5; font-size:.82rem; font-weight:700; white-space:nowrap }
@@ -177,7 +178,11 @@
     const definition = definitionOf(key);
     const documented = definition?.documentedDefault;
     const documentedMarkup = documented == null || documented === '' ? '' : `<span class="documented-default" title="${esc(ui().documentedTitle)}">${esc(ui().documented)}: ${esc(typeof documented === 'object' ? JSON.stringify(documented) : documented)}</span>`;
-    return `<span class="default-value">${timeOfDayDisplay(key,value)}</span>${infoIcon(definition?.valueDescription)}${documentedMarkup}`;
+    const allowed = definition?.allowedValues;
+    const rangeMarkup = allowed && typeof allowed === 'object' && !Array.isArray(allowed) && (Object.hasOwn(allowed,'min') || Object.hasOwn(allowed,'max'))
+      ? `<span class="allowed-range" style="display:block;margin-top:4px;color:#aab6c7;font-size:.82rem;white-space:nowrap">${esc(ui().allowedRange)}: ${esc(displayValue(allowed.min ?? '—'))} – ${esc(displayValue(allowed.max ?? '—'))}</span>`
+      : '';
+    return `<span class="default-value">${timeOfDayDisplay(key,value)}</span>${infoIcon(definition?.valueDescription)}${rangeMarkup}${documentedMarkup}`;
   }
   function timeOfDayDisplay(key, value) {
     const raw = String(value ?? '—');
