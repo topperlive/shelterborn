@@ -162,6 +162,12 @@
     const info = text && typeof text === 'object' ? Object.entries(text).map(([k,v]) => `${k}: ${v}`).join('\n') : text;
     return info ? `<span class="info-icon" role="img" aria-label="${esc(ui().information)}" title="${esc(info)}">i</span>` : '';
   }
+  function displayValue(value) {
+    const raw = String(value ?? '').trim();
+    if (/^true$/i.test(raw)) return ui().booleanTrue || 'Yes';
+    if (/^false$/i.test(raw)) return ui().booleanFalse || 'No';
+    return raw;
+  }
   function settingCell(key) {
     const definition = definitionOf(key);
     const obsolete = definition?.obsolete ? `<span class="obsolete-badge" title="${esc(ui().obsoleteTitle)}">${esc(ui().obsolete)}</span>` : '';
@@ -175,9 +181,9 @@
   }
   function timeOfDayDisplay(key, value) {
     const raw = String(value ?? '—');
-    if (displayKey(key) !== 'TimeOfDaySpeed') return esc(raw);
+    if (displayKey(key) !== 'TimeOfDaySpeed') return esc(displayValue(raw));
     const speed = Number(raw.trim().replace(',', '.'));
-    if (!Number.isFinite(speed) || speed <= 0) return esc(raw);
+    if (!Number.isFinite(speed) || speed <= 0) return esc(displayValue(raw));
     const totalMinutes = Math.round(24 * 60 / speed);
     const hours = Math.floor(totalMinutes / 60), minutes = totalMinutes % 60;
     const duration = `${hours} ${hours === 1 ? ui().hourSingular : ui().hourPlural}${minutes ? `${ui().durationJoiner}${minutes} ${minutes === 1 ? ui().minuteSingular : ui().minutePlural}` : ''}`;

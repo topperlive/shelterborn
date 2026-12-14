@@ -15,6 +15,8 @@
     "showSetting": "Setting",
     "showStatus": "Status",
     "showDefault": "Default",
+    "booleanTrue": "Yes",
+    "booleanFalse": "No",
     "statusChanged": "Changed",
     "statusOnlyOther": "Only in custom settings",
     "statusDefaultUsed": "Default used",
